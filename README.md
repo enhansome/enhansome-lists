@@ -18,35 +18,35 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 
 ## Non-technical
 
-* [chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) ⭐ 54,604 | 🐛 140 | 🌐 JavaScript | 📅 2026-06-17 *In Chinese* – The most comprehensive database of Chinese poetry
+* [chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) ⭐ 54,609 | 🐛 140 | 🌐 JavaScript | 📅 2026-06-17 *In Chinese* – The most comprehensive database of Chinese poetry
   * <http://shici.store>
 * [awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts) ⭐ 17,433 | 🐛 4 | 🌐 Python | 📅 2026-07-18 *In multiple languages* – GPT Image 2 prompts and examples for image generation, editing, and design.
   * <https://evolink.ai/gpt-image-2-prompts>
-* [awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) ⭐ 14,892 | 🐛 149 | 🌐 Ruby | 📅 2026-02-11 – Stock photography, video and illustration websites.
-* [Mind-Expanding-Books](https://github.com/hackerkid/Mind-Expanding-Books) ⭐ 14,627 | 🐛 32 | 🌐 JavaScript | 📅 2024-11-09 – Book recommendations across nonfiction and fiction.
+* [awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) ⭐ 14,894 | 🐛 149 | 🌐 Ruby | 📅 2026-02-11 – Stock photography, video and illustration websites.
+* [Mind-Expanding-Books](https://github.com/hackerkid/Mind-Expanding-Books) ⭐ 14,629 | 🐛 32 | 🌐 JavaScript | 📅 2024-11-09 – Book recommendations across nonfiction and fiction.
   * <http://books.vishnuks.com>
-* [awesome-scifi](https://github.com/sindresorhus/awesome-scifi) ⭐ 5,174 | 🐛 2 | 📅 2025-12-22 – Sci-Fi worth consuming.
+* [awesome-scifi](https://github.com/sindresorhus/awesome-scifi) ⭐ 5,175 | 🐛 2 | 📅 2025-12-22 – Sci-Fi worth consuming.
 * [awesome-mental-health](https://github.com/dreamingechoes/awesome-mental-health) ⭐ 3,699 | 🐛 62 | 🌐 HTML | 📅 2025-05-02 – Articles, websites and resources about mental health in the software industry.
   * <https://dreamingechoes.github.io/awesome-mental-health>
-* [open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology) ⭐ 2,592 | 🐛 95 | 📅 2026-11-20 – Worldwide open technology projects preserving a stable climate, energy supply and vital natural resources.
+* [open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology) ⭐ 2,592 | 🐛 96 | 📅 2026-11-29 – Worldwide open technology projects preserving a stable climate, energy supply and vital natural resources.
 * [awesome-images](https://github.com/heyalexej/awesome-images) ⭐ 2,520 | 🐛 16 | 📅 2026-07-06 – Free (stock) photo resources for your projects.
-* [awesome-japanese](https://github.com/yudataguy/awesome-japanese) ⭐ 2,426 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-25 – Japanese language learning resources.
+* [awesome-japanese](https://github.com/yudataguy/awesome-japanese) ⭐ 2,430 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-29 – Japanese language learning resources.
   * <https://awesome-japanese.japantv.app/>
 * [awesome-speaking](https://github.com/matteofigus/awesome-speaking) ⭐ 2,017 | 🐛 16 | 📅 2026-09-11 – Public speaking resources, including presentation techniques and finding speaking engagements.
-* [awesome-lockpicking](https://github.com/fabacab/awesome-lockpicking) ⭐ 1,969 | 🐛 14 | 📅 2022-06-28 – Guides, tools, and other resources related to the security and compromise of locks, safes, and keys.
-* [awesome-fantasy](https://github.com/RichardLitt/awesome-fantasy) ⭐ 1,631 | 🐛 0 | 📅 2026-10-01 – Fantasy literature worth reading.
+* [awesome-lockpicking](https://github.com/fabacab/awesome-lockpicking) ⭐ 1,968 | 🐛 14 | 📅 2022-06-28 – Guides, tools, and other resources related to the security and compromise of locks, safes, and keys.
+* [awesome-fantasy](https://github.com/RichardLitt/awesome-fantasy) ⭐ 1,632 | 🐛 0 | 📅 2026-10-01 – Fantasy literature worth reading.
 * [amas](https://github.com/sindresorhus/amas) ⭐ 1,483 | 🐛 0 | 📅 2024-12-01 – Awesome & Marvelous Amas (Ask Me Anything) on GitHub
 * [awesome-earth](https://github.com/philsturgeon/awesome-earth) ⭐ 1,425 | 🐛 24 | 🌐 JavaScript | 📅 2026-01-30 – Find ways to resolve the climate crisis.
 * [tacofancy](https://github.com/dansinker/tacofancy) ⭐ 1,306 | 🐛 15 | 🌐 CoffeeScript | 📅 2024-04-20 – community-driven taco repo. stars stars stars.
 * [awesome-hacking-locations](https://github.com/daviddias/awesome-hacking-locations) ⭐ 1,139 | 🐛 10 | 📅 2025-08-24 – Hacking places, organised by Country and City, listing if it features power and wifi.
-* [awesome-stock-trading](https://github.com/shi-rudo/awesome-stock-trading) ⭐ 972 | 🐛 7 | 📅 2026-10-13
+* [awesome-stock-trading](https://github.com/shi-rudo/awesome-stock-trading) ⭐ 973 | 🐛 8 | 📅 2026-10-13
 * [awesome-uncopyright](https://github.com/johnjago/awesome-uncopyright) ⭐ 653 | 🐛 6 | 📅 2024-05-30 – All things public domain
 * [awesome-maps](https://github.com/simsieg/awesome-maps) ⭐ 528 | 🐛 29 | 📅 2026-11-20 – Online geographic maps, including public transport, topography, and street views.
 * [stayinghomeclub](https://github.com/phildini/stayinghomeclub) ⭐ 486 | 🐛 49 | 🌐 Ruby | 📅 2023-04-12 – All the companies working from home or events changed because of covid-19.
   * <https://stayinghome.club>
 * [awesome-clean-tech](https://github.com/nglgzz/awesome-clean-tech) ⭐ 479 | 🐛 19 | 📅 2026-03-13 – Fighting climate change with technology.
 * [awesome-biology](https://github.com/raivivek/awesome-biology) ⭐ 462 | 🐛 5 | 📅 2026-05-17 – Learning resources, research papers, tools and other resources related to Biology.
-* [low-resource-languages](https://github.com/RichardLitt/low-resource-languages) ⭐ 462 | 🐛 3 | 🌐 TeX | 📅 2026-10-15 – Conservation, development, and documentation of endangered, minority, and low or under-resourced human languages.
+* [low-resource-languages](https://github.com/RichardLitt/low-resource-languages) ⭐ 462 | 🐛 1 | 🌐 TeX | 📅 2026-11-29 – Conservation, development, and documentation of endangered, minority, and low or under-resourced human languages.
 * [awesome-lego](https://github.com/ad-si/awesome-lego) ⭐ 444 | 🐛 0 | 📅 2026-11-02
 * [warren](https://github.com/torchhound/warren) ⭐ 408 | 🐛 0 | 🌐 Python | 📅 2018-10-12 – Interesting and deep corners of the internet to explore.
 * [awesome-board-games](https://github.com/edm00se/awesome-board-games) ⭐ 397 | 🐛 10 | 🌐 JavaScript | 📅 2026-09-03
@@ -58,7 +58,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-philosophy](https://github.com/HussainAther/awesome-philosophy) ⭐ 297 | 🐛 2 | 📅 2026-11-06
 * [guitarspecs](https://github.com/gitfrage/guitarspecs) ⭐ 292 | 🐛 0 | 🌐 HTML | 📅 2023-06-25 – Electric guitar's parts specs
   * <https://gitfrage.github.io/guitarspecs/>
-* [awesome-steam](https://github.com/RahulBirCodes/awesome-steam) ⭐ 289 | 🐛 15 | 📅 2026-11-23 by @RahulBirCodes – Science, technology, engineering, art, and math resources for students and teachers.
+* [awesome-steam](https://github.com/RahulBirCodes/awesome-steam) ⭐ 290 | 🐛 16 | 📅 2026-11-23 by @RahulBirCodes – Science, technology, engineering, art, and math resources for students and teachers.
   * <https://awesomesteam.org>
 * [SiliconValleyThingsToDo](https://github.com/cjbarber/SiliconValleyThingsToDo) ⭐ 203 | 🐛 0 | 📅 2014-11-14
 * [Sustainable-Earth](https://github.com/bizz84/Sustainable-Earth) ⭐ 199 | 🐛 18 | 🌐 Ruby | 📅 2020-10-03 – All things sustainable
@@ -68,13 +68,13 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-space-books](https://github.com/Hunter-Github/awesome-space-books) ⭐ 174 | 🐛 6 | 📅 2024-04-12 – Space exploration related book.
 * [awesome-theravada](https://github.com/johnjago/awesome-theravada) ⭐ 170 | 🐛 2 | 📅 2023-07-13 – Theravada Buddhist teachings
 * [awesome-astrophotography](https://github.com/lunohodov/awesome-astrophotography) ⭐ 168 | 🐛 7 | 📅 2026-10-27 – Photography of astronomical objects, celestial events, or areas of the night sky.
+* [awesome-eu-ai-act](https://github.com/GenAI-Gurus/awesome-eu-ai-act) ⭐ 151 | 🐛 43 | 📅 2026-11-08 – Official sources, tools, templates, and guides for EU AI Act compliance.
 * [awesome-social-enterprise](https://github.com/RayBB/awesome-social-enterprise) ⭐ 150 | 🐛 0 | 📅 2024-12-23 – Building an organization primarily focused on social impact that is at least partially self-funded.
-* [awesome-eu-ai-act](https://github.com/GenAI-Gurus/awesome-eu-ai-act) ⭐ 149 | 🐛 42 | 📅 2026-11-08 – Official sources, tools, templates, and guides for EU AI Act compliance.
 * [awesome-reddit-channels](https://github.com/MadhuNimmo/awesome-reddit-channels) ⭐ 148 | 🐛 3 | 📅 2023-10-19 – Reddit Channels every programmer must follow.
 * [sf-vegetarian-restaurants](https://github.com/mojombo/sf-vegetarian-restaurants) ⭐ 143 | 🐛 0 | 📅 2011-07-13
-* [the-DLES](https://github.com/aukspot/dles) ⭐ 136 | 🐛 176 | 🌐 Svelte | 📅 2026-11-25 – Hundreds of free daily web games inspired by Wordle and FoodGuessr.
+* [the-DLES](https://github.com/aukspot/dles) ⭐ 136 | 🐛 177 | 🌐 Svelte | 📅 2026-11-30 – Hundreds of free daily web games inspired by Wordle and FoodGuessr.
   * <https://dles.aukspot.com>
-* [awesome-space](https://github.com/elburz/awesome-space) ⭐ 132 | 🐛 2 | 📅 2026-10-17 – Outer Space.
+* [awesome-space](https://github.com/elburz/awesome-space) ⭐ 132 | 🐛 3 | 📅 2026-10-17 – Outer Space.
 * [lawyersongithub](https://github.com/dpp/lawyersongithub) ⭐ 129 | 🐛 46 | 📅 2019-06-24 – A club full of lawyers who also have GitHub accounts.
 * [isaacs/reading-list](https://github.com/isaacs/reading-list) ⭐ 127 | 🐛 2 | 📅 2022-02-27 – [isaac](https://github.com/isaacs)'s reading list.
 * [cocktails](https://github.com/balevine/cocktails) ⭐ 122 | 🐛 3 | 📅 2021-04-04
@@ -108,7 +108,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [corporate-logos](https://github.com/marketreef/corporate-logos) ⭐ 32 | 🐛 3 | 📅 2023-10-22 – Curated repo of publicly listed co. logos, identified by ticker. *Almost 1500 logos*
 * [global-reports](https://github.com/andressoop/global-reports) ⭐ 29 | 🐛 0 | 📅 2026-09-02 – Major global reports published by international organisations
 * [awesome-animal-care](https://github.com/omkar-foss/awesome-animal-care) ⭐ 23 | 🐛 0 | 📅 2026-10-26 – Caring for dogs, cats, fishes, horses, parrots, and others.
-* [discord-listings](https://github.com/angrymouse/discord-listings) ⭐ 22 | 🐛 0 | 📅 2021-09-15 – Places where to promote Discord servers.
+* [discord-listings](https://github.com/angrymouse/discord-listings) ⭐ 22 | 🐛 1 | 📅 2021-09-15 – Places where to promote Discord servers.
 * [4dayweek](https://github.com/rafaelcamargo/4dayweek) ⭐ 21 | 🐛 0 | 🌐 JavaScript | 📅 2024-06-18 – Companies friendly to the 4-day workweek.
   * <https://4dayweek.rafaelcamargo.com/>
 * [baby-sleep](https://github.com/simple10/baby-sleep) ⭐ 18 | 🐛 0 | 📅 2014-10-19 – Baby sleep guides and summarized articles.
@@ -136,115 +136,115 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 
 ## Technical
 
-* [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) ⭐ 566,234 | 🐛 647 | 🌐 Markdown | 📅 2026-11-19 – Build your own (insert technology here)
-* [public-apis](https://github.com/public-apis/public-apis) ⭐ 501,956 | 🐛 3,069 | 🌐 Python | 📅 2026-11-27 – JSON APIs for use in web development.
-* [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) ⭐ 459,710 | 🐛 147 | 🌐 TypeScript | 📅 2026-11-27 – Open Source, Free Full Stack Training with hours of coding challenges, projects, and certifications.
+* [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) ⭐ 566,424 | 🐛 649 | 🌐 Markdown | 📅 2026-11-19 – Build your own (insert technology here)
+* [public-apis](https://github.com/public-apis/public-apis) ⭐ 502,113 | 🐛 3,035 | 🌐 Python | 📅 2026-11-29 – JSON APIs for use in web development.
+* [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) ⭐ 459,743 | 🐛 154 | 🌐 TypeScript | 📅 2026-11-27 – Open Source, Free Full Stack Training with hours of coding challenges, projects, and certifications.
   * <https://www.freecodecamp.org/>
-* [free-programming-books](https://github.com/EbookFoundation/free-programming-books) ⭐ 402,424 | 🐛 124 | 🌐 Python | 📅 2026-11-27 *In multiple languages* – Free programming books organized into language-specific collections.
+* [free-programming-books](https://github.com/EbookFoundation/free-programming-books) ⭐ 402,484 | 🐛 135 | 🌐 Python | 📅 2026-11-27 *In multiple languages* – Free programming books organized into language-specific collections.
   * <http://resrc.io/list/10/list-of-free-programming-books/>
-* [project-based-learning](https://github.com/practical-tutorials/project-based-learning) ⭐ 290,656 | 🐛 215 | 🌐 Python | 📅 2026-11-23 – Programming tutorials to build an application from scratch.
-* [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) ⭐ 262,162 | 🐛 189 | 📅 2024-11-19 – Inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
-* [computer-science](https://github.com/ossu/computer-science) ⭐ 211,651 | 🐛 33 | 🌐 HTML | 📅 2026-11-09 – Path to a free self-taught graduation in Computer Science.
-* [iptv](https://github.com/iptv-org/iptv) ⭐ 144,882 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-29 – 5000+ publicly available IPTV channels from all over the world.
-* [free-for-dev](https://github.com/ripienaar/free-for-dev) ⭐ 144,296 | 🐛 12 | 🌐 HTML | 📅 2026-11-28 – Software, SaaS, PaaS etc offerings that have free tiers for devs.
+* [project-based-learning](https://github.com/practical-tutorials/project-based-learning) ⭐ 290,700 | 🐛 216 | 🌐 Python | 📅 2026-11-23 – Programming tutorials to build an application from scratch.
+* [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) ⭐ 262,419 | 🐛 190 | 📅 2024-11-19 – Inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
+* [computer-science](https://github.com/ossu/computer-science) ⭐ 211,685 | 🐛 34 | 🌐 HTML | 📅 2026-11-09 – Path to a free self-taught graduation in Computer Science.
+* [iptv](https://github.com/iptv-org/iptv) ⭐ 144,939 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 – 5000+ publicly available IPTV channels from all over the world.
+* [free-for-dev](https://github.com/ripienaar/free-for-dev) ⭐ 144,455 | 🐛 11 | 🌐 HTML | 📅 2026-11-29 – Software, SaaS, PaaS etc offerings that have free tiers for devs.
   * <https://free-for.dev/>
-* [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) ⭐ 129,633 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-17 – JavaScript snippets you can understand in 30 seconds or less.
+* [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) ⭐ 129,642 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-17 – JavaScript snippets you can understand in 30 seconds or less.
   * <https://30secondsofcode.org/>
-* [free-programming-books-zh\_CN](https://github.com/justjavac/free-programming-books-zh_CN) ⭐ 119,728 | 🐛 9 | 📅 2026-07-29 *In Chinese*
-* [papers-we-love](https://github.com/papers-we-love/papers-we-love) ⭐ 111,949 | 🐛 4 | 🌐 Shell | 📅 2026-10-28 – Papers from the computer science community to read and discuss. (Contains actual papers)
-* [every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) ⭐ 100,705 | 🐛 30 | 📅 2025-12-29 – (Mostly) technical things every software developer should know.
-* [app-ideas](https://github.com/florinpop17/app-ideas) ⭐ 98,778 | 🐛 603 | 📅 2025-10-11 – Application ideas which can be used to improve your coding skills.
-* [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) ⭐ 85,085 | 🐛 4 | 📅 2026-11-28 – Computer Science courses with video lectures.
-* [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) ⭐ 83,033 | 🐛 41 | 🌐 Python | 📅 2026-10-30 – Useful payloads and bypasses for Web Application Security and Pentest/CTF
+* [free-programming-books-zh\_CN](https://github.com/justjavac/free-programming-books-zh_CN) ⭐ 119,732 | 🐛 9 | 📅 2026-07-29 *In Chinese*
+* [papers-we-love](https://github.com/papers-we-love/papers-we-love) ⭐ 111,970 | 🐛 4 | 🌐 Shell | 📅 2026-10-28 – Papers from the computer science community to read and discuss. (Contains actual papers)
+* [every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) ⭐ 100,702 | 🐛 30 | 📅 2025-12-29 – (Mostly) technical things every software developer should know.
+* [app-ideas](https://github.com/florinpop17/app-ideas) ⭐ 98,796 | 🐛 603 | 📅 2025-10-11 – Application ideas which can be used to improve your coding skills.
+* [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) ⭐ 85,096 | 🐛 4 | 📅 2026-11-28 – Computer Science courses with video lectures.
+* [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) ⭐ 83,060 | 🐛 41 | 🌐 Python | 📅 2026-10-30 – Useful payloads and bypasses for Web Application Security and Pentest/CTF
 * [Best-websites-a-programmer-should-visit](https://github.com/sdmg15/Best-websites-a-programmer-should-visit) ⚠️ Archived
-* [SecLists](https://github.com/danielmiessler/SecLists) ⭐ 75,022 | 🐛 13 | 🌐 PHP | 📅 2026-11-28 – Lists used during security assessments: usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, etc.
-* [interviews](https://github.com/kdn251/interviews) ⭐ 65,583 | 🐛 131 | 🌐 Java | 📅 2025-05-12 – Your personal guide to Software Engineering technical interviews.
-* [architect-awesome](https://github.com/xingshaocheng/architect-awesome) ⭐ 60,842 | 🐛 64 | 📅 2024-04-11 *In Chinese* – 后端架构师技术图谱 (Backend architecture resources and roadmaps).
-* [Front-end-Developer-Interview-Questions](https://github.com/h5bp/Front-end-Developer-Interview-Questions) ⭐ 60,837 | 🐛 46 | 🌐 Nunjucks | 📅 2026-11-13 – Helpful front-end related questions you can use to interview potential candidates, test yourself or completely ignore.
+* [SecLists](https://github.com/danielmiessler/SecLists) ⭐ 75,043 | 🐛 13 | 🌐 PHP | 📅 2026-11-29 – Lists used during security assessments: usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, etc.
+* [interviews](https://github.com/kdn251/interviews) ⭐ 65,581 | 🐛 131 | 🌐 Java | 📅 2025-05-12 – Your personal guide to Software Engineering technical interviews.
+* [architect-awesome](https://github.com/xingshaocheng/architect-awesome) ⭐ 60,843 | 🐛 64 | 📅 2024-04-11 *In Chinese* – 后端架构师技术图谱 (Backend architecture resources and roadmaps).
+* [Front-end-Developer-Interview-Questions](https://github.com/h5bp/Front-end-Developer-Interview-Questions) ⭐ 60,833 | 🐛 46 | 🌐 Nunjucks | 📅 2026-11-13 – Helpful front-end related questions you can use to interview potential candidates, test yourself or completely ignore.
   * Available in [various translations](https://h5bp.org/Front-end-Developer-Interview-Questions/translations/)
-* [github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) ⭐ 60,661 | 🐛 51 | 📅 2024-04-15 – Cool features of Git and GitHub.
-* [hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) ⭐ 53,743 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-14 – Companies that don't have a broken hiring process.
-* [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) ⭐ 53,530 | 🐛 5 | 📅 2026-11-28
+* [github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) ⭐ 60,685 | 🐛 51 | 📅 2024-04-15 – Cool features of Git and GitHub.
+* [hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) ⭐ 53,757 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-14 – Companies that don't have a broken hiring process.
+* [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) ⭐ 53,546 | 🐛 6 | 📅 2026-11-30
 * [professional-programming](https://github.com/charlax/professional-programming) ⭐ 51,711 | 🐛 5 | 🌐 Python | 📅 2026-11-25 – Learning resources for curious software engineers.
-* [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) ⭐ 51,596 | 🐛 28 | 📅 2026-11-27
-* [Projects](https://github.com/karan/Projects) ⭐ 48,126 | 🐛 123 | 📅 2024-08-14 – Practical projects that anyone can solve in any programming language.
-* [frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) ⭐ 47,934 | 🐛 143 | 📅 2024-05-21
+* [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) ⭐ 51,611 | 🐛 8 | 📅 2026-11-29
+* [Projects](https://github.com/karan/Projects) ⭐ 48,124 | 🐛 123 | 📅 2024-08-14 – Practical projects that anyone can solve in any programming language.
+* [frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) ⭐ 47,940 | 🐛 143 | 📅 2024-05-21
 * [big-list-of-naughty-strings](https://github.com/minimaxir/big-list-of-naughty-strings) ⭐ 47,721 | 🐛 109 | 🌐 Python | 📅 2024-04-18 – Strings which have a high probability of causing issues when used as user-input data.
-* [remote-jobs](https://github.com/remoteintech/remote-jobs) ⭐ 41,223 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-20 – Semi to fully remote-friendly companies in tech.
-* [engineering-blogs](https://github.com/kilimchoi/engineering-blogs) ⭐ 39,057 | 🐛 152 | 🌐 Ruby | 📅 2024-08-21
-* [Clone-Wars](https://github.com/GorvGoyl/Clone-Wars) ⭐ 37,343 | 🐛 40 | 📅 2024-08-06 – Open-source clones of popular sites.
+* [remote-jobs](https://github.com/remoteintech/remote-jobs) ⭐ 41,228 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-20 – Semi to fully remote-friendly companies in tech.
+* [engineering-blogs](https://github.com/kilimchoi/engineering-blogs) ⭐ 39,062 | 🐛 152 | 🌐 Ruby | 📅 2024-08-21
+* [Clone-Wars](https://github.com/GorvGoyl/Clone-Wars) ⭐ 37,345 | 🐛 41 | 📅 2024-08-06 – Open-source clones of popular sites.
 * [android-open-project](https://github.com/Trinea/android-open-project) ⭐ 31,820 | 🐛 34 | 📅 2026-03-25 *In English and Chinese* – Collect and classify android open source projects.
-* [applied-ml](https://github.com/eugeneyan/applied-ml) ⭐ 30,990 | 🐛 12 | 📅 2024-07-18 – Data science & machine learning in production.
-* [css-protips](https://github.com/AllThingsSmitty/css-protips) ⭐ 30,309 | 🐛 1 | 📅 2026-09-23
+* [applied-ml](https://github.com/eugeneyan/applied-ml) ⭐ 31,000 | 🐛 12 | 📅 2024-07-18 – Data science & machine learning in production.
+* [css-protips](https://github.com/AllThingsSmitty/css-protips) ⭐ 30,310 | 🐛 1 | 📅 2026-09-23
 * [reverse-interview](https://github.com/viraptor/reverse-interview) ⭐ 28,671 | 🐛 23 | 📅 2025-02-19 – Questions to ask the company during your interview
-* [go-patterns](https://github.com/tmrts/go-patterns) ⭐ 28,353 | 🐛 64 | 🌐 Go | 📅 2024-05-14 – Go design patterns, recipes and idioms
-* [hacker-laws](https://github.com/dwmkerr/hacker-laws) ⭐ 27,367 | 🐛 156 | 🌐 HTML | 📅 2026-11-25 – Laws, Theories, Principles and Patterns that developers will find useful.
-* [datasciencemasters](https://github.com/datasciencemasters/go) ⭐ 26,421 | 🐛 42 | 📅 2023-12-03 – The Curriculum for learning Data Science, Open Source and at your fingertips.
+* [go-patterns](https://github.com/tmrts/go-patterns) ⭐ 28,357 | 🐛 64 | 🌐 Go | 📅 2024-05-14 – Go design patterns, recipes and idioms
+* [hacker-laws](https://github.com/dwmkerr/hacker-laws) ⭐ 27,667 | 🐛 159 | 🌐 HTML | 📅 2026-11-25 – Laws, Theories, Principles and Patterns that developers will find useful.
+* [datasciencemasters](https://github.com/datasciencemasters/go) ⭐ 26,423 | 🐛 42 | 📅 2023-12-03 – The Curriculum for learning Data Science, Open Source and at your fingertips.
   * <http://datasciencemasters.org/>
 * [games](https://github.com/leereilly/games) ⚠️ Archived – Video games, add-ons, maps, and related projects hosted on GitHub.
-* [personal-security-checklist](https://github.com/Lissy93/personal-security-checklist) ⭐ 22,907 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-01 – 100+ tips for protecting digital security and privacy
+* [personal-security-checklist](https://github.com/Lissy93/personal-security-checklist) ⭐ 22,919 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-01 – 100+ tips for protecting digital security and privacy
 * [tips](https://github.com/git-tips/tips) ⭐ 21,724 | 🐛 5 | 🌐 JavaScript | 📅 2026-10-31 – Most commonly used git tips and tricks.
   * <http://git.io/git-tips>
-* [HarmonyOS](https://github.com/Awesome-HarmonyOS/HarmonyOS) ⭐ 20,041 | 🐛 51 | 🌐 C | 📅 2024-07-19 – [HarmonyOS](https://www.harmonyos.com/en/) by Huawei
-* [GoBooks](https://github.com/dariubs/GoBooks) ⭐ 19,805 | 🐛 1 | 🌐 Go | 📅 2026-10-14 *In multiple languages*
-* [quick-look-plugins](https://github.com/sindresorhus/quick-look-plugins) ⭐ 18,818 | 🐛 5 | 📅 2026-07-25 – macOS Quick Look plugins for developers
-* [learn-python](https://github.com/trekhleb/learn-python) ⭐ 18,618 | 🐛 44 | 🌐 Python | 📅 2026-04-06 by @trekhleb – Python programming language examples, organized by topic with explanations.
-* [Machine-Learning-Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials) ⭐ 18,393 | 🐛 48 | 📅 2024-06-12 – Machine Learning and Deep Learning Tutorials
+* [HarmonyOS](https://github.com/Awesome-HarmonyOS/HarmonyOS) ⭐ 20,045 | 🐛 51 | 🌐 C | 📅 2024-07-19 – [HarmonyOS](https://www.harmonyos.com/en/) by Huawei
+* [GoBooks](https://github.com/dariubs/GoBooks) ⭐ 19,811 | 🐛 1 | 🌐 Go | 📅 2026-10-14 *In multiple languages*
+* [quick-look-plugins](https://github.com/sindresorhus/quick-look-plugins) ⭐ 18,820 | 🐛 5 | 📅 2026-07-25 – macOS Quick Look plugins for developers
+* [learn-python](https://github.com/trekhleb/learn-python) ⭐ 18,622 | 🐛 44 | 🌐 Python | 📅 2026-04-06 by @trekhleb – Python programming language examples, organized by topic with explanations.
+* [Machine-Learning-Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials) ⭐ 18,395 | 🐛 48 | 📅 2024-06-12 – Machine Learning and Deep Learning Tutorials
 * [vim-galore](https://github.com/mhinz/vim-galore) ⭐ 18,071 | 🐛 14 | 🌐 Vim script | 📅 2023-12-22
-* [fks](https://github.com/JacksonTian/fks) ⭐ 17,895 | 🐛 16 | 🌐 JavaScript | 📅 2023-12-08 *In Chinese* – Frontend Knowledge Structure.
-* [magictools](https://github.com/ellisonleao/magictools) ⭐ 17,895 | 🐛 2 | 🌐 Markdown | 📅 2026-11-28 – Game Development resources to make magic happen.
-* [Best-App](https://github.com/hzlzh/Best-App) ⭐ 17,588 | 🐛 296 | 📅 2026-03-17 *In Chinese* – Recommendations for best desktop and mobile apps.
-* [ToolsOfTheTrade](https://github.com/cjbarber/ToolsOfTheTrade) ⭐ 17,239 | 🐛 11 | 📅 2026-10-22 – Tools of The Trade, from Hacker News.
-* [public-api-lists](https://github.com/public-api-lists/public-api-lists) ⭐ 16,486 | 🐛 288 | 📅 2026-09-14 – Free APIs for use in software and web development (fork of [public-apis](https://github.com/public-apis/public-apis) ⭐ 501,956 | 🐛 3,069 | 🌐 Python | 📅 2026-11-27)
-* [Qix](https://github.com/ty4z2008/Qix) ⭐ 15,250 | 🐛 0 | 📅 2026-09-06 *In Chinese* – Node, Golang, Machine Learning, PostgreSQL.
+* [magictools](https://github.com/ellisonleao/magictools) ⭐ 17,903 | 🐛 3 | 🌐 Markdown | 📅 2026-11-28 – Game Development resources to make magic happen.
+* [fks](https://github.com/JacksonTian/fks) ⭐ 17,892 | 🐛 16 | 🌐 JavaScript | 📅 2023-12-08 *In Chinese* – Frontend Knowledge Structure.
+* [Best-App](https://github.com/hzlzh/Best-App) ⭐ 17,586 | 🐛 297 | 📅 2026-03-17 *In Chinese* – Recommendations for best desktop and mobile apps.
+* [ToolsOfTheTrade](https://github.com/cjbarber/ToolsOfTheTrade) ⭐ 17,239 | 🐛 12 | 📅 2026-10-22 – Tools of The Trade, from Hacker News.
+* [public-api-lists](https://github.com/public-api-lists/public-api-lists) ⭐ 16,491 | 🐛 299 | 📅 2026-09-14 – Free APIs for use in software and web development (fork of [public-apis](https://github.com/public-apis/public-apis) ⭐ 502,113 | 🐛 3,035 | 🌐 Python | 📅 2026-11-29)
+* [Qix](https://github.com/ty4z2008/Qix) ⭐ 15,252 | 🐛 0 | 📅 2026-09-06 *In Chinese* – Node, Golang, Machine Learning, PostgreSQL.
 * [frontend-challenges](https://github.com/felipefialho/frontend-challenges) ⭐ 15,047 | 🐛 3 | 📅 2026-10-09 – Playful challenges for job applicants to test your knowledge.
-* [static-analysis](https://github.com/analysis-tools-dev/static-analysis) ⭐ 14,929 | 🐛 0 | 🌐 Rust | 📅 2026-11-23 – Static analysis tools, linters and code quality checkers
-* [til](https://github.com/jbranchaud/til) ⭐ 14,168 | 🐛 23 | 🌐 Vim Script | 📅 2026-11-28 – Today I Learned.
-* [Best-websites-a-programmer-should-visit-zh](https://github.com/tuteng/Best-websites-a-programmer-should-visit-zh) ⭐ 13,752 | 🐛 17 | 📅 2024-08-15 *In Chinese* – 程序员应该访问的最佳网站中文版
-* [js-must-watch](https://github.com/bolshchikov/js-must-watch) ⭐ 13,658 | 🐛 0 | 📅 2022-01-20 – Must-watch videos about javascript.
-* [Badges4-README.md-Profile](https://github.com/alexandresanlim/Badges4-README.md-Profile) ⭐ 13,617 | 🐛 56 | 🌐 Markdown | 📅 2026-11-12 – Badges for GitHub profiles.
+* [static-analysis](https://github.com/analysis-tools-dev/static-analysis) ⭐ 14,932 | 🐛 0 | 🌐 Rust | 📅 2026-11-23 – Static analysis tools, linters and code quality checkers
+* [til](https://github.com/jbranchaud/til) ⭐ 14,169 | 🐛 23 | 🌐 Vim Script | 📅 2026-11-29 – Today I Learned.
+* [Best-websites-a-programmer-should-visit-zh](https://github.com/tuteng/Best-websites-a-programmer-should-visit-zh) ⭐ 13,751 | 🐛 17 | 📅 2024-08-15 *In Chinese* – 程序员应该访问的最佳网站中文版
+* [js-must-watch](https://github.com/bolshchikov/js-must-watch) ⭐ 13,659 | 🐛 0 | 📅 2022-01-20 – Must-watch videos about javascript.
+* [Badges4-README.md-Profile](https://github.com/alexandresanlim/Badges4-README.md-Profile) ⭐ 13,619 | 🐛 56 | 🌐 Markdown | 📅 2026-11-12 – Badges for GitHub profiles.
 * [Marketing-for-Engineers](https://github.com/goabstract/Marketing-for-Engineers) ⚠️ Archived – Marketing articles & tools to grow your product.
-* [htaccess](https://github.com/phanan/htaccess) ⭐ 13,204 | 🐛 12 | 📅 2026-03-06 – Useful .htaccess snippets.
-* [terminals-are-sexy](https://github.com/k4m4/terminals-are-sexy) ⭐ 13,167 | 🐛 158 | 🌐 Shell | 📅 2024-07-26 – Terminal frameworks, plugins & resources for CLI lovers.
+* [htaccess](https://github.com/phanan/htaccess) ⭐ 13,206 | 🐛 12 | 📅 2026-03-06 – Useful .htaccess snippets.
+* [terminals-are-sexy](https://github.com/k4m4/terminals-are-sexy) ⭐ 13,166 | 🐛 159 | 🌐 Shell | 📅 2024-07-26 – Terminal frameworks, plugins & resources for CLI lovers.
   * <https://terminalsare.sexy/>
-* [fmhy/edit](https://github.com/fmhy/edit) ⭐ 13,013 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-29 – The largest collection of free stuff on the internet.
+* [fmhy/edit](https://github.com/fmhy/edit) ⭐ 13,025 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-30 – The largest collection of free stuff on the internet.
   * <https://fmhy.net/>
-* [open-llms](https://github.com/eugeneyan/open-llms) ⭐ 12,881 | 🐛 12 | 📅 2025-02-13 – Open Large Language Models available for commercial use.
-* [post-mortems](https://github.com/danluu/post-mortems) ⭐ 12,761 | 🐛 11 | 📅 2026-08-31
+* [open-llms](https://github.com/eugeneyan/open-llms) ⭐ 12,882 | 🐛 12 | 📅 2025-02-13 – Open Large Language Models available for commercial use.
+* [post-mortems](https://github.com/danluu/post-mortems) ⭐ 12,766 | 🐛 11 | 📅 2026-08-31
 * [stack-on-a-budget](https://github.com/255kb/stack-on-a-budget) ⭐ 12,498 | 🐛 0 | 📅 2026-11-28 – Services with great free tiers for developers on a budget
 * [jstips](https://github.com/loverajoel/jstips) ⭐ 12,402 | 🐛 9 | 📅 2025-04-26
   * <http://jstips.co>
-* [learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs) ⭐ 12,391 | 🐛 274 | 🌐 Markdown | 📅 2026-09-21 – Code documentation written as code!
+* [learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs) ⭐ 12,392 | 🐛 276 | 🌐 Markdown | 📅 2026-09-21 – Code documentation written as code!
   * <https://learnxinyminutes.com/>
 * [Resources-for-Beginner-Bug-Bounty-Hunters](https://github.com/nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters) ⭐ 12,371 | 🐛 50 | 📅 2024-07-23 – Getting started with bug bounties.
 * [30-seconds-of-interviews](https://github.com/Chalarangelo/30-seconds-of-interviews) ⚠️ Archived – Common interview questions to help you prepare for your next interview.
-* [movies-for-hackers](https://github.com/k4m4/movies-for-hackers) ⭐ 12,029 | 🐛 123 | 🌐 Shell | 📅 2024-08-01
+* [movies-for-hackers](https://github.com/k4m4/movies-for-hackers) ⭐ 12,032 | 🐛 123 | 🌐 Shell | 📅 2024-08-01
   * <https://hackermovie.club/>
 * [dive-into-machine-learning](https://github.com/dive-into-machine-learning/dive-into-machine-learning) ⚠️ Archived – Dive into Machine Learning with Python Jupyter notebook and scikit-learn
 * [AngularJS-Learning](https://github.com/jmcunningham/AngularJS-Learning) ⚠️ Archived
-* [open-source-android-apps](https://github.com/pcqpcq/open-source-android-apps) ⭐ 10,620 | 🐛 7 | 🌐 Python | 📅 2026-11-29
+* [open-source-android-apps](https://github.com/pcqpcq/open-source-android-apps) ⭐ 10,622 | 🐛 0 | 🌐 Python | 📅 2026-11-30
 * [android-tech-frontier](https://github.com/hehonghui/android-tech-frontier) ⭐ 10,571 | 🐛 12 | 📅 2021-02-05 *In Chinese* – Translation of articles about Android development.
-* [android-security-awesome](https://github.com/ashishb/android-security-awesome) ⭐ 9,866 | 🐛 2 | 🌐 Makefile | 📅 2026-11-24 – “A lot of work is happening in academia and industry on tools to perform dynamic analysis, static analysis and reverse engineering of android apps.”
+* [android-security-awesome](https://github.com/ashishb/android-security-awesome) ⭐ 9,868 | 🐛 1 | 🌐 Makefile | 📅 2026-11-29 – “A lot of work is happening in academia and industry on tools to perform dynamic analysis, static analysis and reverse engineering of android apps.”
 * [spark-joy](https://github.com/swyxio/spark-joy) ⚠️ Archived – Add design flair, user delight, and whimsy to your product.
-* [1on1-questions](https://github.com/VGraupera/1on1-questions) ⭐ 9,624 | 🐛 3 | 🌐 JavaScript | 📅 2023-03-18 – 1 on 1 meeting questions.
+* [1on1-questions](https://github.com/VGraupera/1on1-questions) ⭐ 9,625 | 🐛 3 | 🌐 JavaScript | 📅 2023-03-18 – 1 on 1 meeting questions.
 * [beautiful-docs](https://github.com/matheusfelipeog/beautiful-docs) ⭐ 9,552 | 🐛 5 | 📅 2026-11-05 – Pointers to useful, well-written, and otherwise beautiful documentation.
-* [my-arsenal-of-aws-security-tools](https://github.com/toniblyx/my-arsenal-of-aws-security-tools) ⭐ 9,543 | 🐛 17 | 🌐 Shell | 📅 2026-10-02 – Open source tools for AWS security: defensive, offensive, auditing, DFIR, etc.
+* [my-arsenal-of-aws-security-tools](https://github.com/toniblyx/my-arsenal-of-aws-security-tools) ⭐ 9,542 | 🐛 17 | 🌐 Shell | 📅 2026-10-02 – Open source tools for AWS security: defensive, offensive, auditing, DFIR, etc.
 * [javascript-patterns](https://github.com/chuanxshi/javascript-patterns) ⭐ 9,339 | 🐛 20 | 🌐 HTML | 📅 2024-07-18
   * <http://shichuan.github.io/javascript-patterns/>
-* [ai-collection](https://github.com/ai-collection/ai-collection) ⭐ 9,296 | 🐛 30 | 📅 2026-11-27 – Generative AI applications and tools.
-* [alternative-front-ends](https://github.com/mendel5/alternative-front-ends) ⭐ 9,269 | 🐛 112 | 📅 2024-08-18 – Alternative open source front-ends for popular internet platforms (e.g. YouTube, Twitter, etc.).
-* [frontend-stuff](https://github.com/moklick/frontend-stuff) ⭐ 8,948 | 🐛 22 | 📅 2024-06-26 – Framework/libraries/tools to use when building things on the web. Mostly Javascript stuff.
+* [ai-collection](https://github.com/ai-collection/ai-collection) ⭐ 9,297 | 🐛 31 | 📅 2026-11-27 – Generative AI applications and tools.
+* [alternative-front-ends](https://github.com/mendel5/alternative-front-ends) ⭐ 9,270 | 🐛 112 | 📅 2024-08-18 – Alternative open source front-ends for popular internet platforms (e.g. YouTube, Twitter, etc.).
+* [frontend-stuff](https://github.com/moklick/frontend-stuff) ⭐ 8,947 | 🐛 22 | 📅 2024-06-26 – Framework/libraries/tools to use when building things on the web. Mostly Javascript stuff.
 * [MultiplayerNetworkingResources](https://github.com/0xFA11/MultiplayerNetworkingResources) ⭐ 8,800 | 🐛 6 | 🌐 C | 📅 2026-08-27 – Game Network Programming
-* [PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup) ⭐ 8,534 | 🐛 67 | 📅 2026-08-29 – “Where can I post my startup to get beta users?”
+* [PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup) ⭐ 8,535 | 🐛 70 | 📅 2026-08-29 – “Where can I post my startup to get beta users?”
 * [degoogle](https://github.com/tycrek/degoogle) ⚠️ Archived – Alternatives to Google's products.
-* [AndroidDevTools](https://github.com/inferjay/AndroidDevTools) ⭐ 8,067 | 🐛 4 | 🌐 Python | 📅 2026-11-27 *In Chinese* – SDK, development tools, libraries, and resources.
+* [AndroidDevTools](https://github.com/inferjay/AndroidDevTools) ⭐ 8,068 | 🐛 4 | 🌐 Python | 📅 2026-11-27 *In Chinese* – SDK, development tools, libraries, and resources.
   * <http://www.androiddevtools.cn/>
 * [learnhaskell](https://github.com/bitemyapp/learnhaskell) ⭐ 8,031 | 🐛 13 | 🌐 Makefile | 📅 2026-07-20 – Resources for the Haskell programming language.
 * [idiomatic-rust](https://github.com/mre/idiomatic-rust) ⭐ 7,920 | 🐛 1 | 🌐 Rust | 📅 2026-02-12 – Articles, talks, and repositories teaching idiomatic code in the Rust programming language.
   * <http://idiomatic.rs>
 * [easy-application](https://github.com/j-delaney/easy-application) ⚠️ Archived – Software engineering companies that are easy to apply to.
-* [trip-to-iOS](https://github.com/Aufree/trip-to-iOS) ⭐ 7,864 | 🐛 4 | 🌐 Objective-C | 📅 2022-05-17 *In Chinese* – Delightful iOS resources.
-* [awful-ai](https://github.com/daviddao/awful-ai) ⭐ 7,605 | 🐛 26 | 📅 2025-02-20 – Current scary usages of AI, hoping to raise awareness to its misuses in society.
+* [trip-to-iOS](https://github.com/Aufree/trip-to-iOS) ⭐ 7,863 | 🐛 4 | 🌐 Objective-C | 📅 2022-05-17 *In Chinese* – Delightful iOS resources.
+* [awful-ai](https://github.com/daviddao/awful-ai) ⭐ 7,606 | 🐛 26 | 📅 2025-02-20 – Current scary usages of AI, hoping to raise awareness to its misuses in society.
 * [git-cheat-sheet](https://github.com/arslanbilal/git-cheat-sheet) ⭐ 7,498 | 🐛 0 | 📅 2026-11-05 *In multiple languages* – git and git flow cheat sheet
 * [frontend-case-studies](https://github.com/andrew--r/frontend-case-studies) ⭐ 7,436 | 🐛 16 | 🌐 Astro | 📅 2026-11-15 – Technical talks and articles about real world enterprise frontend development.
 * [programming-talks](https://github.com/hellerve/programming-talks) ⭐ 7,370 | 🐛 2 | 🌐 Python | 📅 2026-10-15
@@ -254,101 +254,101 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [translations](https://github.com/oldratlee/translations) ⭐ 6,910 | 🐛 27 | 📅 2025-03-09 – Chinese translations for classic IT resources.
 * [InterviewThis](https://github.com/Twipped/InterviewThis) ⭐ 6,908 | 🐛 2 | 📅 2022-08-28 – Developer questions to ask prospective employers
 * [Front-end-Web-Development-Interview-Question](https://github.com/paddingme/Front-end-Web-Development-Interview-Question) ⭐ 6,836 | 🐛 17 | 🌐 HTML | 📅 2024-04-23 *In Chinese*
-* [HeadlessBrowsers](https://github.com/dhamaniasad/HeadlessBrowsers) ⭐ 6,709 | 🐛 25 | 📅 2025-10-12 – Headless web browsers for automation and software testing.
-* [codeface](https://github.com/chrissimpkins/codeface) ⭐ 6,551 | 🐛 25 | 🌐 Python | 📅 2020-09-19 – Typefaces for source code / text editors.
+* [HeadlessBrowsers](https://github.com/dhamaniasad/HeadlessBrowsers) ⭐ 6,708 | 🐛 25 | 📅 2025-10-12 – Headless web browsers for automation and software testing.
+* [codeface](https://github.com/chrissimpkins/codeface) ⭐ 6,550 | 🐛 25 | 🌐 Python | 📅 2020-09-19 – Typefaces for source code / text editors.
 * [data-science-blogs](https://github.com/rushter/data-science-blogs) ⭐ 6,339 | 🐛 14 | 🌐 Python | 📅 2024-06-05
 * [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) ⚠️ Archived – Public failure/horror stories related to Kubernetes
   * <https://k8s.af>
-* [The-Documentation-Compendium](https://github.com/race2infinity/The-Documentation-Compendium) ⭐ 6,084 | 🐛 21 | 📅 2025-10-31 – Templates & tips on writing high-quality documentation
-* [DataSciencePython](https://github.com/ujjwalkarn/DataSciencePython) ⭐ 5,838 | 🐛 13 | 🌐 Python | 📅 2024-04-03 – Python tutorials for Data Science, NLP and Machine Learning
-* [alternative-internet](https://github.com/redecentralize/alternative-internet) ⭐ 5,706 | 🐛 39 | 📅 2026-10-01 – A collection of interesting new networks and tech aiming at decentralisation (in some form).
+* [The-Documentation-Compendium](https://github.com/race2infinity/The-Documentation-Compendium) ⭐ 6,083 | 🐛 21 | 📅 2025-10-31 – Templates & tips on writing high-quality documentation
+* [DataSciencePython](https://github.com/ujjwalkarn/DataSciencePython) ⭐ 5,839 | 🐛 13 | 🌐 Python | 📅 2024-04-03 – Python tutorials for Data Science, NLP and Machine Learning
+* [alternative-internet](https://github.com/redecentralize/alternative-internet) ⭐ 5,707 | 🐛 39 | 📅 2026-10-01 – A collection of interesting new networks and tech aiming at decentralisation (in some form).
 * [css-in-js](https://github.com/MicheleBertoli/css-in-js) ⭐ 5,465 | 🐛 6 | 🌐 JavaScript | 📅 2024-04-02 – CSS in JS techniques comparison for React et al.
 * [angular-education](https://github.com/timjacobi/angular-education) ⭐ 5,321 | 🐛 6 | 📅 2021-02-09
 * [remote-jobs-brazil](https://github.com/lerrua/remote-jobs-brazil) ⚠️ Archived – Remote-friendly Brazilian companies.
-* [Front-End-Web-Development-Resources](https://github.com/RitikPatni/Front-End-Web-Development-Resources) ⭐ 5,175 | 🐛 41 | 📅 2024-06-24
+* [Front-End-Web-Development-Resources](https://github.com/RitikPatni/Front-End-Web-Development-Resources) ⭐ 5,174 | 🐛 41 | 📅 2024-06-24
   * <https://resources.ritikpatni.me/>
-* [learn-to-program](https://github.com/karlhorky/learn-to-program) ⭐ 5,018 | 🐛 30 | 📅 2026-09-14 – Foundation in Web Development.
+* [learn-to-program](https://github.com/karlhorky/learn-to-program) ⭐ 5,021 | 🐛 31 | 📅 2026-09-14 – Foundation in Web Development.
 * [digital-gardeners](https://github.com/MaggieAppleton/digital-gardeners) ⭐ 4,883 | 🐛 33 | 🌐 JavaScript | 📅 2024-06-22 – Resources for gardeners tending their digital notes on the public interwebs.
 * [must-watch-css](https://github.com/AllThingsSmitty/must-watch-css) ⭐ 4,876 | 🐛 0 | 📅 2026-09-24
-* [graphql-apis](https://github.com/APIs-guru/graphql-apis) ⭐ 4,704 | 🐛 4 | 📅 2024-09-26 – Public GraphQL APIs.
-* [datascience](https://github.com/r0f1/datascience) ⭐ 4,699 | 🐛 3 | 📅 2026-11-25 – Python resources for data science.
-* [open-product-management](https://github.com/ProductHired/open-product-management) ⭐ 4,525 | 🐛 19 | 📅 2024-07-01 – Product management advice for technical people.
+* [graphql-apis](https://github.com/APIs-guru/graphql-apis) ⭐ 4,703 | 🐛 4 | 📅 2024-09-26 – Public GraphQL APIs.
+* [datascience](https://github.com/r0f1/datascience) ⭐ 4,699 | 🐛 4 | 📅 2026-11-25 – Python resources for data science.
+* [open-product-management](https://github.com/ProductHired/open-product-management) ⭐ 4,526 | 🐛 19 | 📅 2024-07-01 – Product management advice for technical people.
 * [ES6-Learning](https://github.com/ericdouglas/ES6-Learning) ⭐ 4,518 | 🐛 0 | 📅 2022-09-02 – Resources to learn ECMAScript 6!
-* [CryptoList](https://github.com/coinpride/CryptoList) ⭐ 4,493 | 🐛 133 | 📅 2024-06-19 – Blockchain & cryptocurrency resources.
+* [CryptoList](https://github.com/coinpride/CryptoList) ⭐ 4,492 | 🐛 133 | 📅 2024-06-19 – Blockchain & cryptocurrency resources.
 * [channels](https://github.com/andrew--r/channels) ⭐ 4,479 | 🐛 4 | 📅 2021-10-01 *In Russian* – YouTube channels for web developers.
-* [InfoSec-Black-Friday](https://github.com/0x90n/InfoSec-Black-Friday) ⭐ 4,429 | 🐛 35 | 📅 2025-11-28 – Deals for InfoSec related software/tools this Black Friday
+* [InfoSec-Black-Friday](https://github.com/0x90n/InfoSec-Black-Friday) ⭐ 4,430 | 🐛 37 | 📅 2025-11-28 – Deals for InfoSec related software/tools this Black Friday
 * [jquery-tips-everyone-should-know](https://github.com/AllThingsSmitty/jquery-tips-everyone-should-know) ⭐ 4,301 | 🐛 0 | 📅 2025-03-20
 * [pattern\_classification](https://github.com/rasbt/pattern_classification) ⭐ 4,209 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2023-11-26 – A collection of tutorials and examples for solving and understanding machine learning and pattern classification tasks.
-* [app-launch-guide](https://github.com/adamwulf/app-launch-guide) ⭐ 3,999 | 🐛 13 | 📅 2021-04-11 – Indie dev's definitive guide to building and launching your app, including pre-launch, marketing, building, QA, buzz building, and launch.
+* [app-launch-guide](https://github.com/adamwulf/app-launch-guide) ⭐ 3,998 | 🐛 13 | 📅 2021-04-11 – Indie dev's definitive guide to building and launching your app, including pre-launch, marketing, building, QA, buzz building, and launch.
 * [es6-tools](https://github.com/addyosmani/es6-tools) ⭐ 3,972 | 🐛 14 | 📅 2019-10-31
 * [a11yproject.com](https://github.com/a11yproject/a11yproject.com) ⭐ 3,913 | 🐛 109 | 🌐 Nunjucks | 📅 2026-11-09 – A community–driven effort to make web accessibility easier.
   * <https://a11yproject.com>
 * [python\_reference](https://github.com/rasbt/python_reference) ⭐ 3,888 | 🐛 8 | 🌐 Jupyter Notebook | 📅 2022-06-27 – Functions, tutorials, and reference material for the Python programming language.
 * [nginx-resources](https://github.com/fcambus/nginx-resources) ⭐ 3,872 | 🐛 0 | 📅 2026-08-04 – Nginx web server (+ Lua), OpenResty and Tengine.
+* [idaplugins-list](https://github.com/onethawt/idaplugins-list) ⭐ 3,857 | 🐛 8 | 📅 2024-05-31 – Plugins for [IDA disassembler](https://www.hex-rays.com/products/ida/).
 * [manong](https://github.com/nemoTyrant/manong) ⭐ 3,857 | 🐛 0 | 🌐 PHP | 📅 2017-09-25 *In Chinese* – Weekly digest of technology
-* [idaplugins-list](https://github.com/onethawt/idaplugins-list) ⭐ 3,856 | 🐛 8 | 📅 2024-05-31 – Plugins for [IDA disassembler](https://www.hex-rays.com/products/ida/).
 * [debugging-stories](https://github.com/danluu/debugging-stories) ⭐ 3,850 | 🐛 6 | 📅 2026-02-02
 * [go-is-not-good](https://github.com/ksimka/go-is-not-good) ⭐ 3,829 | 🐛 27 | 🌐 Go | 📅 2024-03-04 – Articles that complain about Golang's imperfection.
 * [services-engineering](https://github.com/mmcgrana/services-engineering) ⭐ 3,698 | 🐛 48 | 📅 2022-10-02 – A reading list for services engineering, with a focus on cloud infrastructure services.
 * [APTnotes](https://github.com/kbandla/APTnotes) ⭐ 3,674 | 🐛 3 | 📅 2024-01-01 – Various public documents, whitepapers and articles about APT \[Advanced persistent threat] campaigns.
-* [awesome-web-components](https://github.com/web-padawan/awesome-web-components) ⭐ 3,636 | 🐛 24 | 📅 2026-10-15 – Introduction to Web Components.
+* [awesome-web-components](https://github.com/web-padawan/awesome-web-components) ⭐ 3,636 | 🐛 25 | 📅 2026-10-15 – Introduction to Web Components.
 * [You-Dont-Need](https://github.com/you-dont-need/You-Dont-Need) ⭐ 3,635 | 🐛 4 | 📅 2021-09-28 – People choose popular projects, often not because it applies to their problems.
 * [frontend-developer-resources](https://github.com/mrcodedev/frontend-developer-resources) ⭐ 3,527 | 🐛 9 | 📅 2024-07-18 *In Spanish.* – El camino del Frontend Developer.
 * [twofactorauth](https://github.com/2factorauth/twofactorauth) ⭐ 3,468 | 🐛 40 | 🌐 JavaScript | 📅 2026-11-22 – Sites with two factor auth support which includes SMS, email, phone calls, hardware, and software.
   * <https://twofactorauth.org/>
-* [discount-for-student-dev](https://github.com/AchoArnold/discount-for-student-dev) ⭐ 3,394 | 🐛 1 | 📅 2026-11-28 – Discounts on software (SaaS, PaaS, IaaS, etc.) and other offerings for developers who are students
+* [discount-for-student-dev](https://github.com/AchoArnold/discount-for-student-dev) ⭐ 3,395 | 🐛 2 | 📅 2026-11-28 – Discounts on software (SaaS, PaaS, IaaS, etc.) and other offerings for developers who are students
 * [py-must-watch](https://github.com/s16h/py-must-watch) ⭐ 3,335 | 🐛 25 | 🌐 HTML | 📅 2021-10-27 by @s16h
 * [offline-first](https://github.com/pazguille/offline-first) ⭐ 3,329 | 🐛 9 | 📅 2022-11-23 – Everything you need to know to create offline-first web apps.
 * [curated-programming-resources](https://github.com/Michael0x2a/curated-programming-resources) ⭐ 3,250 | 🐛 31 | 📅 2026-02-05 – Resources for learning programming and computer science.
-* [pycrumbs](https://github.com/kirang89/pycrumbs) ⭐ 3,243 | 🐛 9 | 📅 2023-07-04 – Bits and Bytes of Python from the Internet.
+* [pycrumbs](https://github.com/kirang89/pycrumbs) ⭐ 3,242 | 🐛 9 | 📅 2023-07-04 – Bits and Bytes of Python from the Internet.
 * [Rich-Hickey-fanclub](https://github.com/tallesl/Rich-Hickey-fanclub) ⭐ 3,183 | 🐛 0 | 🌐 HTML | 📅 2025-02-09 – Rich Hickey's works on the internet.
 * [Music-Megathread](https://github.com/MoonWalker440/Music-Megathread) ⭐ 3,125 | 🐛 27 | 📅 2025-06-24 – Free music players, tools, downloaders, streaming sites, and Telegram bots for music.
-* [dumb-password-rules](https://github.com/duffn/dumb-password-rules) ⭐ 3,023 | 🐛 63 | 🌐 Nunjucks | 📅 2026-11-01 – Shaming sites with dumb password rules.
-* [foss\_photo\_libraries](https://github.com/meichthys/foss_photo_libraries) ⭐ 2,826 | 🐛 25 | 🌐 Python | 📅 2026-11-21 – Free and Open Source Photo Libraries.
+* [dumb-password-rules](https://github.com/duffn/dumb-password-rules) ⭐ 3,021 | 🐛 63 | 🌐 Nunjucks | 📅 2026-11-01 – Shaming sites with dumb password rules.
+* [foss\_photo\_libraries](https://github.com/meichthys/foss_photo_libraries) ⭐ 2,827 | 🐛 25 | 🌐 Python | 📅 2026-11-21 – Free and Open Source Photo Libraries.
 * [search-engine-optimization](https://github.com/marcobiedermann/search-engine-optimization) ⭐ 2,815 | 🐛 41 | 📅 2025-02-24 – Checklist / collection of Search Engine Optimization (SEO) tips and technics.
 * [dad-jokes](https://github.com/wesbos/dad-jokes) ⭐ 2,725 | 🐛 16 | 📅 2026-03-02 – Dad style programming jokes.
 * [php-must-watch](https://github.com/phptodayorg/php-must-watch) ⭐ 2,606 | 🐛 0 | 🌐 PHP | 📅 2018-10-18
-* [learn-tt](https://github.com/jozefg/learn-tt) ⭐ 2,512 | 🐛 5 | 📅 2025-04-21 – Resources for learning type theory.
+* [learn-tt](https://github.com/jozefg/learn-tt) ⭐ 2,511 | 🐛 5 | 📅 2025-04-21 – Resources for learning type theory.
 * [datascience-pizza](https://github.com/PizzaDeDados/datascience-pizza) ⭐ 2,459 | 🐛 11 | 📅 2024-04-05 *In Portugese* – Materiais de estudo em análise de dados e áreas afins, empresas que trabalham com dados e dicionário de conceitos.
 * [guides](https://github.com/NARKOZ/guides) ⭐ 2,439 | 🐛 3 | 📅 2025-07-02 by @NARKOZ – Coding style guides and development practices.
-* [classless-css](https://github.com/dbohdan/classless-css) ⭐ 2,394 | 🐛 5 | 🌐 HTML | 📅 2026-10-16 – Classless CSS themes/frameworks.
+* [classless-css](https://github.com/dbohdan/classless-css) ⭐ 2,393 | 🐛 5 | 🌐 HTML | 📅 2026-10-16 – Classless CSS themes/frameworks.
 * [frontend-tools](https://github.com/codylindley/frontend-tools) ⭐ 2,363 | 🐛 14 | 📅 2022-04-14 – Tools for frontend (i.e. html, js, css) desktop/laptop (i.e. does not include tablet or phone yet) web development
 * [frontend-development](https://github.com/codingknite/frontend-development) ⭐ 2,343 | 🐛 19 | 📅 2024-03-04
 * [ruby-bookmarks](https://github.com/dreikanter/ruby-bookmarks) ⭐ 2,306 | 🐛 1 | 📅 2026-04-09 – Ruby and Ruby on Rails bookmarks collection.
 * [machine-learning-with-ruby](https://github.com/arbox/machine-learning-with-ruby) ⭐ 2,226 | 🐛 6 | 🌐 Ruby | 📅 2024-12-26
 * [speech-language-processing](https://github.com/edobashira/speech-language-processing) ⭐ 2,226 | 🐛 18 | 📅 2019-04-02
 * [vertx-awesome](https://github.com/vert-x3/vertx-awesome) ⭐ 2,217 | 🐛 0 | 📅 2026-06-27 – [Vert.x](http://vertx.io/) toolkit
-* [weekly](https://github.com/zenany/weekly) ⭐ 2,194 | 🐛 9 | 📅 2026-11-25 *In Chinese* – Weekly summary of articles and resources.
+* [weekly](https://github.com/zenany/weekly) ⭐ 2,194 | 🐛 10 | 📅 2026-11-25 *In Chinese* – Weekly summary of articles and resources.
 * [android-jobs](https://github.com/android-cn/android-jobs) ⭐ 2,181 | 🐛 21 | 📅 2021-10-14 *In Chinese* – Android positions in China.
 * [DL4NLP](https://github.com/andrewt3000/DL4NLP) ⭐ 2,180 | 🐛 4 | 📅 2019-03-29 – Deep Learning for Natural Language Processing resources.
 * [remote-in-japan](https://github.com/remote-jp/remote-in-japan) ⭐ 2,168 | 🐛 8 | 🌐 Ruby | 📅 2026-11-26 – Tech companies in Japan that hire remote workers.
 * [list-of-python-api-wrappers](https://github.com/realpython/list-of-python-api-wrappers) ⭐ 2,161 | 🐛 11 | 📅 2023-08-29 – Python API Wrappers and Libraries.
-* [The-HustleGPT-Challenge](https://github.com/jtmuller5/The-HustleGPT-Challenge) ⭐ 2,129 | 🐛 0 | 📅 2026-09-10 – Building Startups with an AI Co-Founder.
+* [The-HustleGPT-Challenge](https://github.com/jtmuller5/The-HustleGPT-Challenge) ⭐ 2,128 | 🐛 0 | 📅 2026-09-10 – Building Startups with an AI Co-Founder.
 * [google-apps-script-awesome-list](https://github.com/oshliaer/google-apps-script-awesome-list) ⭐ 2,096 | 🐛 16 | 📅 2026-04-26 – Google Apps Script libraries, tools, examples, and learning resources.
 * [automatic-api](https://github.com/dbohdan/automatic-api) ⭐ 2,092 | 🐛 2 | 🌐 Go | 📅 2025-03-30 – Software that turns your database into a REST/GraphQL API.
-* [developers-conferences-agenda](https://github.com/scraly/developers-conferences-agenda) ⭐ 2,009 | 🐛 16 | 🌐 JavaScript | 📅 2026-11-28
+* [developers-conferences-agenda](https://github.com/scraly/developers-conferences-agenda) ⭐ 2,009 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-29
   * <https://developers.events/>
 * [neural-network-papers](https://github.com/robertsdionne/neural-network-papers) ⭐ 1,997 | 🐛 2 | 🌐 JavaScript | 📅 2020-07-19
 * [styleguide-generators](https://github.com/davidhund/styleguide-generators) ⭐ 1,895 | 🐛 6 | 📅 2019-05-31 – Automatic living styleguide generators.
-* [Security\_list](https://github.com/zbetcheckin/Security_list) ⭐ 1,884 | 🐛 11 | 📅 2022-12-14
+* [Security\_list](https://github.com/zbetcheckin/Security_list) ⭐ 1,883 | 🐛 11 | 📅 2022-12-14
 * [graphics-resources](https://github.com/mattdesl/graphics-resources) ⭐ 1,862 | 🐛 6 | 📅 2020-12-30 – Game development and realtime graphics programming.
 * [SwiftInFlux](https://github.com/ksm/SwiftInFlux) ⭐ 1,853 | 🐛 0 | 📅 2015-12-03 – An attempt to gather all that is in flux in Swift.
 * [jsemu](https://github.com/fcambus/jsemu) ⭐ 1,852 | 🐛 0 | 📅 2026-11-20 – Emulators written in JavaScript.
 * [tools-list](https://github.com/everestpipkin/tools-list) ⭐ 1,833 | 🐛 15 | 🌐 HTML | 📅 2024-08-13 – Open source, experimental, and tiny tools for building game/website/interactive project.
   * <https://tinytools.directory/>
 * [NodeJS-Learning](https://github.com/sergtitov/NodeJS-Learning) ⭐ 1,804 | 🐛 5 | 📅 2024-04-24 – Resources to help you learn Node.js and keep up to date.
-* [osx-and-ios-security-awesome](https://github.com/ashishb/osx-and-ios-security-awesome) ⭐ 1,782 | 🐛 3 | 🌐 Shell | 📅 2026-11-24
+* [osx-and-ios-security-awesome](https://github.com/ashishb/osx-and-ios-security-awesome) ⭐ 1,784 | 🐛 3 | 🌐 Shell | 📅 2026-11-29
 * [algovis](https://github.com/enjalot/algovis) ⭐ 1,770 | 🐛 8 | 📅 2022-12-05 – Algorithm Visualization.
-* [the-engineering-managers-booklist](https://github.com/jesselpalmer/the-engineering-managers-booklist) ⭐ 1,699 | 🐛 0 | 📅 2026-11-09 – Books for people who are or aspire to manage/lead team(s) of software engineers.
+* [the-engineering-managers-booklist](https://github.com/jesselpalmer/the-engineering-managers-booklist) ⭐ 1,700 | 🐛 0 | 📅 2026-11-09 – Books for people who are or aspire to manage/lead team(s) of software engineers.
 * [Android-Learning-Resources](https://github.com/anany2730/Android-Learning-Resources) ⭐ 1,685 | 🐛 2 | 📅 2019-09-29 *In Chinese*
 * [frontdesk](https://github.com/miripiruni/frontdesk) ⭐ 1,619 | 🐛 10 | 🌐 Shell | 📅 2024-03-18 – Useful things for Front End Developers
 * [bots](https://github.com/hackerkid/bots) ⭐ 1,583 | 🐛 9 | 📅 2024-02-23 – Tools for building bots
 * [iOS-Developer-and-Designer-Interview-Questions](https://github.com/9magnets/iOS-Developer-and-Designer-Interview-Questions) ⭐ 1,573 | 🐛 0 | 📅 2017-06-01
 * [scalable-css-reading-list](https://github.com/davidtheclark/scalable-css-reading-list) ⭐ 1,540 | 🐛 3 | 📅 2024-06-21 – Collected dispatches from The Quest for Scalable CSS.
-* [Julia.jl](https://github.com/svaksha/Julia.jl) ⭐ 1,521 | 🐛 24 | 🌐 Julia | 📅 2023-12-07 – Resources for the Julia programming language.
-  * <https://github.com/svaksha/Julia.jl> ⭐ 1,521 | 🐛 24 | 🌐 Julia | 📅 2023-12-07
-* [embedded-scripting-languages](https://github.com/dbohdan/embedded-scripting-languages) ⭐ 1,519 | 🐛 5 | 📅 2026-10-04
-* [discord-open-source](https://github.com/discord/discord-open-source) ⭐ 1,514 | 🐛 169 | 🌐 JavaScript | 📅 2024-06-20 – Open source communities living on Discord.
+* [Julia.jl](https://github.com/svaksha/Julia.jl) ⭐ 1,520 | 🐛 24 | 🌐 Julia | 📅 2023-12-07 – Resources for the Julia programming language.
+  * <https://github.com/svaksha/Julia.jl> ⭐ 1,520 | 🐛 24 | 🌐 Julia | 📅 2023-12-07
+* [embedded-scripting-languages](https://github.com/dbohdan/embedded-scripting-languages) ⭐ 1,518 | 🐛 5 | 📅 2026-10-04
+* [discord-open-source](https://github.com/discord/discord-open-source) ⭐ 1,515 | 🐛 169 | 🌐 JavaScript | 📅 2024-06-20 – Open source communities living on Discord.
 * [visual-programming-codex](https://github.com/ivyreese/visual-programming-codex) ⭐ 1,509 | 🐛 128 | 📅 2026-10-04 – Resources and references for the past and future of visual programming.
 * [cscs](https://github.com/SalGnt/cscs) ⭐ 1,506 | 🐛 0 | 📅 2022-10-29 – Coding Style Conventions and Standards.
 * [ElixirBooks](https://github.com/sger/ElixirBooks) ⭐ 1,486 | 🐛 0 | 📅 2022-08-14 – Books about the Elixir programming language.
@@ -357,12 +357,12 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
   * <https://hacktoberfestswaglist.com>
 * [javascript-sdk-design](https://github.com/hueitan/javascript-sdk-design) ⭐ 1,428 | 🐛 2 | 🌐 JavaScript | 📅 2025-10-15
 * [not-yet-awesome-rust](https://github.com/not-yet-awesome-rust/not-yet-awesome-rust) ⭐ 1,423 | 🐛 27 | 📅 2024-12-16 – Rust code and resources that do NOT exist yet, but would be beneficial to the Rust community.
-* [Inspire](https://github.com/NoahBuscher/Inspire) ⭐ 1,336 | 🐛 5 | 📅 2024-03-15 – Links to assist you in web design and development
-* [Colorful](https://github.com/Siddharth11/Colorful) ⭐ 1,333 | 🐛 20 | 📅 2025-03-13 – Choose your next color scheme
+* [Inspire](https://github.com/NoahBuscher/Inspire) ⭐ 1,337 | 🐛 5 | 📅 2024-03-15 – Links to assist you in web design and development
+* [Colorful](https://github.com/Siddharth11/Colorful) ⭐ 1,334 | 🐛 20 | 📅 2025-03-13 – Choose your next color scheme
 * [selfhosted-music-overview](https://github.com/basings/selfhosted-music-overview) ⭐ 1,306 | 🐛 13 | 📅 2026-11-01 – Software network services which can be hosted on your own servers.
 * [queues.io](https://github.com/lukaszx0/queues.io) ⚠️ Archived – Job queues, message queues and other queues.
 * [ruby-nlp](https://github.com/diasks2/ruby-nlp) ⭐ 1,284 | 🐛 2 | 📅 2023-03-05 – Ruby Natural Language Processing (NLP) libraries, tools and software.
-* [tools](https://github.com/lvwzhen/tools) ⭐ 1,269 | 🐛 11 | 📅 2026-11-05 – Tools for web.
+* [tools](https://github.com/lvwzhen/tools) ⭐ 1,269 | 🐛 13 | 📅 2026-11-05 – Tools for web.
 * [cool-ai-stuff](https://github.com/zukixa/cool-ai-stuff) ⭐ 1,213 | 🐛 1 | 📅 2025-10-15 – Free to use AI APIs and sites.
 * [critical-path-css-tools](https://github.com/addyosmani/critical-path-css-tools) ⭐ 1,164 | 🐛 5 | 📅 2022-07-18 – Tools to help prioritize above-the-fold CSS.
 * [effects-bibliography](https://github.com/yallop/effects-bibliography) ⭐ 1,159 | 🐛 4 | 📅 2026-10-18 – A collaborative bibliography of work related to the theory and practice of computational effects
@@ -373,25 +373,25 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [nlp-with-ruby](https://github.com/arbox/nlp-with-ruby) ⭐ 1,076 | 🐛 7 | 🌐 Ruby | 📅 2023-06-27 – Practical Natural Language Processing done in Ruby
   * <http://rubynlp.org>
 * [sublime-bookmarks](https://github.com/dreikanter/sublime-bookmarks) ⭐ 1,076 | 🐛 1 | 📅 2024-01-15
-* [toolsforactivism](https://github.com/drewrwilson/toolsforactivism) ⭐ 1,072 | 🐛 35 | 📅 2022-10-11 – Digital tools for activism
+* [toolsforactivism](https://github.com/drewrwilson/toolsforactivism) ⭐ 1,071 | 🐛 35 | 📅 2022-10-11 – Digital tools for activism
 * [sublime](https://github.com/JaredCubilla/sublime) ⭐ 1,068 | 🐛 6 | 📅 2020-11-01 – Some of the best Sublime Text packages, themes, and goodies.
 * [pythonidae](https://github.com/svaksha/pythonidae) ⭐ 1,053 | 🐛 6 | 🌐 Julia | 📅 2023-07-04 – Curated decibans of Python scientific programming resources.
   * <http://svaksha.github.io/pythonidae/>
-* [langs-in-rust](https://github.com/alilleybrinker/langs-in-rust) ⭐ 1,045 | 🐛 14 | 🌐 Rust | 📅 2026-09-18 – Programming languages implemented in Rust.
+* [langs-in-rust](https://github.com/alilleybrinker/langs-in-rust) ⭐ 1,046 | 🐛 14 | 🌐 Rust | 📅 2026-09-18 – Programming languages implemented in Rust.
 * [b1fipl](https://github.com/marcpaq/b1fipl) ⭐ 1,039 | 🐛 0 | 📅 2026-02-05 – A Bestiary of Single-File Implementations of Programming Languages.
 * [haskell-companies](https://github.com/erkmos/haskell-companies) ⭐ 1,005 | 🐛 3 | 📅 2026-09-16
 * [best-practices-checklist](https://github.com/palash25/best-practices-checklist) ⭐ 977 | 🐛 0 | 📅 2024-08-26 – Language-specific resources to look up the best practices followed by that particular language's community.
-* [motion-ui-design](https://github.com/fliptheweb/motion-ui-design) ⭐ 957 | 🐛 5 | 📅 2026-05-15 – Motion UI design, animations and transitions.
+* [motion-ui-design](https://github.com/fliptheweb/motion-ui-design) ⭐ 957 | 🐛 6 | 📅 2026-05-15 – Motion UI design, animations and transitions.
 * [work-from-anywhere](https://github.com/Nithur-M/work-from-anywhere) ⭐ 954 | 🐛 3 | 📅 2026-11-28 – Remote, location-independent jobs.
   * <https://nithur-m.github.io/work-from-anywhere/>
-* [10PL](https://github.com/nuprl/10PL) ⭐ 947 | 🐛 1 | 📅 2019-11-12 – 10 papers that all PhD students in programming languages ought to know, for some value of 10.
+* [10PL](https://github.com/nuprl/10PL) ⭐ 948 | 🐛 1 | 📅 2019-11-12 – 10 papers that all PhD students in programming languages ought to know, for some value of 10.
 * [forced-alignment-tools](https://github.com/pettarin/forced-alignment-tools) ⭐ 947 | 🐛 2 | 🌐 Python | 📅 2026-11-04 – Forced alignment (synchronization of speech with text)
 * [ops-books](https://github.com/stack72/ops-books) ⭐ 944 | 🐛 9 | 📅 2021-11-01 – Book recommendations related to Continuous Delivery, DevOps, Operations and Systems Thinking.
 * [Worth-Reading-the-Android-technical-articles](https://github.com/zmywly8866/Worth-Reading-the-Android-technical-articles) ⭐ 893 | 🐛 1 | 📅 2016-08-10 *In Chinese*
 * [bitcoin-reading-list](https://github.com/jashmenn/bitcoin-reading-list) ⭐ 892 | 🐛 6 | 📅 2022-06-12 – Learn to program Bitcoin transactions.
 * [shellshocker-pocs](https://github.com/mubix/shellshocker-pocs) ⭐ 890 | 🐛 2 | 🌐 Python | 📅 2020-05-16 – Proof of concepts and potential targets for Shellshock.
 * [addinslist](https://github.com/daattali/addinslist) ⭐ 875 | 🐛 0 | 🌐 R | 📅 2024-08-18 – Useful [RStudio](https://www.rstudio.com/) addins
-* [macos-apps](https://github.com/linsa-io/macos-apps) ⭐ 849 | 🐛 240 | 📅 2026-09-09
+* [macos-apps](https://github.com/linsa-io/macos-apps) ⭐ 849 | 🐛 244 | 📅 2026-09-09
 * [python-github-projects](https://github.com/checkcheckzz/python-github-projects) ⭐ 841 | 🐛 12 | 📅 2021-12-26 – Collect and classify python projects on Github.
   * <http://itgeekworkhard.com/python-github-projects/>
 * [net-libraries-that-make-your-life-easier](https://github.com/tallesl/net-libraries-that-make-your-life-easier) ⭐ 826 | 🐛 1 | 📅 2024-03-04 – Open Source .NET libraries that make your life easier.
@@ -400,14 +400,14 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [dark-knowledge](https://github.com/prescience-data/dark-knowledge) ⭐ 779 | 🐛 2 | 🌐 JavaScript | 📅 2024-02-19 – Research papers and presentations for counter-detection and web privacy enthusiasts.
 * [top-starred-devs-and-repos-to-follow](https://github.com/StijnMiroslav/top-starred-devs-and-repos-to-follow) ⭐ 738 | 🐛 0 | 🌐 Python | 📅 2016-08-22 – Top-Starred Python GitHub Devs, Orgs, and Repos to Follow (All-Time and Trending).
 * [flat-file-cms](https://github.com/ahadb/flat-file-cms) ⭐ 731 | 🐛 19 | 📅 2026-11-20 – Stictly flat-file cms systems.
-* [typography](https://github.com/deanhume/typography) ⭐ 725 | 🐛 4 | 📅 2026-11-25 – Web typography
+* [typography](https://github.com/deanhume/typography) ⭐ 726 | 🐛 5 | 📅 2026-11-25 – Web typography
   * <https://deanhume.github.io/typography/>
-* [lua-languages](https://github.com/hengestone/lua-languages) ⭐ 695 | 🐛 0 | 📅 2026-11-20 – Languages that compile to Lua.
+* [lua-languages](https://github.com/hengestone/lua-languages) ⭐ 694 | 🐛 0 | 📅 2026-11-20 – Languages that compile to Lua.
 * [programmers-proverbs](https://github.com/AntJanus/programmers-proverbs) ⭐ 680 | 🐛 7 | 📅 2026-08-10 – Proverbs from the programmer
 * [frontend-dev-resources](https://github.com/dmytroyarmak/frontend-dev-resources) ⭐ 639 | 🐛 5 | 📅 2024-02-01 – Frontend resources \[conferences].
 * [svelte/integrations](https://github.com/sveltejs/integrations) ⚠️ Archived – Ways to incorporate [Svelte](https://svelte.dev/) framework into your stack
 * [Static-Site-Generators](https://github.com/pinceladasdaweb/Static-Site-Generators) ⭐ 597 | 🐛 0 | 📅 2026-02-10
-* [empathy-in-engineering](https://github.com/KimberlyMunoz/empathy-in-engineering) ⭐ 584 | 🐛 5 | 📅 2016-07-29 – Building and promoting more compassionate engineering cultures
+* [empathy-in-engineering](https://github.com/KimberlyMunoz/empathy-in-engineering) ⭐ 585 | 🐛 5 | 📅 2016-07-29 – Building and promoting more compassionate engineering cultures
 * [devopsbookmarks.com](https://github.com/devopsbookmarks/devopsbookmarks.com) ⚠️ Archived – To discover tools in the devops landscape.
   * <http://www.devopsbookmarks.com/>
 * [bigdata-ecosystem](https://github.com/zenkay/bigdata-ecosystem) ⭐ 581 | 🐛 1 | 🌐 HTML | 📅 2021-12-03 – Big-data related projects packed into a JSON dataset.
@@ -417,7 +417,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [web-audio-resources](https://github.com/alemangui/web-audio-resources) ⭐ 525 | 🐛 3 | 📅 2018-10-28
 * [hyperawesome](https://github.com/jorgebucaran/hyperawesome) ⭐ 503 | 🐛 4 | 📅 2025-10-03 – Hyperapp JavaScript framework
 * [BEM-resources](https://github.com/sturobson/BEM-resources) ⭐ 501 | 🐛 1 | 📅 2023-10-14 – CSS naming conventions and architecture with the BEM methodology.
-* [Top-AI-repos](https://github.com/ishandutta2007/Top-AI-repos) ⭐ 500 | 🐛 3 | 🌐 Python | 📅 2026-11-05 – Top 100 Most starred opensource AI repos on github
+* [Top-AI-repos](https://github.com/ishandutta2007/Top-AI-repos) ⭐ 501 | 🐛 3 | 🌐 Python | 📅 2026-11-05 – Top 100 Most starred opensource AI repos on github
 * [elm-companies](https://github.com/jah2488/elm-companies) ⭐ 496 | 🐛 1 | 🌐 Elm | 📅 2026-08-23
 * [secure-email](https://github.com/OpenTechFund/secure-email) ⭐ 478 | 🐛 12 | 📅 2018-04-12 – Overview of projects working on next-generation secure email.
 * [curatedseotools](https://github.com/sneg55/curatedseotools) ⚠️ Archived – Best SEO Tools Stash
@@ -445,7 +445,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [my\_tech\_resources](https://github.com/JamesLavin/my_tech_resources) ⭐ 332 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2025-03-17 by @JamesLavin
 * [generated-awesomeness](https://github.com/orsinium-labs/generated-awesomeness) ⭐ 328 | 🐛 0 | 📅 2019-03-25 – Awesome list autogenerated from GitHub API.
 * [awful-oss-incidents](https://github.com/PayDevs/awful-oss-incidents) ⭐ 326 | 🐛 1 | 📅 2023-06-28 – Incidents caused by unappreciated OSS maintainers or underfunded OSS projects.
-* [altstack-data](https://github.com/altstackHQ/altstack-data) ⭐ 325 | 🐛 17 | 🌐 Shell | 📅 2026-10-23 – Self-hostable open-source alternatives to proprietary SaaS, with deployment configurations and guides.
+* [altstack-data](https://github.com/altstackHQ/altstack-data) ⭐ 325 | 🐛 18 | 🌐 Shell | 📅 2026-10-23 – Self-hostable open-source alternatives to proprietary SaaS, with deployment configurations and guides.
 * [TypeFunc](https://github.com/williamdemeo/TypeFunc) ⭐ 324 | 🐛 0 | 📅 2021-03-18 – Type theory, functional programming, and related subjects.
 * [node-daily](https://github.com/dailyNode/node-daily) ⭐ 313 | 🐛 0 | 📅 2015-11-24 *In Chinese* – Daily article about Node.js.
 * [node-frameworks](https://github.com/pillarjs/node-frameworks) ⚠️ Archived – Comparison of server-side Node frameworks.
@@ -462,7 +462,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [hipchat-alternatives](https://github.com/cjbarber/hipchat-alternatives) ⭐ 237 | 🐛 6 | 📅 2018-09-10
 * [staticsitegenerators](https://github.com/bevry/staticsitegenerators) ⭐ 228 | 🐛 19 | 🌐 TypeScript | 📅 2026-10-22
   * <https://staticsitegenerators.net/>
-* [Product-Management-and-Leadership](https://github.com/ElizaLo/Product-Management-and-Leadership) ⭐ 210 | 🐛 0 | 📅 2023-05-05
+* [Product-Management-and-Leadership](https://github.com/ElizaLo/Product-Management-and-Leadership) ⭐ 211 | 🐛 0 | 📅 2023-05-05
 * [jstools](https://github.com/codefellows/jstools) ⚠️ Archived – Foundational JavaScript Tools
 * [Resources-for-Writing-Shaders-in-Unity](https://github.com/VoxelBoy/Resources-for-Writing-Shaders-in-Unity) ⭐ 193 | 🐛 0 | 📅 2017-08-30
 * [streaming-papers](https://github.com/sorenmacbeth/streaming-papers) ⭐ 186 | 🐛 0 | 📅 2018-07-27 – Papers on streaming algorithms.
@@ -530,8 +530,8 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [startup-must-watch](https://github.com/gerricchaplin/startup-must-watch) ⭐ 44 | 🐛 0 | 📅 2014-10-12
 * [lifeofjs](https://github.com/web-stack/lifeofjs) ⭐ 39 | 🐛 1 | 📅 2018-11-08 – Curated source for all types of awesome resources available for JavaScript.
 * [resource-list](https://github.com/kyasui/resource-list) ⭐ 38 | 🐛 1 | 📅 2017-02-22 – Web design and development resources.
+* [Backpack](https://github.com/sevab/Backpack) ⭐ 36 | 🐛 0 | 📅 2018-07-31 – Various learning resources, organized by technology/topic.
 * [papers](https://github.com/NicolasT/papers) ⭐ 36 | 🐛 0 | 📅 2015-09-13 – A collection of papers found across the web.
-* [Backpack](https://github.com/sevab/Backpack) ⭐ 35 | 🐛 0 | 📅 2018-07-31 – Various learning resources, organized by technology/topic.
 * [bangalore-startups](https://github.com/hemanth/bangalore-startups) ⭐ 35 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-05 – Startups in Bangalore.
 * [cloud-conferences](https://github.com/stefan-kolb/cloud-conferences) ⚠️ Archived – A collection of scientific and industry conferences focused on cloud computing.
   * <http://stefan-kolb.github.io/cloud-conferences/>
@@ -584,282 +584,282 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 
 ### awesome-\*
 
-* [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐ 341,450 | 🐛 0 | 📅 2026-11-28 – Network services and web applications which can be hosted locally.
-* [awesome-python](https://github.com/vinta/awesome-python) ⭐ 337,781 | 🐛 18 | 🌐 Python | 📅 2026-11-28 by @vinta – Resources for the Python programming language.
-* [awesome-go](https://github.com/avelino/awesome-go) ⭐ 196,565 | 🐛 97 | 🌐 Go | 📅 2026-11-28 by @avelino – Resources for the Go programming language.
+* [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐ 341,749 | 🐛 0 | 📅 2026-11-28 – Network services and web applications which can be hosted locally.
+* [awesome-python](https://github.com/vinta/awesome-python) ⭐ 338,009 | 🐛 19 | 🌐 Python | 📅 2026-11-28 by @vinta – Resources for the Python programming language.
+* [awesome-go](https://github.com/avelino/awesome-go) ⭐ 196,757 | 🐛 98 | 🌐 Go | 📅 2026-11-28 by @avelino – Resources for the Go programming language.
   * <http://awesome-go.com/>
-* [prompts.chat](https://github.com/f/prompts.chat) ⭐ 178,795 | 🐛 103 | 🌐 MDX | 📅 2026-11-28 – [ChatGPT](https://chat.openai.com/) prompt examples.
-* [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) ⭐ 129,635 | 🐛 304 | 📅 2026-10-28 – DESIGN.md design-system documents for generating consistent user interfaces with AI coding agents.
+* [prompts.chat](https://github.com/f/prompts.chat) ⭐ 178,884 | 🐛 103 | 🌐 MDX | 📅 2026-11-29 – [ChatGPT](https://chat.openai.com/) prompt examples.
+* [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) ⭐ 129,813 | 🐛 305 | 📅 2026-10-28 – DESIGN.md design-system documents for generating consistent user interfaces with AI coding agents.
   * <https://getdesign.md/>
-* [awesome-mac](https://github.com/jaywcjlove/awesome-mac) ⭐ 119,779 | 🐛 2,516 | 🌐 Swift | 📅 2026-11-29 *In multiple languages* by @jaywcjlove – Premium macOS software in various categories
+* [awesome-mac](https://github.com/jaywcjlove/awesome-mac) ⭐ 119,851 | 🐛 2,540 | 🌐 Swift | 📅 2026-11-30 *In multiple languages* by @jaywcjlove – Premium macOS software in various categories
   * <https://git.io/macx>
-* [awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) ⭐ 91,879 | 🐛 190 | 📅 2026-11-24 – Beginner-friendly projects to start contributing.
+* [awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) ⭐ 91,921 | 🐛 192 | 📅 2026-11-24 – Beginner-friendly projects to start contributing.
 * [awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions) ⚠️ Archived
-* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,547 | 🐛 172 | 📅 2026-11-28 by @awesomedata – (Large-scale) public datasets on the Internet.
-  * [source data](https://github.com/awesomedata/apd-core) ⭐ 420 | 🐛 103 | 🌐 Python | 📅 2026-11-28
-* [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) ⭐ 76,099 | 🐛 35 | 📅 2026-01-04 – The Patterns of Scalable, Reliable, and Performant Large-Scale Systems
-* [awesome-react](https://github.com/enaqx/awesome-react) ⭐ 75,433 | 🐛 51 | 📅 2026-09-04
-* [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,932 | 🐛 41 | 🌐 Python | 📅 2026-11-27
-* [awesome-cpp](https://github.com/fffaraz/awesome-cpp) ⭐ 74,675 | 🐛 286 | 📅 2026-11-20 – Resources for the C and C++ programming languages.
-* [awesome-vue](https://github.com/vuejs/awesome-vue) ⭐ 73,457 | 🐛 120 | 📅 2026-11-03 – [Vue.js](http://vuejs.org/)
-* [awesome-courses](https://github.com/prakhar1989/awesome-courses) ⭐ 73,240 | 🐛 67 | 📅 2023-05-04 by @prakhar1989 – University Computer Science courses across the web.
-* [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) ⭐ 67,667 | 🐛 24 | 📅 2026-09-02 by @sindresorhus
-* [awesome-flutter](https://github.com/Solido/awesome-flutter) ⭐ 62,063 | 🐛 47 | 🌐 Dart | 📅 2026-09-03
-* [awesome-rust](https://github.com/rust-unofficial/awesome-rust) ⭐ 60,895 | 🐛 8 | 🌐 Rust | 📅 2026-11-28 – Resources for the Rust programming language.
-* [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) ⭐ 59,009 | 🐛 1,331 | 🌐 Python | 📅 2026-11-29 by @hesreallyhim – Terminal-based AI coding assistant by Anthropic.
-* [awesome-android-ui](https://github.com/wasabeef/awesome-android-ui) ⭐ 58,713 | 🐛 44 | 📅 2026-06-05 – UI/UX libraries for Android.
-* [awesome-ios](https://github.com/vsouza/awesome-ios) ⭐ 54,139 | 🐛 36 | 🌐 Swift | 📅 2026-08-27
-* [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) ⭐ 54,038 | 🐛 20 | 📅 2026-11-18 – Community-built OpenClaw skills organized by category.
+* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,557 | 🐛 172 | 📅 2026-11-29 by @awesomedata – (Large-scale) public datasets on the Internet.
+  * [source data](https://github.com/awesomedata/apd-core) ⭐ 420 | 🐛 112 | 🌐 Python | 📅 2026-11-29
+* [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) ⭐ 76,120 | 🐛 35 | 📅 2026-01-04 – The Patterns of Scalable, Reliable, and Performant Large-Scale Systems
+* [awesome-react](https://github.com/enaqx/awesome-react) ⭐ 75,444 | 🐛 52 | 📅 2026-09-04
+* [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,939 | 🐛 42 | 🌐 Python | 📅 2026-11-27
+* [awesome-cpp](https://github.com/fffaraz/awesome-cpp) ⭐ 74,694 | 🐛 286 | 📅 2026-11-20 – Resources for the C and C++ programming languages.
+* [awesome-vue](https://github.com/vuejs/awesome-vue) ⭐ 73,451 | 🐛 120 | 📅 2026-11-03 – [Vue.js](http://vuejs.org/)
+* [awesome-courses](https://github.com/prakhar1989/awesome-courses) ⭐ 73,261 | 🐛 67 | 📅 2023-05-04 by @prakhar1989 – University Computer Science courses across the web.
+* [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) ⭐ 67,673 | 🐛 24 | 📅 2026-09-02 by @sindresorhus
+* [awesome-flutter](https://github.com/Solido/awesome-flutter) ⭐ 62,073 | 🐛 47 | 🌐 Dart | 📅 2026-09-03
+* [awesome-rust](https://github.com/rust-unofficial/awesome-rust) ⭐ 60,923 | 🐛 15 | 🌐 Rust | 📅 2026-11-29 – Resources for the Rust programming language.
+* [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) ⭐ 59,061 | 🐛 1,349 | 🌐 Python | 📅 2026-11-30 by @hesreallyhim – Terminal-based AI coding assistant by Anthropic.
+* [awesome-android-ui](https://github.com/wasabeef/awesome-android-ui) ⭐ 58,733 | 🐛 44 | 📅 2026-06-05 – UI/UX libraries for Android.
+* [awesome-ios](https://github.com/vsouza/awesome-ios) ⭐ 54,154 | 🐛 36 | 🌐 Swift | 📅 2026-08-27
+* [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) ⭐ 54,052 | 🐛 0 | 📅 2026-11-29 – Community-built OpenClaw skills organized by category.
   * <https://clawskills.sh/>
-* [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) ⭐ 51,320 | 🐛 207 | 📅 2026-09-21 – Remote companies and other resources.
-* [wechat-miniapp-radar](https://github.com/justjavac/wechat-miniapp-radar) ⭐ 51,141 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-11 *In Chinese* – WeChat mini-programs development
-* [awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) ⭐ 49,935 | 🐛 26 | 📅 2024-10-25
-* [awesome-java](https://github.com/akullpp/awesome-java) ⭐ 49,664 | 🐛 55 | 📅 2026-09-23 – Resources for the Java programming language.
-* [awesome-react-components](https://github.com/brillout/awesome-react-components) ⭐ 48,986 | 🐛 149 | 📅 2026-01-26
-* [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) ⭐ 42,055 | 🐛 270 | 🌐 JavaScript | 📅 2024-07-28
-* [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) ⭐ 41,204 | 🐛 139 | 🌐 JavaScript | 📅 2026-05-30 – Configuration files for customizing Cursor AI coding behavior.
-* [awesome-shell](https://github.com/alebcay/awesome-shell) ⭐ 38,042 | 🐛 197 | 📅 2025-08-28 – Command-line frameworks, toolkits, guides and gizmos.
-* [awesome-docker](https://github.com/veggiemonk/awesome-docker) ⭐ 37,311 | 🐛 102 | 📅 2026-11-26 by @veggiemonk
-* [awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin) ⭐ 35,856 | 🐛 0 | 📅 2026-10-22 by @awesome-foss – Open source sysadmin resources.
-* [awesome-cto](https://github.com/kuchin/awesome-cto) ⭐ 35,809 | 🐛 13 | 📅 2026-03-02 – Resources for Chief Technology Officers, with the emphasis on startups
-* [awesome-react-native](https://github.com/jondot/awesome-react-native) ⭐ 35,715 | 🐛 61 | 📅 2026-08-26
+* [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) ⭐ 51,339 | 🐛 211 | 📅 2026-09-21 – Remote companies and other resources.
+* [wechat-miniapp-radar](https://github.com/justjavac/wechat-miniapp-radar) ⭐ 51,140 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-11 *In Chinese* – WeChat mini-programs development
+* [awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) ⭐ 49,949 | 🐛 26 | 📅 2024-10-25
+* [awesome-java](https://github.com/akullpp/awesome-java) ⭐ 49,674 | 🐛 56 | 📅 2026-09-23 – Resources for the Java programming language.
+* [awesome-react-components](https://github.com/brillout/awesome-react-components) ⭐ 48,995 | 🐛 150 | 📅 2026-01-26
+* [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) ⭐ 42,068 | 🐛 270 | 🌐 JavaScript | 📅 2024-07-28
+* [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) ⭐ 41,203 | 🐛 140 | 🌐 JavaScript | 📅 2026-05-30 – Configuration files for customizing Cursor AI coding behavior.
+* [awesome-shell](https://github.com/alebcay/awesome-shell) ⭐ 38,044 | 🐛 197 | 📅 2025-08-28 – Command-line frameworks, toolkits, guides and gizmos.
+* [awesome-docker](https://github.com/veggiemonk/awesome-docker) ⭐ 37,315 | 🐛 103 | 📅 2026-11-26 by @veggiemonk
+* [awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin) ⭐ 35,864 | 🐛 0 | 📅 2026-10-22 by @awesome-foss – Open source sysadmin resources.
+* [awesome-cto](https://github.com/kuchin/awesome-cto) ⭐ 35,812 | 🐛 14 | 📅 2026-03-02 – Resources for Chief Technology Officers, with the emphasis on startups
+* [awesome-react-native](https://github.com/jondot/awesome-react-native) ⭐ 35,718 | 🐛 60 | 📅 2026-08-26
   * <http://www.awesome-react-native.com>
-* [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,035 | 🐛 48 | 📅 2026-11-26 – Resources for the JavaScript programming language.
-* [awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,816 | 🐛 93 | 📅 2026-10-30 – Resources for the PHP programming language.
-* [awesome-osint](https://github.com/jivoi/awesome-osint) ⭐ 31,429 | 🐛 12 | 📅 2026-11-28 – Open-source intelligence (OSINT)
+* [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,033 | 🐛 49 | 📅 2026-11-26 – Resources for the JavaScript programming language.
+* [awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,818 | 🐛 94 | 📅 2026-10-30 – Resources for the PHP programming language.
+* [awesome-osint](https://github.com/jivoi/awesome-osint) ⭐ 31,452 | 🐛 3 | 📅 2026-11-29 – Open-source intelligence (OSINT)
 * [awesome-macos-command-line](https://github.com/herrbischoff/awesome-macos-command-line) ⚠️ Archived – Shell commands and tools specific to OS X.
 * [awesome-python-cn](https://github.com/jobbole/awesome-python-cn) ⭐ 30,712 | 🐛 38 | 🌐 Makefile | 📅 2022-08-29 *In Chinese* – Resources for the Python programming language.
-* [awesome-datascience](https://github.com/academic/awesome-datascience) ⭐ 30,378 | 🐛 1 | 📅 2026-11-27 – An open source DataScience repository to learn and apply for real world problems.
-* [awesome-vscode](https://github.com/viatsko/awesome-vscode) ⭐ 29,280 | 🐛 95 | 🌐 JavaScript | 📅 2026-06-21 – Visual Studio Code
+* [awesome-datascience](https://github.com/academic/awesome-datascience) ⭐ 30,382 | 🐛 1 | 📅 2026-11-27 – An open source DataScience repository to learn and apply for real world problems.
+* [awesome-vscode](https://github.com/viatsko/awesome-vscode) ⭐ 29,281 | 🐛 95 | 🌐 JavaScript | 📅 2026-06-21 – Visual Studio Code
   * <https://viatsko.github.io/awesome-vscode/>
-* [awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,241 | 🐛 90 | 📅 2025-05-26 – Deep Learning tutorials, projects and communities.
-* [awesome-actions](https://github.com/sdras/awesome-actions) ⭐ 28,472 | 🐛 381 | 📅 2024-09-01 – [GitHub Actions](https://github.com/features/actions)
-* [awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) ⭐ 27,900 | 🐛 4 | 📅 2026-11-23 – Falsehoods programmers believe in.
-* [awesome-pentest](https://github.com/enaqx/awesome-pentest) ⭐ 27,875 | 🐛 190 | 📅 2026-07-25 – Penetration testing resources and tools.
-* [Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM) ⭐ 27,525 | 🐛 516 | 📅 2025-07-31 – Large Language Models
+* [awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,244 | 🐛 90 | 📅 2025-05-26 – Deep Learning tutorials, projects and communities.
+* [awesome-actions](https://github.com/sdras/awesome-actions) ⭐ 28,476 | 🐛 386 | 📅 2024-09-01 – [GitHub Actions](https://github.com/features/actions)
+* [awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) ⭐ 27,906 | 🐛 4 | 📅 2026-11-23 – Falsehoods programmers believe in.
+* [awesome-pentest](https://github.com/enaqx/awesome-pentest) ⭐ 27,879 | 🐛 194 | 📅 2026-07-25 – Penetration testing resources and tools.
+* [Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM) ⭐ 27,525 | 🐛 518 | 📅 2025-07-31 – Large Language Models
 * [awesome-electron](https://github.com/sindresorhus/awesome-electron) ⭐ 27,377 | 🐛 10 | 📅 2026-05-03 – Resources for creating apps with [Electron](http://electron.atom.io/) (formerly atom-shell).
 * [awesome-piracy](https://github.com/Igglybuff/awesome-piracy) ⚠️ Archived – Warez and piracy links
-* [awesome-design-systems](https://github.com/alexpate/awesome-design-systems) ⭐ 26,465 | 🐛 12 | 📅 2026-11-13 by @alexpate
-* [awesome-swift](https://github.com/matteocrippa/awesome-swift) ⭐ 26,407 | 🐛 28 | 🌐 Ruby | 📅 2026-11-11 by @matteocrippa – Resources for the Swift programming language.
-* [awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers) ⭐ 26,209 | 🐛 37 | 🌐 TeX | 📅 2024-01-18 – The most cited deep learning papers
-* [awesome-algorithms](https://github.com/tayllan/awesome-algorithms) ⭐ 25,683 | 🐛 0 | 📅 2026-11-16 – Places to learn and/or practice algorithms.
+* [awesome-design-systems](https://github.com/alexpate/awesome-design-systems) ⭐ 26,471 | 🐛 12 | 📅 2026-11-13 by @alexpate
+* [awesome-swift](https://github.com/matteocrippa/awesome-swift) ⭐ 26,408 | 🐛 28 | 🌐 Ruby | 📅 2026-11-11 by @matteocrippa – Resources for the Swift programming language.
+* [awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers) ⭐ 26,207 | 🐛 37 | 🌐 TeX | 📅 2024-01-18 – The most cited deep learning papers
+* [awesome-algorithms](https://github.com/tayllan/awesome-algorithms) ⭐ 25,681 | 🐛 1 | 📅 2026-11-16 – Places to learn and/or practice algorithms.
 * [Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software) ⚠️ Archived – Linux applications for all users and developers.
-* [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) ⭐ 24,364 | 🐛 275 | 📅 2024-03-26 by @kahun – Open source sysadmin resources.
-* [awesome-computer-vision](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,672 | 🐛 97 | 📅 2024-05-17 by @jbhuang0604
-* [awesome-tunneling](https://github.com/anderspitman/awesome-tunneling) ⭐ 22,098 | 🐛 3 | 🌐 Python | 📅 2026-11-17 – [Ngrok](https://ngrok.com/) alternatives and other ngrok-like tunneling software and services. Focus on self-hosting.
-* [awesome-readme](https://github.com/matiassingers/awesome-readme) ⭐ 21,782 | 🐛 1 | 📅 2026-11-23 – READMEs examples and best practices
-* [awesome-dotnet](https://github.com/quozd/awesome-dotnet) ⭐ 21,741 | 🐛 237 | 📅 2026-03-26
-* [awesome-neovim](https://github.com/rockerBOO/awesome-neovim) ⭐ 21,617 | 🐛 17 | 🌐 Shell | 📅 2026-11-29
-* [awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core) ⭐ 21,468 | 🐛 235 | 🌐 C# | 📅 2026-02-27
-* [awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) ⭐ 20,886 | 🐛 68 | 🌐 TypeScript | 📅 2026-11-25 – Components, registries, tools, and resources for shadcn/ui.
+* [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) ⭐ 24,363 | 🐛 275 | 📅 2024-03-26 by @kahun – Open source sysadmin resources.
+* [awesome-computer-vision](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,671 | 🐛 97 | 📅 2024-05-17 by @jbhuang0604
+* [awesome-tunneling](https://github.com/anderspitman/awesome-tunneling) ⭐ 22,099 | 🐛 3 | 🌐 Python | 📅 2026-11-17 – [Ngrok](https://ngrok.com/) alternatives and other ngrok-like tunneling software and services. Focus on self-hosting.
+* [awesome-readme](https://github.com/matiassingers/awesome-readme) ⭐ 21,788 | 🐛 1 | 📅 2026-11-23 – READMEs examples and best practices
+* [awesome-dotnet](https://github.com/quozd/awesome-dotnet) ⭐ 21,744 | 🐛 237 | 📅 2026-03-26
+* [awesome-neovim](https://github.com/rockerBOO/awesome-neovim) ⭐ 21,620 | 🐛 13 | 🌐 Shell | 📅 2026-11-29
+* [awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core) ⭐ 21,469 | 🐛 235 | 🌐 C# | 📅 2026-02-27
+* [awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) ⭐ 20,888 | 🐛 58 | 🌐 TypeScript | 📅 2026-11-29 – Components, registries, tools, and resources for shadcn/ui.
   * <https://awesomeshadcn.dev/>
 * [awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) ⚠️ Archived – Command line apps
-* [awesome-privacy](https://github.com/pluja/awesome-privacy) ⭐ 20,383 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-25 by @pluja – Services and alternatives that respect your privacy because PRIVACY MATTERS.
-* [awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives) ⭐ 19,907 | 🐛 165 | 🌐 Python | 📅 2025-09-03 – Open-source alternatives to established SaaS products.
-* [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) ⭐ 19,550 | 🐛 1 | 📅 2026-10-21 – OS X applications, tools and communities.
-* [awesome-nlp](https://github.com/keon/awesome-nlp) ⭐ 19,187 | 🐛 4 | 📅 2026-11-20 – Natural Language Processing.
-* [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) ⭐ 18,159 | 🐛 7 | 🌐 Shell | 📅 2026-11-27
-* [awesome-hacking](https://github.com/carpedm20/awesome-hacking) ⭐ 17,598 | 🐛 72 | 📅 2024-06-02 – Hacking and cybersecurity resources.
-* [awesome-tensorflow](https://github.com/jtoy/awesome-tensorflow) ⭐ 17,533 | 🐛 34 | 📅 2026-02-08 – [TensorFlow](https://www.tensorflow.org/)
-* [awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) ⭐ 17,459 | 🐛 364 | 🌐 Python | 📅 2026-07-26 – Reusable Codex skills for automating workflows across the CLI and API.
-* [awesome-vite](https://github.com/vitejs/awesome-vite) ⭐ 17,299 | 🐛 161 | 🌐 JavaScript | 📅 2026-02-04 – [Vite](https://vitejs.dev/)
-* [awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi) ⭐ 17,191 | 🐛 18 | 🌐 Shell | 📅 2026-11-11 by @thibmaek – Raspberry Pi tools, projects, images and resources
-* [awesome-math](https://github.com/rossant/awesome-math) ⭐ 17,012 | 🐛 1 | 🌐 Python | 📅 2026-11-23
-* [awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) ⭐ 16,906 | 🐛 81 | 🌐 Python | 📅 2026-08-15
-* [Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) ⭐ 16,773 | 🐛 36 | 📅 2026-09-22 – [PyTorch](https://pytorch.org/)
-* [awesome-kubernetes](https://github.com/ramitsurana/awesome-kubernetes) ⭐ 16,149 | 🐛 111 | 🌐 Shell | 📅 2026-10-31
+* [awesome-privacy](https://github.com/pluja/awesome-privacy) ⭐ 20,391 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-25 by @pluja – Services and alternatives that respect your privacy because PRIVACY MATTERS.
+* [awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives) ⭐ 19,914 | 🐛 166 | 🌐 Python | 📅 2025-09-03 – Open-source alternatives to established SaaS products.
+* [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) ⭐ 19,557 | 🐛 1 | 📅 2026-10-21 – OS X applications, tools and communities.
+* [awesome-nlp](https://github.com/keon/awesome-nlp) ⭐ 19,192 | 🐛 5 | 📅 2026-11-20 – Natural Language Processing.
+* [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) ⭐ 18,160 | 🐛 9 | 🌐 Shell | 📅 2026-11-27
+* [awesome-hacking](https://github.com/carpedm20/awesome-hacking) ⭐ 17,607 | 🐛 72 | 📅 2024-06-02 – Hacking and cybersecurity resources.
+* [awesome-tensorflow](https://github.com/jtoy/awesome-tensorflow) ⭐ 17,532 | 🐛 34 | 📅 2026-02-08 – [TensorFlow](https://www.tensorflow.org/)
+* [awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) ⭐ 17,468 | 🐛 369 | 🌐 Python | 📅 2026-07-26 – Reusable Codex skills for automating workflows across the CLI and API.
+* [awesome-vite](https://github.com/vitejs/awesome-vite) ⭐ 17,300 | 🐛 161 | 🌐 JavaScript | 📅 2026-02-04 – [Vite](https://vitejs.dev/)
+* [awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi) ⭐ 17,199 | 🐛 21 | 🌐 Shell | 📅 2026-11-11 by @thibmaek – Raspberry Pi tools, projects, images and resources
+* [awesome-math](https://github.com/rossant/awesome-math) ⭐ 17,025 | 🐛 2 | 🌐 Python | 📅 2026-11-23
+* [awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) ⭐ 16,912 | 🐛 82 | 🌐 Python | 📅 2026-08-15
+* [Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) ⭐ 16,774 | 🐛 36 | 📅 2026-09-22 – [PyTorch](https://pytorch.org/)
+* [awesome-kubernetes](https://github.com/ramitsurana/awesome-kubernetes) ⭐ 16,148 | 🐛 111 | 🌐 Shell | 📅 2026-10-31
   * <https://ramitsurana.github.io/awesome-kubernetes>
-* [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) ⭐ 15,965 | 🐛 972 | 📅 2026-04-28 – Claude Skills, resources, and tools for customizing Claude AI workflows.
-* [awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding) ⭐ 15,666 | 🐛 46 | 🌐 HTML | 📅 2026-07-21 – Creative Coding: Generative Art, Data visualization, Interaction Design
-* [awesome-tailwindcss](https://github.com/aniftyco/awesome-tailwindcss) ⭐ 15,237 | 🐛 1 | 📅 2026-10-27 – [Tailwind CSS](https://tailwindcss.com/)
+* [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) ⭐ 15,976 | 🐛 974 | 📅 2026-04-28 – Claude Skills, resources, and tools for customizing Claude AI workflows.
+* [awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding) ⭐ 15,672 | 🐛 47 | 🌐 HTML | 📅 2026-07-21 – Creative Coding: Generative Art, Data visualization, Interaction Design
+* [awesome-tailwindcss](https://github.com/aniftyco/awesome-tailwindcss) ⭐ 15,240 | 🐛 0 | 📅 2026-10-27 – [Tailwind CSS](https://tailwindcss.com/)
   * <https://git.io/awesome-tailwindcss>
-* [awesome-security](https://github.com/sbilly/awesome-security) ⭐ 15,184 | 🐛 432 | 📅 2026-01-11
-* [awesome-graphql](https://github.com/chentsulin/awesome-graphql) ⭐ 15,178 | 🐛 11 | 📅 2026-11-27 – GraphQL & Relay Resources.
-* [awesome-bigdata](https://github.com/oxnr/awesome-bigdata) ⭐ 14,750 | 🐛 1 | 📅 2026-11-13
+* [awesome-security](https://github.com/sbilly/awesome-security) ⭐ 15,188 | 🐛 439 | 📅 2026-01-11
+* [awesome-graphql](https://github.com/chentsulin/awesome-graphql) ⭐ 15,177 | 🐛 11 | 📅 2026-11-27 – GraphQL & Relay Resources.
+* [awesome-bigdata](https://github.com/oxnr/awesome-bigdata) ⭐ 14,753 | 🐛 2 | 📅 2026-11-13
 * [awesome-lowcode](https://github.com/taowen/awesome-lowcode) ⭐ 14,749 | 🐛 11 | 📅 2024-11-07 *In Chinese* – Chinese low code platforms.
-* [awesome-microservices](https://github.com/mfornos/awesome-microservices) ⭐ 14,596 | 🐛 30 | 📅 2026-08-20 – Microservice Architecture related principles and technologies.
-* [awesome-malware-analysis](https://github.com/rshipp/awesome-malware-analysis) ⭐ 14,476 | 🐛 25 | 📅 2024-06-07
+* [awesome-microservices](https://github.com/mfornos/awesome-microservices) ⭐ 14,597 | 🐛 31 | 📅 2026-08-20 – Microservice Architecture related principles and technologies.
+* [awesome-malware-analysis](https://github.com/rshipp/awesome-malware-analysis) ⭐ 14,480 | 🐛 25 | 📅 2024-06-07
+* [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) ⭐ 14,456 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-29 – Language model APIs with permanent free tiers.
 * [awesome-competitive-programming](https://github.com/lnishan/awesome-competitive-programming) ⭐ 14,427 | 🐛 30 | 📅 2024-12-08 – Competitive Programming, Algorithm and Data Structure resources
   * <http://codeforces.com/blog/entry/23054>
-* [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) ⭐ 14,404 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-28 – Language model APIs with permanent free tiers.
-* [awesome-aws](https://github.com/donnemartin/awesome-aws) ⭐ 14,201 | 🐛 109 | 🌐 Python | 📅 2024-03-12 – Amazon Web Services (AWS)
-* [awesome-ruby](https://github.com/markets/awesome-ruby) ⭐ 14,191 | 🐛 14 | 📅 2026-11-17 by @markets – Resources for the Ruby programming language.
+* [awesome-aws](https://github.com/donnemartin/awesome-aws) ⭐ 14,199 | 🐛 109 | 🌐 Python | 📅 2024-03-12 – Amazon Web Services (AWS)
+* [awesome-ruby](https://github.com/markets/awesome-ruby) ⭐ 14,192 | 🐛 15 | 📅 2026-11-17 by @markets – Resources for the Ruby programming language.
   * <http://awesome-ruby.com/>
-* [awesome-web-security](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,113 | 🐛 32 | 🌐 Python | 📅 2026-11-02
+* [awesome-web-security](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,119 | 🐛 33 | 🌐 Python | 📅 2026-11-02
   * <https://awesomelists.top/#/repos/qazbnm456/awesome-web-security>
-* [awesome-sre](https://github.com/dastergon/awesome-sre) ⭐ 13,800 | 🐛 125 | 📅 2025-08-28 – Site Reliability and Production Engineering
+* [awesome-sre](https://github.com/dastergon/awesome-sre) ⭐ 13,802 | 🐛 126 | 📅 2025-08-28 – Site Reliability and Production Engineering
   * <https://sre.xyz>
 * [Awesome\_APIs](https://github.com/TonnyL/Awesome_APIs) ⚠️ Archived
+* [awesome-podcasts](https://github.com/rShetty/awesome-podcasts) ⭐ 13,166 | 🐛 16 | 📅 2024-03-02 by @rShetty – Important Podcasts for software engineers.
 * [awesome-elixir](https://github.com/h4cc/awesome-elixir) ⭐ 13,165 | 🐛 45 | 🌐 Elixir | 📅 2025-10-12 – Resources for the Elixir programming language.
-* [awesome-podcasts](https://github.com/rShetty/awesome-podcasts) ⭐ 13,164 | 🐛 16 | 📅 2024-03-02 by @rShetty – Important Podcasts for software engineers.
-* [awesome-laravel](https://github.com/chiraggude/awesome-laravel) ⭐ 13,139 | 🐛 103 | 📅 2024-07-03 by @chiraggude
-* [awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) ⭐ 12,872 | 🐛 1,449 | 📅 2026-11-20
-* [awesome-flask](https://github.com/humiaozuzu/awesome-flask) ⭐ 12,814 | 🐛 24 | 📅 2026-08-17 by @humiaozuzu
-* [awesome-system-design](https://github.com/madd86/awesome-system-design) ⭐ 12,671 | 🐛 37 | 📅 2026-11-24 – Distributed systems design
-* [awesome-android](https://github.com/JStumpp/awesome-android) ⭐ 12,492 | 🐛 1 | 📅 2026-11-22 by @JStumpp
-* [awesome-ddd](https://github.com/heynickc/awesome-ddd) ⭐ 12,431 | 🐛 8 | 📅 2026-08-26 by @heynickc – Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming
-* [awesome-redux](https://github.com/xgrommx/awesome-redux) ⭐ 12,303 | 🐛 31 | 📅 2022-10-04 by @xgrommx – [Redux](https://github.com/rackt/redux) ⭐ 61,427 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-24
-* [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,197 | 🐛 156 | 📅 2026-11-05
-* [awesome-ctf](https://github.com/apsdehal/awesome-ctf) ⭐ 12,033 | 🐛 75 | 🌐 JavaScript | 📅 2024-07-22 – [Capture the Flag](https://en.wikipedia.org/wiki/Capture_the_flag#Computer_security)
+* [awesome-laravel](https://github.com/chiraggude/awesome-laravel) ⭐ 13,141 | 🐛 104 | 📅 2024-07-03 by @chiraggude
+* [awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) ⭐ 12,875 | 🐛 1,447 | 📅 2026-11-20
+* [awesome-flask](https://github.com/humiaozuzu/awesome-flask) ⭐ 12,815 | 🐛 25 | 📅 2026-08-17 by @humiaozuzu
+* [awesome-system-design](https://github.com/madd86/awesome-system-design) ⭐ 12,672 | 🐛 37 | 📅 2026-11-24 – Distributed systems design
+* [awesome-android](https://github.com/JStumpp/awesome-android) ⭐ 12,496 | 🐛 2 | 📅 2026-11-22 by @JStumpp
+* [awesome-ddd](https://github.com/heynickc/awesome-ddd) ⭐ 12,433 | 🐛 8 | 📅 2026-08-26 by @heynickc – Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming
+* [awesome-redux](https://github.com/xgrommx/awesome-redux) ⭐ 12,305 | 🐛 31 | 📅 2022-10-04 by @xgrommx – [Redux](https://github.com/rackt/redux) ⭐ 61,429 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-24
+* [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,197 | 🐛 157 | 📅 2026-11-05
+* [awesome-ctf](https://github.com/apsdehal/awesome-ctf) ⭐ 12,038 | 🐛 75 | 🌐 JavaScript | 📅 2024-07-22 – [Capture the Flag](https://en.wikipedia.org/wiki/Capture_the_flag#Computer_security)
   * <https://apsdehal.in/awesome-ctf/>
-* [awesome-indie](https://github.com/mezod/awesome-indie) ⭐ 12,016 | 🐛 141 | 📅 2024-06-12 – Resources for independent developers to make money
-* [awesome-software-architecture](https://github.com/mehdihadeli/awesome-software-architecture) ⭐ 11,848 | 🐛 63 | 🌐 TypeScript | 📅 2026-11-25 by @mehdihadeli – Software architecture, patterns, and principles in .NET platform.
-* [awesome-fastapi](https://github.com/mjhea0/awesome-fastapi) ⭐ 11,798 | 🐛 47 | 📅 2026-08-24 – [FastAPI](https://fastapi.tiangolo.com/) Python web framework
-* [awesome-c](https://github.com/oz123/awesome-c) ⭐ 11,719 | 🐛 118 | 📅 2026-09-19 by @oz123 – Resources for the C programming language.
+* [awesome-indie](https://github.com/mezod/awesome-indie) ⭐ 12,019 | 🐛 142 | 📅 2024-06-12 – Resources for independent developers to make money
+* [awesome-software-architecture](https://github.com/mehdihadeli/awesome-software-architecture) ⭐ 11,850 | 🐛 66 | 🌐 TypeScript | 📅 2026-11-25 by @mehdihadeli – Software architecture, patterns, and principles in .NET platform.
+* [awesome-fastapi](https://github.com/mjhea0/awesome-fastapi) ⭐ 11,800 | 🐛 48 | 📅 2026-08-24 – [FastAPI](https://fastapi.tiangolo.com/) Python web framework
+* [awesome-c](https://github.com/oz123/awesome-c) ⭐ 11,720 | 🐛 118 | 📅 2026-09-19 by @oz123 – Resources for the C programming language.
   * [mirror](https://notabug.org/koz.ross/awesome-c)
-* [awesome-hacker-search-engines](https://github.com/edoardottt/awesome-hacker-search-engines) ⭐ 11,577 | 🐛 29 | 🌐 Shell | 📅 2026-11-13 – Search engines useful during Penetration testing, vulnerability assessments, red team operations, bug bounty.
-* [awesome-kotlin](https://github.com/Heapy/awesome-kotlin) ⭐ 11,422 | 🐛 36 | 🌐 Kotlin | 📅 2026-11-27 – [Kotlin programming language](https://kotlinlang.org/) resources.
+* [awesome-hacker-search-engines](https://github.com/edoardottt/awesome-hacker-search-engines) ⭐ 11,582 | 🐛 30 | 🌐 Shell | 📅 2026-11-13 – Search engines useful during Penetration testing, vulnerability assessments, red team operations, bug bounty.
+* [awesome-kotlin](https://github.com/Heapy/awesome-kotlin) ⭐ 11,421 | 🐛 34 | 🌐 Kotlin | 📅 2026-11-29 – [Kotlin programming language](https://kotlinlang.org/) resources.
   * <https://kotlin.link/>
-* [awesome-django](https://github.com/wsvincent/awesome-django) ⭐ 11,312 | 🐛 7 | 🌐 Python | 📅 2026-10-26 – [Django](https://www.djangoproject.com/)
-* [awesome-guidelines](https://github.com/Kristories/awesome-guidelines) ⭐ 11,293 | 🐛 0 | 📅 2026-11-28 – Coding style conventions and standards.
-* [awesome-ios-ui](https://github.com/cjwirth/awesome-ios-ui) ⭐ 11,231 | 🐛 11 | 📅 2018-03-08 – UI/UX libraries for iOS.
-* [awesome-deep-vision](https://github.com/kjw0612/awesome-deep-vision) ⭐ 11,197 | 🐛 47 | 📅 2023-08-15 – Computer vision / deep learning.
-* [awesome-nextjs](https://github.com/unicodeveloper/awesome-nextjs) ⭐ 11,107 | 🐛 452 | 📅 2026-11-02 – [Next.js](https://nextjs.org/)
-* [awesome-godot](https://github.com/Calinou/awesome-godot) ⭐ 11,046 | 🐛 105 | 📅 2026-11-09 – [Godot](https://godotengine.org/)
-* [awesome-hyper](https://github.com/bnb/awesome-hyper) ⭐ 11,028 | 🐛 23 | 📅 2022-09-20 – [Hyper](https://hyper.is/) terminal
-* [awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) ⭐ 10,952 | 🐛 6 | 📅 2026-10-11
+* [awesome-django](https://github.com/wsvincent/awesome-django) ⭐ 11,315 | 🐛 7 | 🌐 Python | 📅 2026-10-26 – [Django](https://www.djangoproject.com/)
+* [awesome-guidelines](https://github.com/Kristories/awesome-guidelines) ⭐ 11,297 | 🐛 0 | 📅 2026-11-28 – Coding style conventions and standards.
+* [awesome-ios-ui](https://github.com/cjwirth/awesome-ios-ui) ⭐ 11,232 | 🐛 11 | 📅 2018-03-08 – UI/UX libraries for iOS.
+* [awesome-deep-vision](https://github.com/kjw0612/awesome-deep-vision) ⭐ 11,196 | 🐛 47 | 📅 2023-08-15 – Computer vision / deep learning.
+* [awesome-nextjs](https://github.com/unicodeveloper/awesome-nextjs) ⭐ 11,106 | 🐛 456 | 📅 2026-11-02 – [Next.js](https://nextjs.org/)
+* [awesome-godot](https://github.com/Calinou/awesome-godot) ⭐ 11,050 | 🐛 105 | 📅 2026-11-09 – [Godot](https://godotengine.org/)
+* [awesome-hyper](https://github.com/bnb/awesome-hyper) ⭐ 11,029 | 🐛 23 | 📅 2022-09-20 – [Hyper](https://hyper.is/) terminal
+* [awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) ⭐ 10,953 | 🐛 6 | 📅 2026-10-11
 * [awesome-honeypots](https://github.com/paralax/awesome-honeypots) ⭐ 10,698 | 🐛 40 | 🌐 Python | 📅 2026-06-01
-* [awesome-bash](https://github.com/awesome-lists/awesome-bash) ⭐ 10,227 | 🐛 12 | 🌐 Shell | 📅 2026-11-26 – Resources for the Bash programming language.
-* [awesome-privacy](https://github.com/lissy93/awesome-privacy) ⭐ 10,143 | 🐛 6 | 🌐 Astro | 📅 2026-11-14 by @lissy93 – Privacy & security-focused software and services.
+* [awesome-bash](https://github.com/awesome-lists/awesome-bash) ⭐ 10,226 | 🐛 12 | 🌐 Shell | 📅 2026-11-26 – Resources for the Bash programming language.
+* [awesome-privacy](https://github.com/lissy93/awesome-privacy) ⭐ 10,145 | 🐛 4 | 🌐 Astro | 📅 2026-11-14 by @lissy93 – Privacy & security-focused software and services.
   * <https://awesome-privacy.xyz>
-* [awesome-angular](https://github.com/PatrickJS/awesome-angular) ⭐ 10,101 | 🐛 0 | 🌐 HTML | 📅 2026-11-28 by @PatrickJS
+* [awesome-angular](https://github.com/PatrickJS/awesome-angular) ⭐ 10,099 | 🐛 0 | 🌐 HTML | 📅 2026-11-29 by @PatrickJS
 * [awesome-rl](https://github.com/aikorea/awesome-rl) ⭐ 10,055 | 🐛 7 | 📅 2023-05-25 – Reinforcement Learning.
-* [awesomo](https://github.com/lk-geimfari/awesomo) ⭐ 9,984 | 🐛 10 | 🌐 Markdown | 📅 2026-10-26 – Open source projects in various languages.
-* [awesome-wasm](https://github.com/mbasso/awesome-wasm) ⭐ 9,694 | 🐛 164 | 📅 2026-10-09 – WebAssembly
-* [awesome-incident-response](https://github.com/meirwah/awesome-incident-response) ⭐ 9,617 | 🐛 122 | 📅 2026-11-26 – Resources useful for incident responders.
-* [awesome-langchain](https://github.com/kyrolabs/awesome-langchain) ⭐ 9,608 | 🐛 3 | 📅 2026-11-11 – [LangChain](https://langchain.com/) LLM applications framework.
-* [awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) ⭐ 9,604 | 🐛 4 | 🌐 CSS | 📅 2026-11-07
+* [awesomo](https://github.com/lk-geimfari/awesomo) ⭐ 9,983 | 🐛 10 | 🌐 Markdown | 📅 2026-10-26 – Open source projects in various languages.
+* [awesome-wasm](https://github.com/mbasso/awesome-wasm) ⭐ 9,694 | 🐛 166 | 📅 2026-10-09 – WebAssembly
+* [awesome-incident-response](https://github.com/meirwah/awesome-incident-response) ⭐ 9,620 | 🐛 124 | 📅 2026-11-26 – Resources useful for incident responders.
+* [awesome-langchain](https://github.com/kyrolabs/awesome-langchain) ⭐ 9,608 | 🐛 1 | 📅 2026-11-11 – [LangChain](https://langchain.com/) LLM applications framework.
+* [awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) ⭐ 9,605 | 🐛 4 | 🌐 CSS | 📅 2026-11-07
 * [awesome-obsidian](https://github.com/kmaasrud/awesome-obsidian) ⭐ 9,567 | 🐛 75 | 🌐 CSS | 📅 2024-04-06 – [Obsidian](https://obsidian.md/) knowledge base app.
 * [awesome-emacs](https://github.com/emacs-tw/awesome-emacs) ⭐ 9,427 | 🐛 38 | 📅 2026-09-02 by @emacs-tw
 * [awesome-blazor](https://github.com/AdrienTorris/awesome-blazor) ⭐ 9,399 | 🐛 91 | 📅 2026-11-23 – [Blazor](https://blazor.net/), a .NET web framework using C#/Razor and HTML that runs in the browser with WebAssembly.
-* [awesome-data-engineering](https://github.com/igorbarinov/awesome-data-engineering) ⭐ 9,300 | 🐛 31 | 📅 2026-11-25 – Data engineering tools for software developers.
+* [awesome-data-engineering](https://github.com/igorbarinov/awesome-data-engineering) ⭐ 9,303 | 🐛 32 | 📅 2026-11-25 – Data engineering tools for software developers.
 * [awesome-scala](https://github.com/lauris/awesome-scala) ⭐ 9,269 | 🐛 14 | 🌐 Python | 📅 2024-09-20 – Resources for the Scala programming language.
-* [awesome-wpo](https://github.com/davidsonfellipe/awesome-wpo) ⭐ 9,205 | 🐛 75 | 📅 2026-10-16 – Web Performance Optimization
-* [awesome-home-assistant](https://github.com/frenck/awesome-home-assistant) ⭐ 8,724 | 🐛 36 | 🌐 Python | 📅 2026-11-27 – [Home Assistant](https://www.home-assistant.io/) home automation
+* [awesome-wpo](https://github.com/davidsonfellipe/awesome-wpo) ⭐ 9,206 | 🐛 76 | 📅 2026-10-16 – Web Performance Optimization
+* [awesome-home-assistant](https://github.com/frenck/awesome-home-assistant) ⭐ 8,726 | 🐛 36 | 🌐 Python | 📅 2026-11-27 – [Home Assistant](https://www.home-assistant.io/) home automation
   * <https://awesome-ha.com>
-* [awesome-electronics](https://github.com/kitspace/awesome-electronics) ⭐ 8,406 | 🐛 40 | 📅 2026-10-12 – Electronic engineering
+* [awesome-electronics](https://github.com/kitspace/awesome-electronics) ⭐ 8,408 | 🐛 40 | 📅 2026-10-12 – Electronic engineering
 * [awesome-grpc](https://github.com/grpc-ecosystem/awesome-grpc) ⭐ 8,382 | 🐛 40 | 📅 2025-10-28 – [gRPC](https://grpc.io/) RPC framework.
 * [awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) ⭐ 8,275 | 🐛 48 | 🌐 Astro | 📅 2026-11-14 – Prometheus alerting rules
   * <https://samber.github.io/awesome-prometheus-alerts>
-* [awesome-web-scraping](https://github.com/lorien/awesome-web-scraping) ⭐ 8,250 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-26 – tools and programming libraries related to web scraping and data processing
-* [awesome-embedded-rust](https://github.com/rust-embedded/awesome-embedded-rust) ⭐ 8,216 | 🐛 28 | 📅 2026-10-27 – Embedded and Low-level development in the Rust programming language
+* [awesome-web-scraping](https://github.com/lorien/awesome-web-scraping) ⭐ 8,252 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-26 – tools and programming libraries related to web scraping and data processing
+* [awesome-embedded-rust](https://github.com/rust-embedded/awesome-embedded-rust) ⭐ 8,218 | 🐛 28 | 📅 2026-10-27 – Embedded and Low-level development in the Rust programming language
 * [awesome-workflow-engines](https://github.com/meirwah/awesome-workflow-engines) ⭐ 7,972 | 🐛 86 | 📅 2026-10-11 – Open source workflow engines
-* [awesome-youtubers](https://github.com/JoseDeFreitas/awesome-youtubers) ⭐ 7,965 | 🐛 2 | 🌐 Markdown | 📅 2026-10-19 – YouTubers that teach about technology.
-* [awesome-reMarkable](https://github.com/reHackable/awesome-reMarkable) ⭐ 7,831 | 🐛 26 | 📅 2026-10-05 – [reMarkable](https://remarkable.com/) e-ink tablet.
-* [awesome-blender](https://github.com/agmmnn/awesome-blender) ⭐ 7,781 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 – [Blender](https://www.blender.org/) add-ons, tools, tutorials and 3D resources.
-* [Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) ⭐ 7,709 | 🐛 70 | 📅 2026-11-29 – Deals on Black Friday: Apps, SaaS, Books, Courses, etc. (2022)
+* [awesome-youtubers](https://github.com/JoseDeFreitas/awesome-youtubers) ⭐ 7,967 | 🐛 2 | 🌐 Markdown | 📅 2026-10-19 – YouTubers that teach about technology.
+* [awesome-reMarkable](https://github.com/reHackable/awesome-reMarkable) ⭐ 7,834 | 🐛 27 | 📅 2026-10-05 – [reMarkable](https://remarkable.com/) e-ink tablet.
+* [awesome-blender](https://github.com/agmmnn/awesome-blender) ⭐ 7,791 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 – [Blender](https://www.blender.org/) add-ons, tools, tutorials and 3D resources.
+* [Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) ⭐ 7,715 | 🐛 68 | 📅 2026-11-29 – Deals on Black Friday: Apps, SaaS, Books, Courses, etc. (2022)
 * [awesome-serverless](https://github.com/anaibol/awesome-serverless) ⭐ 7,586 | 🐛 59 | 📅 2026-02-11 by @anaibol – Services, solutions and resources for serverless / nobackend applications.
-* [awesome-roadmaps](https://github.com/liuchong/awesome-roadmaps) ⭐ 7,516 | 🐛 0 | 📅 2026-11-21 – Skills roadmaps for software development
+* [awesome-roadmaps](https://github.com/liuchong/awesome-roadmaps) ⭐ 7,517 | 🐛 1 | 📅 2026-11-21 – Skills roadmaps for software development
 * [awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers) ⭐ 7,343 | 🐛 10 | 📅 2024-01-05 – For when people get too hyped up about things.
-* [awesome-robotics](https://github.com/Kiloreux/awesome-robotics) ⭐ 7,333 | 🐛 54 | 📅 2024-09-22
+* [awesome-robotics](https://github.com/Kiloreux/awesome-robotics) ⭐ 7,334 | 🐛 54 | 📅 2024-09-22
 * [awesome-chrome-devtools](https://github.com/ChromeDevTools/awesome-chrome-devtools) ⭐ 7,243 | 🐛 2 | 📅 2026-10-06 – Chrome DevTools ecosystem tooling and resources.
 * [awesome-test-automation](https://github.com/atinfo/awesome-test-automation) ⭐ 7,235 | 🐛 188 | 📅 2025-11-28
   * <http://automated-testing.info>
-* [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography) ⭐ 7,223 | 🐛 88 | 📅 2026-07-15 – Cryptography and encryption resources.
-* [awesome-appsec](https://github.com/paragonie/awesome-appsec) ⭐ 7,160 | 🐛 50 | 🌐 PHP | 📅 2026-11-25 – Resources for developers to learn application security.
+* [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography) ⭐ 7,225 | 🐛 90 | 📅 2026-07-15 – Cryptography and encryption resources.
+* [awesome-appsec](https://github.com/paragonie/awesome-appsec) ⭐ 7,161 | 🐛 52 | 🌐 PHP | 📅 2026-11-25 – Resources for developers to learn application security.
 * [awesome-unity](https://github.com/RyanNielson/awesome-unity) ⚠️ Archived – [Unity](http://unity3d.com/)
-* [Awesome-CoreML-Models](https://github.com/likedan/Awesome-CoreML-Models) ⭐ 7,080 | 🐛 16 | 🌐 Python | 📅 2025-06-17 – Models for Core ML (for iOS 11+)
-* [awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) ⭐ 6,790 | 🐛 117 | 📅 2026-11-12 – Solving problems in finance with machine learning.
-* [awesome-tf](https://github.com/shuaibiyy/awesome-tf) ⭐ 6,690 | 🐛 35 | 📅 2026-11-24 – HashiCorp Terraform
-* [awesome-pipeline](https://github.com/pditommaso/awesome-pipeline) ⭐ 6,635 | 🐛 33 | 📅 2026-11-16 – Pipeline toolkits.
-* [awesome-console-services](https://github.com/chubin/awesome-console-services) ⭐ 6,620 | 🐛 38 | 📅 2026-02-01 – Console services (reachable via HTTP, HTTPS and other network protocols).
+* [Awesome-CoreML-Models](https://github.com/likedan/Awesome-CoreML-Models) ⭐ 7,080 | 🐛 17 | 🌐 Python | 📅 2025-06-17 – Models for Core ML (for iOS 11+)
+* [awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) ⭐ 6,790 | 🐛 122 | 📅 2026-11-12 – Solving problems in finance with machine learning.
+* [awesome-tf](https://github.com/shuaibiyy/awesome-tf) ⭐ 6,689 | 🐛 38 | 📅 2026-11-24 – HashiCorp Terraform
+* [awesome-pipeline](https://github.com/pditommaso/awesome-pipeline) ⭐ 6,636 | 🐛 33 | 📅 2026-11-16 – Pipeline toolkits.
+* [awesome-console-services](https://github.com/chubin/awesome-console-services) ⭐ 6,621 | 🐛 38 | 📅 2026-02-01 – Console services (reachable via HTTP, HTTPS and other network protocols).
 * [awesome-R](https://github.com/qinwf/awesome-R) ⭐ 6,546 | 🐛 30 | 🌐 R | 📅 2025-09-18 – Resources for the R programming language.
-* [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) ⭐ 6,514 | 🐛 6 | 📅 2026-11-15
-* [Awesome-AITools](https://github.com/ikaijua/Awesome-AITools) ⭐ 6,391 | 🐛 103 | 🌐 Python | 📅 2026-11-28 *In English and Chinese* – AI tools, agents, models, and utilities.
+* [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) ⭐ 6,515 | 🐛 6 | 📅 2026-11-15
+* [Awesome-AITools](https://github.com/ikaijua/Awesome-AITools) ⭐ 6,392 | 🐛 117 | 🌐 Python | 📅 2026-11-29 *In English and Chinese* – AI tools, agents, models, and utilities.
   * <https://ikaijua.github.io/Awesome-AITools-Site/>
-* [awesome-telegram](https://github.com/ebertti/awesome-telegram) ⭐ 6,293 | 🐛 74 | 📅 2026-11-09
-* [awesome-talks](https://github.com/JanVanRyswyck/awesome-talks) ⭐ 6,214 | 🐛 29 | 📅 2026-11-16
+* [awesome-telegram](https://github.com/ebertti/awesome-telegram) ⭐ 6,302 | 🐛 42 | 📅 2026-11-29
+* [awesome-talks](https://github.com/JanVanRyswyck/awesome-talks) ⭐ 6,215 | 🐛 29 | 📅 2026-11-16
 * [awesome-rnn](https://github.com/kjw0612/awesome-rnn) ⭐ 6,206 | 🐛 4 | 📅 2022-02-03 – Recurrent Neural Networks.
 * [awesome-open-gpt](https://github.com/EwingYangs/awesome-open-gpt) ⭐ 6,077 | 🐛 22 | 🌐 Python | 📅 2025-05-16 *In English and Chinese* – Open Source Projects Related to GPT.
-* [awesome-certificates](https://github.com/PanXProject/awesome-certificates) ⭐ 6,033 | 🐛 58 | 🌐 HTML | 📅 2026-11-25 – Free courses with certificates in IT, computer science, design, and business.
+* [awesome-certificates](https://github.com/PanXProject/awesome-certificates) ⭐ 6,035 | 🐛 58 | 🌐 HTML | 📅 2026-11-25 – Free courses with certificates in IT, computer science, design, and business.
   * <https://panx.io/awesome-certificates/>
 * [awesome-fp-js](https://github.com/stoeffel/awesome-fp-js) ⭐ 6,033 | 🐛 1 | 📅 2026-01-15 – Functional programming stuff in JavaScript.
-* [awesome-swift](https://github.com/Wolg/awesome-swift) ⭐ 5,908 | 🐛 118 | 📅 2026-04-12 by @Wolg – Resources for the Swift programming language.
+* [awesome-swift](https://github.com/Wolg/awesome-swift) ⭐ 5,908 | 🐛 119 | 📅 2026-04-12 by @Wolg – Resources for the Swift programming language.
 * [awesome-split-keyboards](https://github.com/diimdeep/awesome-split-keyboards) ⭐ 5,907 | 🐛 36 | 📅 2024-07-06 – Ergonomic split keyboards.
 * [awesome-android](https://github.com/snowdream/awesome-android) ⚠️ Archived *Partially in Chinese* by @snowdream
-* [awesome-javascript-learning](https://github.com/micromata/awesome-javascript-learning) ⭐ 5,886 | 🐛 11 | 📅 2026-02-01 – Learning resources focused on the JavaScript programming language.
+* [awesome-javascript-learning](https://github.com/micromata/awesome-javascript-learning) ⭐ 5,887 | 🐛 11 | 📅 2026-02-01 – Learning resources focused on the JavaScript programming language.
 * [Awesome-MaterialDesign](https://github.com/lightSky/Awesome-MaterialDesign) ⭐ 5,845 | 🐛 15 | 📅 2018-01-06 *In Chinese* – Resources and libraries for [Material Design](http://www.google.com/design/spec/material-design/introduction.html).
 * [Awesome-Swift-Education](https://github.com/hsavit1/Awesome-Swift-Education) ⭐ 5,804 | 🐛 2 | 📅 2018-07-01 – Learning resources for the Swift programming language.
 * [awesome-learning-resources](https://github.com/lauragift21/awesome-learning-resources) ⭐ 5,790 | 🐛 36 | 📅 2025-07-16 – Learning Resources on Web Development.
-* [awesome-cybersecurity-blueteam](https://github.com/fabacab/awesome-cybersecurity-blueteam) ⭐ 5,684 | 🐛 94 | 📅 2024-07-15 – [Cybersecurity blue teams](https://en.wikipedia.org/wiki/Blue_team_\(computer_security\)) resources
+* [awesome-cybersecurity-blueteam](https://github.com/fabacab/awesome-cybersecurity-blueteam) ⭐ 5,687 | 🐛 95 | 📅 2024-07-15 – [Cybersecurity blue teams](https://en.wikipedia.org/wiki/Blue_team_\(computer_security\)) resources
 * [awesome-css](https://github.com/awesome-css-group/awesome-css) ⭐ 5,674 | 🐛 35 | 📅 2026-11-24 by @awesome-css-group
-* [awesome-app-ideas](https://github.com/tastejs/awesome-app-ideas) ⭐ 5,668 | 🐛 130 | 📅 2024-06-06 – Ideas for apps to demonstrate how framework or library approach specific problems.
-* [awesome-nix](https://github.com/nix-community/awesome-nix) ⭐ 5,567 | 🐛 30 | 📅 2026-11-24 – [Nix](https://github.com/nixos/nix) ⭐ 18,096 | 🐛 3,074 | 🌐 C++ | 📅 2026-11-28, the purely functional package manager.
+* [awesome-app-ideas](https://github.com/tastejs/awesome-app-ideas) ⭐ 5,667 | 🐛 130 | 📅 2024-06-06 – Ideas for apps to demonstrate how framework or library approach specific problems.
+* [awesome-nix](https://github.com/nix-community/awesome-nix) ⭐ 5,566 | 🐛 30 | 📅 2026-11-24 – [Nix](https://github.com/nixos/nix) ⭐ 18,103 | 🐛 3,078 | 🌐 C++ | 📅 2026-11-29, the purely functional package manager.
 * [awesome](https://github.com/nuxt/awesome) ⭐ 5,555 | 🐛 37 | 📅 2026-10-10 – Resources for [Nuxt.js](https://nuxtjs.org/), framework for universal Vue.js applications.
 * [awesome-android-libraries](https://github.com/wasabeef/awesome-android-libraries) ⭐ 5,533 | 🐛 62 | 📅 2023-08-29
 * [awesome-cmake](https://github.com/onqtam/awesome-cmake) ⭐ 5,454 | 🐛 5 | 📅 2026-08-13 – [CMake](https://cmake.org/)
 * [awesome-powershell](https://github.com/janikvonrotz/awesome-powershell) ⚠️ Archived by @janikvonrotz
-* [awesome-db-tools](https://github.com/mgramin/awesome-db-tools) ⭐ 5,373 | 🐛 220 | 📅 2026-10-03 – Everything that makes working with databases easier.
+* [awesome-db-tools](https://github.com/mgramin/awesome-db-tools) ⭐ 5,375 | 🐛 220 | 📅 2026-10-03 – Everything that makes working with databases easier.
 * [awesome-d3](https://github.com/wbkd/awesome-d3) ⭐ 5,324 | 🐛 5 | 📅 2023-01-13 – [D3js](http://d3js.org/) libraries, plugins and utilities.
 * [awesome-uses](https://github.com/wesbos/awesome-uses) ⭐ 5,313 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-28 – `/uses` pages detailing developer setups, gear, software and configs.
   * <https://uses.tech>
 * [awesome-linux](https://github.com/inputsh/awesome-linux) ⚠️ Archived – Linux software.
 * [awesome-ebpf](https://github.com/qmonnet/awesome-ebpf) ⭐ 5,207 | 🐛 12 | 📅 2026-11-11 – eBPF Linux packet filter
 * [awesome-code-review](https://github.com/joho/awesome-code-review) ⭐ 5,200 | 🐛 104 | 📅 2024-09-09
-* [awesome-asyncio](https://github.com/timofurrer/awesome-asyncio) ⭐ 5,167 | 🐛 26 | 📅 2025-12-01 – [asyncio](https://docs.python.org/3/library/asyncio.html) Python library
+* [awesome-asyncio](https://github.com/timofurrer/awesome-asyncio) ⭐ 5,171 | 🐛 26 | 📅 2025-12-01 – [asyncio](https://docs.python.org/3/library/asyncio.html) Python library
 * [awsm.fish](https://github.com/jorgebucaran/awsm.fish) ⭐ 5,132 | 🐛 19 | 📅 2026-11-18 – Fish shell
   * <https://git.io/awesome-fish>
-* [awesome-audio-visualization](https://github.com/willianjusten/awesome-audio-visualization) ⭐ 5,119 | 🐛 33 | 🌐 Shell | 📅 2026-08-13
+* [awesome-audio-visualization](https://github.com/willianjusten/awesome-audio-visualization) ⭐ 5,119 | 🐛 34 | 🌐 Shell | 📅 2026-08-13
 * [awesome-typescript](https://github.com/dzharii/awesome-typescript) ⚠️ Archived by @dzharii – Resources for the TypeScript programming language.
-* [awesome-opensource-ai](https://github.com/alvinreal/awesome-opensource-ai) ⭐ 5,079 | 🐛 79 | 🌐 Python | 📅 2026-11-28 – Open-source AI models, libraries, infrastructure, and developer tools.
+* [awesome-opensource-ai](https://github.com/alvinreal/awesome-opensource-ai) ⭐ 5,081 | 🐛 72 | 🌐 Python | 📅 2026-11-29 – Open-source AI models, libraries, infrastructure, and developer tools.
   * <https://awesomeosai.com/>
-* [awesome-pwa](https://github.com/hemanth/awesome-pwa) ⭐ 4,955 | 🐛 20 | 🌐 JavaScript | 📅 2026-11-26 – Progressive web apps.
+* [awesome-pwa](https://github.com/hemanth/awesome-pwa) ⭐ 4,958 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-26 – Progressive web apps.
 * [awesome-graph-classification](https://github.com/benedekrozemberczki/awesome-graph-classification) ⭐ 4,805 | 🐛 0 | 🌐 Python | 📅 2023-03-18 – Graph embedding papers with implementations.
 * [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) ⭐ 4,805 | 🐛 8 | 📅 2026-05-30 – Vehicle security and car hacking
 * [awesome-eslint](https://github.com/dustinspecker/awesome-eslint) ⭐ 4,777 | 🐛 26 | 📅 2026-10-24 – [ESLint](https://eslint.org/)
-* [awesome-npm](https://github.com/sindresorhus/awesome-npm) ⭐ 4,763 | 🐛 1 | 📅 2026-04-20
-* [awesome-jupyter](https://github.com/markusschanta/awesome-jupyter) ⭐ 4,703 | 🐛 18 | 📅 2026-11-27 – [Jupyter](https://jupyter.org/)
+* [awesome-npm](https://github.com/sindresorhus/awesome-npm) ⭐ 4,762 | 🐛 1 | 📅 2026-04-20
+* [awesome-jupyter](https://github.com/markusschanta/awesome-jupyter) ⭐ 4,703 | 🐛 19 | 📅 2026-11-29 – [Jupyter](https://jupyter.org/)
 * [awesome-webpack](https://github.com/webpack-contrib/awesome-webpack) ⚠️ Archived
-* [awesome-svg](https://github.com/willianjusten/awesome-svg) ⭐ 4,665 | 🐛 100 | 🌐 Shell | 📅 2026-07-16
-* [awesome-ipfs](https://github.com/ipfs/awesome-ipfs) ⭐ 4,634 | 🐛 18 | 🌐 JavaScript | 📅 2025-11-13 – [IPFS](https://ipfs.io/) distributed web
+* [awesome-svg](https://github.com/willianjusten/awesome-svg) ⭐ 4,666 | 🐛 101 | 🌐 Shell | 📅 2026-07-16
+* [awesome-ipfs](https://github.com/ipfs/awesome-ipfs) ⭐ 4,634 | 🐛 17 | 🌐 JavaScript | 📅 2025-11-13 – [IPFS](https://ipfs.io/) distributed web
   * <https://awesome.ipfs.io/>
 * [awesome-micro-npm-packages](https://github.com/parro-it/awesome-micro-npm-packages) ⭐ 4,622 | 🐛 4 | 📅 2023-12-18 – Small, focused npm packages.
-* [awesome-lua](https://github.com/LewisJEllis/awesome-lua) ⭐ 4,598 | 🐛 52 | 📅 2024-08-11 by @LewisJEllis – Resources for the Lua programming language.
-* [awesome-iot](https://github.com/HQarroum/awesome-iot) ⭐ 4,580 | 🐛 14 | 📅 2026-11-21 by @HQarroum – Internet of Things
-* [awesome-love2d](https://github.com/love2d-community/awesome-love2d) ⭐ 4,576 | 🐛 2 | 🌐 PowerShell | 📅 2026-09-26 – [LÖVE](http://love2d.org/) Lua game framework
+* [awesome-lua](https://github.com/LewisJEllis/awesome-lua) ⭐ 4,597 | 🐛 52 | 📅 2024-08-11 by @LewisJEllis – Resources for the Lua programming language.
+* [awesome-iot](https://github.com/HQarroum/awesome-iot) ⭐ 4,581 | 🐛 14 | 📅 2026-11-21 by @HQarroum – Internet of Things
+* [awesome-love2d](https://github.com/love2d-community/awesome-love2d) ⭐ 4,575 | 🐛 2 | 🌐 PowerShell | 📅 2026-09-26 – [LÖVE](http://love2d.org/) Lua game framework
 * [awesome-gbdev](https://github.com/gbdev/awesome-gbdev) ⭐ 4,559 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-19 – Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs
   * <https://gbdev.io/resources>
-* [awesome-newsletters](https://github.com/zudochkin/awesome-newsletters) ⭐ 4,513 | 🐛 82 | 📅 2026-10-01 by @zudochkin
-* [AI-Infra-from-Zero-to-Hero](https://github.com/HuaizhengZhang/AI-Infra-from-Zero-to-Hero) ⭐ 4,481 | 🐛 14 | 📅 2025-07-25 – Research in machine learning systems (MLSys).
+* [awesome-newsletters](https://github.com/zudochkin/awesome-newsletters) ⭐ 4,514 | 🐛 82 | 📅 2026-10-01 by @zudochkin
+* [AI-Infra-from-Zero-to-Hero](https://github.com/HuaizhengZhang/AI-Infra-from-Zero-to-Hero) ⭐ 4,482 | 🐛 14 | 📅 2025-07-25 – Research in machine learning systems (MLSys).
   * <https://ai-engineering.club/>
-* [awesome-dataviz](https://github.com/hal9ai/awesome-dataviz) ⭐ 4,471 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-11
+* [awesome-dataviz](https://github.com/hal9ai/awesome-dataviz) ⭐ 4,473 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-11
 * [awesome-macos-screensavers](https://github.com/agarrharr/awesome-macos-screensavers) ⚠️ Archived – Screensavers for Mac OS X
 * [awesome-deno](https://github.com/denolib/awesome-deno) ⭐ 4,417 | 🐛 2 | 📅 2026-11-27 – [Deno](https://deno.land/)
 * [awesome-pentest-cheat-sheets](https://github.com/coreb1t/awesome-pentest-cheat-sheets) ⚠️ Archived by @coreb1t – Penetration testing
 * [Awesome-Swift-Playgrounds](https://github.com/uraimo/Awesome-Swift-Playgrounds) ⭐ 4,394 | 🐛 1 | 🌐 Swift | 📅 2026-04-02 – Swift Playgrounds
-* [Awesome-Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics) ⭐ 4,382 | 🐛 64 | 📅 2026-09-27 – Open-source bioinformatics software and libraries.
+* [Awesome-Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics) ⭐ 4,383 | 🐛 64 | 📅 2026-09-27 – Open-source bioinformatics software and libraries.
 * [awesome-ios-cn](https://github.com/jobbole/awesome-ios-cn) ⭐ 4,382 | 🐛 5 | 📅 2020-05-11 *In Chinese* – iOS 资源大全中文版，内容包括：框架、组件、测试、Apple Store、SDK、XCode、网站、书籍等
-* [awesome-analytics](https://github.com/oxnr/awesome-analytics) ⭐ 4,336 | 🐛 46 | 📅 2026-11-20 – Analytics services, frameworks, software and other tools.
+* [awesome-analytics](https://github.com/oxnr/awesome-analytics) ⭐ 4,337 | 🐛 48 | 📅 2026-11-20 – Analytics services, frameworks, software and other tools.
 * [awesome-sec-talks](https://github.com/PaulSec/awesome-sec-talks) ⭐ 4,250 | 🐛 2 | 📅 2026-02-17 – Security talks.
 * [awesome-ci](https://github.com/ligurio/awesome-ci) ⭐ 4,190 | 🐛 34 | 📅 2026-10-06 by @ligurio – Comparison of cloud based CI services.
 * [awesome-network-analysis](https://github.com/briatte/awesome-network-analysis) ⭐ 4,161 | 🐛 21 | 🌐 R | 📅 2026-08-20
   * <http://f.briatte.org/r/awesome-network-analysis-list>
 * [awesome-coins](https://github.com/Zheaoli/awesome-coins) ⭐ 4,125 | 🐛 22 | 📅 2023-07-20 – Guide to cryto-currencies and their algos.
-* [awesome-healthcare](https://github.com/kakoni/awesome-healthcare) ⭐ 4,070 | 🐛 20 | 📅 2026-11-11 – Open source healthcare software, libraries, tools and resources.
+* [awesome-healthcare](https://github.com/kakoni/awesome-healthcare) ⭐ 4,073 | 🐛 20 | 📅 2026-11-11 – Open source healthcare software, libraries, tools and resources.
 * [awesome-stacks](https://github.com/stackshareio/awesome-stacks) ⭐ 3,960 | 🐛 13 | 🌐 JavaScript | 📅 2024-03-08 – Tech stacks for building different applications & features
   * <https://awesomestacks.dev>
 * [awesome-rails](https://github.com/gramantin/awesome-rails) ⭐ 3,941 | 🐛 0 | 📅 2026-11-24 by @gramantin – Projects and sites made with Rails.
 * [awesome-rest](https://github.com/marmelab/awesome-rest) ⭐ 3,936 | 🐛 12 | 📅 2026-11-23 – Great resources about RESTful API architecture, development, test, and performance
 * [awesome-robotic-tooling](https://github.com/Ly0n/awesome-robotic-tooling) ⭐ 3,931 | 🐛 15 | 📅 2023-11-20 – Free and open tools for professional robotic development.
 * [awesome-satellite-imagery-datasets](https://github.com/chrieke/awesome-satellite-imagery-datasets) ⚠️ Archived – Satellite imagery datasets with annotations for computer vision and deep learning.
-* [awesome-cyber-security-university](https://github.com/brootware/awesome-cyber-security-university) ⭐ 3,893 | 🐛 6 | 📅 2026-10-04 – Free cybersecurity courses and learning resources.
+* [awesome-cyber-security-university](https://github.com/brootware/awesome-cyber-security-university) ⭐ 3,898 | 🐛 6 | 📅 2026-10-04 – Free cybersecurity courses and learning resources.
   * <https://brootware.github.io/awesome-cyber-security-university/>
-* [awesome-css-learning](https://github.com/micromata/awesome-css-learning) ⭐ 3,887 | 🐛 11 | 📅 2026-02-01 – A tiny list limited to the best CSS Learning Resources
+* [awesome-css-learning](https://github.com/micromata/awesome-css-learning) ⭐ 3,888 | 🐛 11 | 📅 2026-02-01 – A tiny list limited to the best CSS Learning Resources
 * [awesome-c](https://github.com/inputsh/awesome-c) ⚠️ Archived by @inputsh – C programming language resources, continuing the development of awesome-c on GitHub.
 * [awesome-landing-page](https://github.com/nordicgiant2/awesome-landing-page) ⭐ 3,828 | 🐛 7 | 📅 2022-01-02 – Landing pages templates
 * [awesome-libra](https://github.com/reed-hong/awesome-libra) ⭐ 3,806 | 🐛 65 | 📅 2021-02-13 by @reed-hong – [Facebook Diem](https://www.diem.com/) (née Libra) digital currency.
 * [awesome-http-benchmark](https://github.com/denji/awesome-http-benchmark) ⭐ 3,792 | 🐛 17 | 📅 2026-11-17 – HTTP(S) benchmark tools, testing/debugging, REST APIs.
 * [awesome-blockchains](https://github.com/openblockchains/awesome-blockchains) ⭐ 3,779 | 🐛 7 | 🌐 Ruby | 📅 2023-02-10 – Blockchains - open distributed databases w/ crypto hashes incl. git
-* [awesome-vulkan](https://github.com/vinjn/awesome-vulkan) ⭐ 3,733 | 🐛 13 | 📅 2026-05-11 – [3D graphics and compute API](https://www.khronos.org/vulkan/)
-* [awesome-elm](https://github.com/sporto/awesome-elm) ⭐ 3,698 | 🐛 4 | 📅 2026-07-21 – Resources for the [Elm programming language](https://elm-lang.org/), a functional reactive language.
+* [awesome-vulkan](https://github.com/vinjn/awesome-vulkan) ⭐ 3,732 | 🐛 13 | 📅 2026-05-11 – [3D graphics and compute API](https://www.khronos.org/vulkan/)
+* [awesome-elm](https://github.com/sporto/awesome-elm) ⭐ 3,697 | 🐛 4 | 📅 2026-07-21 – Resources for the [Elm programming language](https://elm-lang.org/), a functional reactive language.
 * [awesome-bun](https://github.com/oven-sh/awesome-bun) ⭐ 3,685 | 🐛 104 | 📅 2025-07-20 – [Bun](https://bun.sh/)
-* [awesome-minimalist](https://github.com/neiesc/awesome-minimalist) ⭐ 3,672 | 🐛 0 | 🌐 Astro | 📅 2026-09-28 – Minimalist frameworks (simple and lightweight).
-* [awesome-python-data-science](https://github.com/krzjoa/awesome-python-data-science) ⭐ 3,663 | 🐛 28 | 📅 2026-04-13
-* [awesome-discord-communities](https://github.com/mhxion/awesome-discord-communities) ⭐ 3,645 | 🐛 27 | 🌐 Python | 📅 2026-04-25 – Discord communities for programmers.
-* [awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) ⭐ 3,636 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-25
+* [awesome-minimalist](https://github.com/neiesc/awesome-minimalist) ⭐ 3,673 | 🐛 0 | 🌐 Astro | 📅 2026-09-28 – Minimalist frameworks (simple and lightweight).
+* [awesome-python-data-science](https://github.com/krzjoa/awesome-python-data-science) ⭐ 3,663 | 🐛 30 | 📅 2026-04-13
+* [awesome-discord-communities](https://github.com/mhxion/awesome-discord-communities) ⭐ 3,644 | 🐛 27 | 🌐 Python | 📅 2026-04-25 – Discord communities for programmers.
+* [awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) ⭐ 3,639 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-25
 * [awesome-typst](https://github.com/qjcg/awesome-typst) ⭐ 3,629 | 🐛 21 | 🌐 Emacs Lisp | 📅 2026-08-07 – [Typst](https://typst.app/) typesetting system.
 * [awesome-json-datasets](https://github.com/jdorfman/awesome-json-datasets) ⚠️ Archived – JSON datasets that don't require authentication
-* [awesome-learn-gamedev](https://github.com/dawdle-deer/awesome-learn-gamedev) ⭐ 3,624 | 🐛 9 | 📅 2026-06-01 – The craft of video game creation.
+* [awesome-learn-gamedev](https://github.com/dawdle-deer/awesome-learn-gamedev) ⭐ 3,625 | 🐛 10 | 📅 2026-06-01 – The craft of video game creation.
 * [awesome-etl](https://github.com/pawl/awesome-etl) ⭐ 3,608 | 🐛 24 | 📅 2026-05-01 – ETL (extract, transform, load) frameworks, libraries, and software.
 * [awesome-connected-things-sec](https://github.com/V33RU/awesome-connected-things-sec) ⭐ 3,585 | 🐛 11 | 📅 2026-10-16 – Security resources for IoT, embedded, industrial, and automotive systems.
   * <https://v33ru.github.io/awesome-connected-things-sec/>
@@ -867,22 +867,22 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-online-ide](https://github.com/styfle/awesome-online-ide) ⭐ 3,546 | 🐛 17 | 📅 2024-12-03 – Online development environments
   * <https://styfle.dev/projects/awesome-online-ide>
 * [awesome-functional-programming](https://github.com/xgrommx/awesome-functional-programming) ⭐ 3,534 | 🐛 13 | 📅 2024-01-16 by @xgrommx
-* [awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games) ⭐ 3,456 | 🐛 7 | 📅 2026-11-16 – Video games with source code available on GitHub.
+* [awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games) ⭐ 3,458 | 🐛 8 | 📅 2026-11-16 – Video games with source code available on GitHub.
 * [awesome-pcaptools](https://github.com/caesar0301/awesome-pcaptools) ⭐ 3,447 | 🐛 19 | 📅 2025-09-03 – Tools to process network traces.
-* [awesome-no-login-web-apps](https://github.com/aviaryan/awesome-no-login-web-apps) ⭐ 3,445 | 🐛 575 | 📅 2026-09-25
-* [awesome-devenv](https://github.com/jondot/awesome-devenv) ⭐ 3,418 | 🐛 44 | 📅 2024-07-29 – Tools, resources and workflow tips making an awesome development environment.
+* [awesome-no-login-web-apps](https://github.com/aviaryan/awesome-no-login-web-apps) ⭐ 3,445 | 🐛 589 | 📅 2026-09-25
+* [awesome-devenv](https://github.com/jondot/awesome-devenv) ⭐ 3,418 | 🐛 45 | 📅 2024-07-29 – Tools, resources and workflow tips making an awesome development environment.
 * [awesome-productivity](https://github.com/jyguyomarch/awesome-productivity) ⭐ 3,418 | 🐛 247 | 📅 2024-08-14
 * [awesome-mechanical-keyboard](https://github.com/Keycapsss/awesome-mechanical-keyboard) ⭐ 3,341 | 🐛 27 | 🌐 Astro | 📅 2026-09-07
   * <https://keebfol.io>
 * [awesome-browser-extensions-for-github](https://github.com/stefanbuck/awesome-browser-extensions-for-github) ⭐ 3,332 | 🐛 36 | 🌐 JavaScript | 📅 2024-08-18
-* [awesome-opensource-data-engineering](https://github.com/gunnarmorling/awesome-opensource-data-engineering) ⭐ 3,317 | 🐛 30 | 📅 2024-10-04
-* [awesome-quantum-computing](https://github.com/desireevl/awesome-quantum-computing) ⭐ 3,312 | 🐛 35 | 📅 2024-07-24 – Quantum computing learning and developing resources.
+* [awesome-opensource-data-engineering](https://github.com/gunnarmorling/awesome-opensource-data-engineering) ⭐ 3,318 | 🐛 30 | 📅 2024-10-04
+* [awesome-quantum-computing](https://github.com/desireevl/awesome-quantum-computing) ⭐ 3,313 | 🐛 35 | 📅 2024-07-24 – Quantum computing learning and developing resources.
 * [awesome-ant-design](https://github.com/websemantics/awesome-ant-design) ⭐ 3,303 | 🐛 31 | 📅 2025-07-29 – [Ant Design](https://ant.design/) system
 * [awesome-livecoding](https://github.com/toplap/awesome-livecoding) ⚠️ Archived – Live coding languages and tools.
 * [awesome-haskell](https://github.com/krispo/awesome-haskell) ⭐ 3,275 | 🐛 17 | 🌐 Python | 📅 2026-08-03 – Resources for the Haskell programming language.
 * [awesome-advent-of-code](https://github.com/Bogdanp/awesome-advent-of-code) ⚠️ Archived – [Advent of Code](https://adventofcode.com/)
-* [awesome-windows](https://github.com/0PandaDEV/awesome-windows) ⭐ 3,226 | 🐛 106 | 📅 2026-11-27
-* [awesome-katas](https://github.com/gamontal/awesome-katas) ⭐ 3,182 | 🐛 1 | 📅 2026-07-16 – Code katas
+* [awesome-windows](https://github.com/0PandaDEV/awesome-windows) ⭐ 3,229 | 🐛 108 | 📅 2026-11-29
+* [awesome-katas](https://github.com/gamontal/awesome-katas) ⭐ 3,183 | 🐛 1 | 📅 2026-07-16 – Code katas
 * [awesome-alfred-workflows](https://github.com/alfred-workflows/awesome-alfred-workflows) ⚠️ Archived – [Alfred](https://www.alfredapp.com/) macOS app workflows
 * [awesome-web-effect](https://github.com/lindelof/awesome-web-effect) ⭐ 3,170 | 🐛 2 | 📅 2021-04-12 – Exquisite and compact web page effects.
 * [awesome-ocaml](https://github.com/ocaml-community/awesome-ocaml) ⭐ 3,138 | 🐛 5 | 📅 2026-10-23 – Resources for the OCaml programming language.
@@ -892,124 +892,124 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-AutoHotkey](https://github.com/ahkscript/awesome-AutoHotkey) ⭐ 3,126 | 🐛 29 | 📅 2026-10-15 – Libraries, scripts, tools, and resources for the AutoHotkey programming language.
 * [awesome-PICO-8](https://github.com/pico-8/awesome-PICO-8) ⭐ 3,095 | 🐛 0 | 📅 2026-11-28 – [PICO-8](https://www.lexaloffle.com/pico-8.php) fantasy console for making, sharing and playing tiny games
   * <https://pico-8.github.io/awesome-PICO-8/>
-* [awesome-sqlalchemy](https://github.com/dahlia/awesome-sqlalchemy) ⭐ 3,073 | 🐛 13 | 🌐 Python | 📅 2026-06-08 – Extra libraries for SQLAlchemy, a Python ORM.
-* [awesome-streaming](https://github.com/manuzhang/awesome-streaming) ⭐ 3,038 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-28 – Stream processing frameworks, applications, and resources.
+* [awesome-sqlalchemy](https://github.com/dahlia/awesome-sqlalchemy) ⭐ 3,074 | 🐛 13 | 🌐 Python | 📅 2026-06-08 – Extra libraries for SQLAlchemy, a Python ORM.
+* [awesome-streaming](https://github.com/manuzhang/awesome-streaming) ⭐ 3,038 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-29 – Stream processing frameworks, applications, and resources.
 * [awesome-notebooks](https://github.com/jupyter-naas/awesome-notebooks) ⭐ 3,020 | 🐛 116 | 🌐 Jupyter Notebook | 📅 2024-10-21 – Ready to use data science templates.
 * [awesome-cl](https://github.com/CodyReichert/awesome-cl) ⭐ 3,000 | 🐛 50 | 🌐 Makefile | 📅 2026-11-24 – Libraries for the Common Lisp programming language.
-* [awesome-api](https://github.com/Kikobeats/awesome-api) ⭐ 2,998 | 🐛 2 | 📅 2026-11-24 – Design and implement RESTful API's
-* [awesome-free-software](https://github.com/johnjago/awesome-free-software) ⭐ 2,995 | 🐛 63 | 📅 2025-04-29 – Free as in freedom software
-* [awesome-git](https://github.com/dictcp/awesome-git) ⭐ 2,984 | 🐛 133 | 📅 2026-10-23
+* [awesome-api](https://github.com/Kikobeats/awesome-api) ⭐ 2,998 | 🐛 5 | 📅 2026-11-24 – Design and implement RESTful API's
+* [awesome-free-software](https://github.com/johnjago/awesome-free-software) ⭐ 2,996 | 🐛 63 | 📅 2025-04-29 – Free as in freedom software
+* [awesome-git](https://github.com/dictcp/awesome-git) ⭐ 2,984 | 🐛 138 | 📅 2026-10-23
 * [awesome-computer-history](https://github.com/watson/awesome-computer-history) ⭐ 2,980 | 🐛 17 | 📅 2023-02-01 – Computer history videos, documentaries and related folklore.
 * [awesome-logseq](https://github.com/logseq/awesome-logseq) ⭐ 2,941 | 🐛 6 | 📅 2026-04-27 – [Logseq](https://logseq.com/) personal knowledge management.
-* [awesome-software-architecture](https://github.com/simonaronsson/awesome-software-architecture) ⭐ 2,938 | 🐛 9 | 📅 2026-04-19 by @simonaronsson – Design, reason around and build software using architectural patterns and methods
+* [awesome-software-architecture](https://github.com/simonaronsson/awesome-software-architecture) ⭐ 2,939 | 🐛 9 | 📅 2026-04-19 by @simonaronsson – Design, reason around and build software using architectural patterns and methods
 * [awesome-ecs](https://github.com/nathanpeck/awesome-ecs) ⭐ 2,899 | 🐛 6 | 📅 2024-03-15 – AWS Elastic Container Service and Fargate.
 * [awesome-android-performance](https://github.com/Juude/awesome-android-performance) ⭐ 2,891 | 🐛 1 | 📅 2019-05-07
-* [awesome-editorjs](https://github.com/editor-js/awesome-editorjs) ⭐ 2,891 | 🐛 28 | 📅 2026-10-20 – [Editor.js](https://editorjs.io/) block-styled editor component.
+* [awesome-editorjs](https://github.com/editor-js/awesome-editorjs) ⭐ 2,890 | 🐛 29 | 📅 2026-10-20 – [Editor.js](https://editorjs.io/) block-styled editor component.
 * [awesome-ssh](https://github.com/moul/awesome-ssh) ⭐ 2,881 | 🐛 55 | 📅 2023-08-10
   * <https://manfred.life/awesome-ssh>
 * [awesome-clojure](https://github.com/razum2um/awesome-clojure) ⭐ 2,854 | 🐛 0 | 🌐 Clojure | 📅 2026-11-27 by @razum2um – Resources for the Clojure programming language.
-* [awesome-research](https://github.com/emptymalei/awesome-research) ⭐ 2,843 | 🐛 39 | 📅 2026-11-16 – Tools for research workflows and organization.
+* [awesome-research](https://github.com/emptymalei/awesome-research) ⭐ 2,844 | 🐛 43 | 📅 2026-11-16 – Tools for research workflows and organization.
   * <http://openmetric.org/tool/>
-* [awesome-esp](https://github.com/agucova/awesome-esp) ⭐ 2,838 | 🐛 45 | 📅 2026-05-09 – Low-cost microcontrollers with WiFi and broad IoT applications.
-* [awesome-html5](https://github.com/diegocard/awesome-html5) ⭐ 2,832 | 🐛 19 | 📅 2023-09-26
-* [awesome-web-design](https://github.com/nicolesaidy/awesome-web-design) ⭐ 2,820 | 🐛 45 | 📅 2023-10-19 – Resources for digital designers.
-* [awesome-quantified-self](https://github.com/woop/awesome-quantified-self) ⭐ 2,818 | 🐛 53 | 📅 2026-07-06 – Devices, Wearables, Applications, and Platforms for Self Tracking
+* [awesome-esp](https://github.com/agucova/awesome-esp) ⭐ 2,840 | 🐛 46 | 📅 2026-05-09 – Low-cost microcontrollers with WiFi and broad IoT applications.
+* [awesome-html5](https://github.com/diegocard/awesome-html5) ⭐ 2,833 | 🐛 19 | 📅 2023-09-26
+* [awesome-web-design](https://github.com/nicolesaidy/awesome-web-design) ⭐ 2,821 | 🐛 45 | 📅 2023-10-19 – Resources for digital designers.
+* [awesome-quantified-self](https://github.com/woop/awesome-quantified-self) ⭐ 2,819 | 🐛 53 | 📅 2026-07-06 – Devices, Wearables, Applications, and Platforms for Self Tracking
 * [awesome-rails-gem](https://github.com/hothero/awesome-rails-gem) ⭐ 2,805 | 🐛 27 | 🌐 Ruby | 📅 2024-03-12 – Ruby Gems for Rails development.
 * [awesome-emails](https://github.com/jonathandion/awesome-emails) ⭐ 2,778 | 🐛 63 | 📅 2024-10-03 – Frameworks, templates, and tools for building HTML emails.
-* [awesome-product-design](https://github.com/ttt30ga/awesome-product-design) ⭐ 2,776 | 🐛 27 | 📅 2025-09-22 by @ttt30ga – Bookmarks, resources, articles for product designers.
+* [awesome-product-design](https://github.com/ttt30ga/awesome-product-design) ⭐ 2,776 | 🐛 28 | 📅 2025-09-22 by @ttt30ga – Bookmarks, resources, articles for product designers.
 * [awesome-android-kotlin-apps](https://github.com/androiddevnotes/awesome-android-kotlin-apps) ⭐ 2,761 | 🐛 14 | 🌐 Kotlin | 📅 2024-07-01 – Open-source Android apps written in Kotlin with particular tech stack and libraries.
 * [awesome-web-archiving](https://github.com/iipc/awesome-web-archiving) ⭐ 2,696 | 🐛 18 | 📅 2026-11-06 – Getting started with web archiving
-* [awesome-mongodb](https://github.com/ramnes/awesome-mongodb) ⭐ 2,684 | 🐛 30 | 📅 2026-11-06
+* [awesome-mongodb](https://github.com/ramnes/awesome-mongodb) ⭐ 2,684 | 🐛 31 | 📅 2026-11-06
 * [awesome-docsify](https://github.com/docsifyjs/awesome-docsify) ⭐ 2,665 | 🐛 3 | 📅 2026-11-17 – [docsify](https://docsify.js.org/) documentation site generator.
-* [awesome-Engineering-Team-Management](https://github.com/kdeldycke/awesome-engineering-team-management) ⭐ 2,645 | 🐛 4 | 📅 2026-11-23 – How to transition from software development to engineering management.
+* [awesome-Engineering-Team-Management](https://github.com/kdeldycke/awesome-engineering-team-management) ⭐ 2,647 | 🐛 4 | 📅 2026-11-23 – How to transition from software development to engineering management.
 * [awesome-vector-tiles](https://github.com/mapbox/awesome-vector-tiles) ⭐ 2,639 | 🐛 0 | 📅 2026-11-14 – Implementations of the [Mapbox Vector Tile](https://docs.mapbox.com/data/tilesets/guides/vector-tiles-standards/) specification.
-* [awesome-network-embedding](https://github.com/chihming/awesome-network-embedding) ⭐ 2,628 | 🐛 4 | 📅 2020-12-08 – Papers on node embedding techniques.
-* [awesome-mysql](https://github.com/shlomi-noach/awesome-mysql) ⭐ 2,619 | 🐛 36 | 🌐 Python | 📅 2026-11-24
+* [awesome-network-embedding](https://github.com/chihming/awesome-network-embedding) ⭐ 2,629 | 🐛 4 | 📅 2020-12-08 – Papers on node embedding techniques.
+* [awesome-mysql](https://github.com/shlomi-noach/awesome-mysql) ⭐ 2,620 | 🐛 37 | 🌐 Python | 📅 2026-11-24
 * [awesome-android-tips](https://github.com/jiang111/awesome-android-tips) ⭐ 2,577 | 🐛 2 | 📅 2022-03-02 *In English and Chinese*
-* [awesome-zig](https://github.com/zigcc/awesome-zig) ⭐ 2,569 | 🐛 8 | 🌐 Makefile | 📅 2026-11-25 by @zigcc – Libraries, tools, and learning resources for the Zig programming language.
+* [awesome-zig](https://github.com/zigcc/awesome-zig) ⭐ 2,570 | 🐛 8 | 🌐 Makefile | 📅 2026-11-25 by @zigcc – Libraries, tools, and learning resources for the Zig programming language.
 * [awesome-geojson](https://github.com/tmcw/awesome-geojson) ⭐ 2,558 | 🐛 1 | 📅 2026-11-12
-* [awesome-music](https://github.com/noteflakes/awesome-music) ⭐ 2,557 | 🐛 73 | 📅 2026-05-27 – Music, audio, MIDI
+* [awesome-music](https://github.com/noteflakes/awesome-music) ⭐ 2,558 | 🐛 74 | 📅 2026-05-27 – Music, audio, MIDI
 * [awesome-duckdb](https://github.com/davidgasquez/awesome-duckdb) ⭐ 2,551 | 🐛 12 | 📅 2026-11-24 – [DuckDB](https://duckdb.org/) in-process SQL OLAP database management system.
-* [awesome-embedded-and-iot-security](https://github.com/fkie-cad/awesome-embedded-and-iot-security) ⭐ 2,543 | 🐛 4 | 📅 2023-10-17
+* [awesome-embedded-and-iot-security](https://github.com/fkie-cad/awesome-embedded-and-iot-security) ⭐ 2,543 | 🐛 5 | 📅 2023-10-17
 * [awesome-draft-js](https://github.com/nikgraf/awesome-draft-js) ⭐ 2,523 | 🐛 0 | 📅 2022-05-04 – [Draft.js](https://draftjs.org/) text editor framework
 * [awesome-argo](https://github.com/akuity/awesome-argo) ⭐ 2,513 | 🐛 4 | 📅 2026-11-27 – [Argo](https://argoproj.github.io/) tools for Kubernetes.
 * [awesome-dart](https://github.com/yissachar/awesome-dart) ⭐ 2,506 | 🐛 40 | 📅 2026-05-24 – Resources for the Dart programming language.
-* [awesome-product-management](https://github.com/dend/awesome-product-management) ⭐ 2,484 | 🐛 109 | 🌐 CSS | 📅 2026-11-07 by @dend – Resources for product/program managers to learn and grow.
+* [awesome-product-management](https://github.com/dend/awesome-product-management) ⭐ 2,486 | 🐛 110 | 🌐 CSS | 📅 2026-11-07 by @dend – Resources for product/program managers to learn and grow.
 * [awesome-decision-tree-papers](https://github.com/benedekrozemberczki/awesome-decision-tree-papers) ⭐ 2,479 | 🐛 4 | 🌐 Python | 📅 2025-12-28
-* [awesome-opensource-hardware](https://github.com/aolofsson/awesome-opensource-hardware) ⭐ 2,468 | 🐛 21 | 🌐 Python | 📅 2026-03-02 – Open-source hardware tools.
+* [awesome-opensource-hardware](https://github.com/aolofsson/awesome-opensource-hardware) ⭐ 2,470 | 🐛 21 | 🌐 Python | 📅 2026-03-02 – Open-source hardware tools.
 * [awesome-opengl](https://github.com/eug/awesome-opengl) ⭐ 2,461 | 🐛 3 | 📅 2026-01-09 – OpenGL libraries, debuggers and resources.
 * [awesome-community-detection](https://github.com/benedekrozemberczki/awesome-community-detection) ⭐ 2,453 | 🐛 0 | 🌐 Python | 📅 2025-12-20 – Community detection papers with implementations.
 * [awesome-whisper](https://github.com/sindresorhus/awesome-whisper) ⭐ 2,439 | 🐛 7 | 📅 2026-09-17 – Open-source AI-powered speech recognition system developed by OpenAI.
-* [awesome-testing](https://github.com/TheJambo/awesome-testing) ⭐ 2,434 | 🐛 3 | 📅 2026-11-27
+* [awesome-testing](https://github.com/TheJambo/awesome-testing) ⭐ 2,435 | 🐛 3 | 📅 2026-11-29
   * <https://git.io/v1hSm>
 * [awesome-regression-testing](https://github.com/mojoaxel/awesome-regression-testing) ⭐ 2,431 | 🐛 38 | 📅 2026-10-02 – Visual regression testing
-* [awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt) ⭐ 2,416 | 🐛 1 | 📅 2026-11-25
+* [awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt) ⭐ 2,416 | 🐛 0 | 📅 2026-11-29
 * [awesome-angularjs](https://github.com/gianarb/awesome-angularjs) ⚠️ Archived by @gianarb
-* [awesome-startup](https://github.com/KrishMunot/awesome-startup) ⭐ 2,410 | 🐛 81 | 📅 2026-08-26 – Resources to build your own startup
-* [awesome-opensource-documents](https://github.com/44bits/awesome-opensource-documents) ⭐ 2,381 | 🐛 12 | 📅 2026-09-19 – Open source or open source licensed documents, guides, books.
-* [awesome-technical-writing](https://github.com/BolajiAyodeji/awesome-technical-writing) ⭐ 2,335 | 🐛 39 | 📅 2026-07-22
+* [awesome-startup](https://github.com/KrishMunot/awesome-startup) ⭐ 2,410 | 🐛 83 | 📅 2026-08-26 – Resources to build your own startup
+* [awesome-opensource-documents](https://github.com/44bits/awesome-opensource-documents) ⭐ 2,382 | 🐛 12 | 📅 2026-09-19 – Open source or open source licensed documents, guides, books.
+* [awesome-technical-writing](https://github.com/BolajiAyodeji/awesome-technical-writing) ⭐ 2,335 | 🐛 41 | 📅 2026-07-22
 * [awesome-htmx](https://github.com/rajasegar/awesome-htmx) ⭐ 2,331 | 🐛 8 | 📅 2026-11-20 – [htmx](https://htmx.org/) JavaScript library for building hypermedia-driven applications.
 * [awesome-IAM](https://github.com/kdeldycke/awesome-iam) ⭐ 2,331 | 🐛 2 | 📅 2026-11-23 – User accounts, authentication and authorization.
 * [awesome-os](https://github.com/jubalh/awesome-os) ⭐ 2,329 | 🐛 6 | 📅 2026-11-11 – Open source operating systems and hobby operating systems.
 * [sqa-wiki](https://github.com/ligurio/sqa-wiki) ⭐ 2,324 | 🐛 0 | 📅 2023-02-01 – Free software testing books.
-* [awesome-workshopper](https://github.com/therebelrobot/awesome-workshopper) ⭐ 2,308 | 🐛 2 | 📅 2021-03-03
+* [awesome-workshopper](https://github.com/therebelrobot/awesome-workshopper) ⭐ 2,309 | 🐛 2 | 📅 2021-03-03
 * [awesome-dash](https://github.com/ucg8j/awesome-dash) ⭐ 2,274 | 🐛 1 | 🌐 Python | 📅 2024-12-30 – [Dash (plotly)](https://plot.ly/dash/) framework for analytical web applications
 * [awesome-developer-experience](https://github.com/workos/awesome-developer-experience) ⚠️ Archived by @workos
-* [awesome-git-addons](https://github.com/stevemao/awesome-git-addons) ⭐ 2,218 | 🐛 19 | 📅 2024-10-15 – Add-ons that extend/enhance the git CLI.
+* [awesome-git-addons](https://github.com/stevemao/awesome-git-addons) ⭐ 2,219 | 🐛 19 | 📅 2024-10-15 – Add-ons that extend/enhance the git CLI.
 * [awesome-quality-assurance-roadmap](https://github.com/fityanos/awesome-quality-assurance-roadmap) ⭐ 2,213 | 🐛 9 | 📅 2026-06-04 – How to start & build a career in software testing.
-* [awesome-quarto](https://github.com/mcanouil/awesome-quarto) ⭐ 2,197 | 🐛 1 | 📅 2026-09-10 – Scientific and technical open-source publishing system built on Pandoc.
+* [awesome-quarto](https://github.com/mcanouil/awesome-quarto) ⭐ 2,197 | 🐛 2 | 📅 2026-09-10 – Scientific and technical open-source publishing system built on Pandoc.
 * [awesome-wayland](https://github.com/natpen/awesome-wayland) ⚠️ Archived – [Wayland](https://wayland.freedesktop.org/) display protocol for Linux.
 * [awesome-wagtail](https://github.com/wagtail/awesome-wagtail) ⭐ 2,193 | 🐛 0 | 🌐 Python | 📅 2026-11-27 – [Wagtail](https://wagtail.io/) Python CMS
 * [awesome-github](https://github.com/AntBranch/awesome-github) ⭐ 2,189 | 🐛 7 | 📅 2026-03-12 *In Chinese* by @AntBranch – GitHub guides, articles, sites, tools, projects and resources.  收集这个列表，只是为了更好地使用亲爱的GitHub,欢迎提交pr和issue。
   * <https://github.com/AntBranch/awesome-github> ⭐ 2,189 | 🐛 7 | 📅 2026-03-12
-* [awesome-svelte](https://github.com/TheComputerM/awesome-svelte) ⭐ 2,183 | 🐛 79 | 📅 2026-11-23 by @TheComputerM
+* [awesome-svelte](https://github.com/TheComputerM/awesome-svelte) ⭐ 2,183 | 🐛 82 | 📅 2026-11-23 by @TheComputerM
 * [awesome-jax](https://github.com/n2cholas/awesome-jax) ⭐ 2,182 | 🐛 25 | 📅 2026-01-20 – Automatic differentiation and XLA compilation brought together for high-performance machine learning research.
 * [awesome-games-of-coding](https://github.com/michelpereira/awesome-games-of-coding) ⭐ 2,177 | 🐛 0 | 📅 2026-11-11 – Video games for learning a programming language.
-* [awesome-jvm](https://github.com/deephacks/awesome-jvm) ⭐ 2,176 | 🐛 17 | 📅 2022-08-30
+* [awesome-jvm](https://github.com/deephacks/awesome-jvm) ⭐ 2,175 | 🐛 17 | 📅 2022-08-30
 * [awesome-llm-json](https://github.com/imaurer/awesome-llm-json) ⭐ 2,169 | 🐛 0 | 📅 2025-02-18 – Large Language Models (LLM) for building products you can "own" or to perform reproducible research.
 * [awesome-serverless](https://github.com/pmuens/awesome-serverless) ⭐ 2,149 | 🐛 11 | 📅 2022-11-23 by @pmuens
 * [awesome-vim](https://github.com/akrawchyk/awesome-vim) ⭐ 2,134 | 🐛 15 | 📅 2025-06-06 by @akrawchyk
-* [awesome-v](https://github.com/vlang/awesome-v) ⭐ 2,126 | 🐛 9 | 📅 2026-11-13 – [V programming language](https://vlang.io/) resources.
+* [awesome-v](https://github.com/vlang/awesome-v) ⭐ 2,127 | 🐛 10 | 📅 2026-11-13 – [V programming language](https://vlang.io/) resources.
 * [awesome-cdk](https://github.com/kalaiser/awesome-cdk) ⭐ 2,125 | 🐛 10 | 📅 2024-03-12 – Open-source software development framework for defining cloud infrastructure in code.
-* [awesome-pinned-gists](https://github.com/matchai/awesome-pinned-gists) ⭐ 2,124 | 🐛 1 | 📅 2026-11-16 – Dynamic pinned gists for GitHub.
-* [awesome-charting](https://github.com/zingchart/awesome-charting) ⭐ 2,122 | 🐛 16 | 📅 2024-02-18 – Charts and dataviz.
-* [awesome-fonts](https://github.com/brabadu/awesome-fonts) ⭐ 2,115 | 🐛 2 | 📅 2026-11-21 – Font resources.
-* [awesome-crypto-papers](https://github.com/pFarb/awesome-crypto-papers) ⭐ 2,114 | 🐛 4 | 📅 2024-10-17 – Cryptography papers, articles, tutorials and howtos.
+* [awesome-pinned-gists](https://github.com/matchai/awesome-pinned-gists) ⭐ 2,123 | 🐛 1 | 📅 2026-11-16 – Dynamic pinned gists for GitHub.
+* [awesome-charting](https://github.com/zingchart/awesome-charting) ⭐ 2,122 | 🐛 17 | 📅 2024-02-18 – Charts and dataviz.
+* [awesome-crypto-papers](https://github.com/pFarb/awesome-crypto-papers) ⭐ 2,116 | 🐛 4 | 📅 2024-10-17 – Cryptography papers, articles, tutorials and howtos.
+* [awesome-fonts](https://github.com/brabadu/awesome-fonts) ⭐ 2,116 | 🐛 1 | 📅 2026-11-29 – Font resources.
 * [awesome-linux-containers](https://github.com/Friz-zy/awesome-linux-containers) ⭐ 2,114 | 🐛 12 | 📅 2024-04-09 – Linux Containers frameworks, libraries and software
-* [Awesome-Federated-Machine-Learning](https://github.com/innovation-cat/Awesome-Federated-Machine-Learning) ⭐ 2,102 | 🐛 9 | 📅 2024-05-30 – Federated Learning (FL) is a new machine learning framework, which enables multiple devices collaboratively to train a shared model without compromising data privacy and security.
+* [Awesome-Federated-Machine-Learning](https://github.com/innovation-cat/Awesome-Federated-Machine-Learning) ⭐ 2,101 | 🐛 9 | 📅 2024-05-30 – Federated Learning (FL) is a new machine learning framework, which enables multiple devices collaboratively to train a shared model without compromising data privacy and security.
 * [awesome-pascal](https://github.com/Fr0sT-Brutal/awesome-pascal) ⭐ 2,101 | 🐛 25 | 🌐 Pascal | 📅 2026-02-27 – Frameworks, libraries, and tools for the Pascal programming language, including Delphi and Free Pascal.
-* [awesome-webgpu](https://github.com/mikbry/awesome-webgpu) ⭐ 2,024 | 🐛 65 | 📅 2026-09-10 – JavaScript API for rendering and compute on GPUs.
-* [awesome-ciandcd](https://github.com/cicdops/awesome-ciandcd) ⭐ 2,017 | 🐛 40 | 📅 2026-04-14 – Continuous Integration and Continuous Delivery
+* [awesome-webgpu](https://github.com/mikbry/awesome-webgpu) ⭐ 2,024 | 🐛 66 | 📅 2026-09-10 – JavaScript API for rendering and compute on GPUs.
+* [awesome-ciandcd](https://github.com/cicdops/awesome-ciandcd) ⭐ 2,016 | 🐛 40 | 📅 2026-04-14 – Continuous Integration and Continuous Delivery
   * <http://www.ciandcd.com/>
-* [awesome-a11y](https://github.com/brunopulis/awesome-a11y) ⭐ 2,007 | 🐛 177 | 📅 2026-11-23 – Accesibility tools, articles and resources.
+* [awesome-a11y](https://github.com/brunopulis/awesome-a11y) ⭐ 2,009 | 🐛 181 | 📅 2026-11-23 – Accesibility tools, articles and resources.
 * [awesome-static-website-services](https://github.com/agarrharr/awesome-static-website-services) ⚠️ Archived
-* [awesome-python-typing](https://github.com/typeddjango/awesome-python-typing) ⭐ 1,993 | 🐛 7 | 📅 2026-11-27 – Python types, stubs, plugins, and tools to work with them.
-* [awesome-ansible](https://github.com/ansible-community/awesome-ansible) ⭐ 1,973 | 🐛 7 | 📅 2026-11-26 by @ansible-community
+* [awesome-python-typing](https://github.com/typeddjango/awesome-python-typing) ⭐ 1,994 | 🐛 7 | 📅 2026-11-27 – Python types, stubs, plugins, and tools to work with them.
+* [awesome-ansible](https://github.com/ansible-community/awesome-ansible) ⭐ 1,974 | 🐛 7 | 📅 2026-11-26 by @ansible-community
 * [awesome-android-learning-resources](https://github.com/androiddevnotes/awesome-android-learning-resources) ⭐ 1,960 | 🐛 12 | 🌐 Kotlin | 📅 2024-05-11
 * [awesome-agriculture](https://github.com/brycejohnston/awesome-agriculture) ⭐ 1,931 | 🐛 5 | 📅 2026-11-25 – Open source technology for agriculture, farming, and gardening
 * [awesome-atom](https://github.com/mehcode/awesome-atom) ⚠️ Archived – [Atom](https://atom.io/)
 * [awesome-spark](https://github.com/awesome-spark/awesome-spark) ⭐ 1,903 | 🐛 25 | 🌐 Shell | 📅 2026-02-27 – Apache Spark packages and resources.
 * [awesome-developer-first](https://github.com/agamm/awesome-developer-first) ⭐ 1,902 | 🐛 3 | 📅 2026-11-09 – Developer-first products.
+* [awesome-job-boards](https://github.com/tramcar/awesome-job-boards) ⭐ 1,902 | 🐛 113 | 📅 2026-07-29 by @tramcar
 * [awesome-sass](https://github.com/Famolus/awesome-sass) ⭐ 1,902 | 🐛 9 | 📅 2026-09-08 by @Famolus – Sass and SCSS CSS preprocessor
-* [awesome-job-boards](https://github.com/tramcar/awesome-job-boards) ⭐ 1,900 | 🐛 112 | 📅 2026-07-29 by @tramcar
 * [awesome-canvas](https://github.com/raphamorim/awesome-canvas) ⭐ 1,879 | 🐛 36 | 🌐 Markdown | 📅 2026-06-14 – HTML5 Canvas
-* [awesome-transit](https://github.com/MobilityData/awesome-transit) ⭐ 1,872 | 🐛 46 | 📅 2026-11-26 – Transit APIs, apps, datasets, research, and software
+* [awesome-transit](https://github.com/MobilityData/awesome-transit) ⭐ 1,873 | 🐛 49 | 📅 2026-11-26 – Transit APIs, apps, datasets, research, and software
 * [awesome-xamarin](https://github.com/XamSome/awesome-xamarin) ⚠️ Archived by @XamSome – [Xamarin](https://visualstudio.microsoft.com/xamarin/) mobile application framework
-* [awesome-webauthn](https://github.com/yackermann/awesome-webauthn) ⭐ 1,864 | 🐛 8 | 📅 2026-11-18 – WebAuthn/FIDO2
-* [awesome-websockets](https://github.com/facundofarias/awesome-websockets) ⭐ 1,861 | 🐛 14 | 📅 2026-10-26
+* [awesome-webauthn](https://github.com/yackermann/awesome-webauthn) ⭐ 1,865 | 🐛 8 | 📅 2026-11-18 – WebAuthn/FIDO2
+* [awesome-websockets](https://github.com/facundofarias/awesome-websockets) ⭐ 1,861 | 🐛 15 | 📅 2026-10-26
 * [awesome-fraud-detection-papers](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers) ⭐ 1,845 | 🐛 3 | 🌐 Python | 📅 2026-01-05
-* [awesome-regex](https://github.com/aloisdg/awesome-regex) ⭐ 1,836 | 🐛 51 | 📅 2024-10-19 by @aloisdg – Regular expressions
-* [awesome-okr](https://github.com/domenicosolazzo/awesome-okr) ⭐ 1,822 | 🐛 2 | 📅 2022-08-10 – Objective - Key Results, the best practice of setting and communicating company, team and employee objectives and measuring their progress based on achieved results
+* [awesome-regex](https://github.com/aloisdg/awesome-regex) ⭐ 1,835 | 🐛 51 | 📅 2024-10-19 by @aloisdg – Regular expressions
+* [awesome-okr](https://github.com/domenicosolazzo/awesome-okr) ⭐ 1,823 | 🐛 2 | 📅 2022-08-10 – Objective - Key Results, the best practice of setting and communicating company, team and employee objectives and measuring their progress based on achieved results
 * [awesome-tikz](https://github.com/xiaohanyu/awesome-tikz) ⭐ 1,822 | 🐛 0 | 📅 2026-07-14 – [TikZ](https://pgf-tikz.github.io/) graph drawing package for TeX/LaTeX/ConTeXt
-* [awesome-ai-art-image-synthesis](https://github.com/altryne/awesome-ai-art-image-synthesis) ⭐ 1,821 | 🐛 39 | 📅 2022-12-03 – Tools, ideas, prompt engineering tools, colabs, models, and helpers for the prompt designer playing with aiArt and image synthesis. Covers Dalle2, MidJourney, StableDiffusion, and open source tools.
+* [awesome-ai-art-image-synthesis](https://github.com/altryne/awesome-ai-art-image-synthesis) ⭐ 1,821 | 🐛 41 | 📅 2022-12-03 – Tools, ideas, prompt engineering tools, colabs, models, and helpers for the prompt designer playing with aiArt and image synthesis. Covers Dalle2, MidJourney, StableDiffusion, and open source tools.
 * [awesome-deep-learning-resources](https://github.com/guillaume-chevalier/awesome-deep-learning-resources) ⭐ 1,820 | 🐛 14 | 📅 2024-01-18
 * [awesome-flask](https://github.com/mjhea0/awesome-flask) ⭐ 1,820 | 🐛 8 | 📅 2026-05-13 by @mjhea0
 * [awesome-micropython](https://github.com/mcauser/awesome-micropython) ⭐ 1,818 | 🐛 7 | 🌐 HTML | 📅 2026-11-20 – A lean and efficient implementation of Python 3 for microcontrollers.
   * <https://awesome-micropython.com>
-* [awesome-linuxaudio](https://github.com/nodiscc/awesome-linuxaudio) ⭐ 1,808 | 🐛 5 | 🌐 Makefile | 📅 2026-11-28 – Professional audio/video/live events production on Linux.
-* [awesome-broadcasting](https://github.com/ebu/awesome-broadcasting) ⭐ 1,805 | 🐛 29 | 📅 2026-09-30 – Open source resources related to broadcast technologies
+* [awesome-linuxaudio](https://github.com/nodiscc/awesome-linuxaudio) ⭐ 1,807 | 🐛 6 | 🌐 Makefile | 📅 2026-11-29 – Professional audio/video/live events production on Linux.
+* [awesome-broadcasting](https://github.com/ebu/awesome-broadcasting) ⭐ 1,805 | 🐛 30 | 📅 2026-09-30 – Open source resources related to broadcast technologies
 * [awesome-unix](https://github.com/sirredbeard/Awesome-UNIX) ⭐ 1,793 | 🐛 4 | 📅 2026-07-29
-* [awesome-promises](https://github.com/wbinnssmith/awesome-promises) ⭐ 1,787 | 🐛 8 | 📅 2023-12-15 – JavaScript Promises.
+* [awesome-promises](https://github.com/wbinnssmith/awesome-promises) ⭐ 1,788 | 🐛 8 | 📅 2023-12-15 – JavaScript Promises.
 * [awesome-economics](https://github.com/antontarasenko/awesome-economics) ⭐ 1,785 | 🐛 13 | 📅 2023-08-26 – Economics related projects, software, people
 * [awesome-libgen](https://github.com/freereadorg/awesome-libgen) ⭐ 1,776 | 🐛 1 | 📅 2024-01-27 – Library Genesis, the world's largest free library.
 * [awesome-devsecops](https://github.com/jakob-pennington/awesome-devsecops) ⭐ 1,766 | 🐛 51 | 📅 2024-08-02 – Integration of security practices into [DevOps](https://en.wikipedia.org/wiki/DevOps).
@@ -1017,42 +1017,42 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-neuroscience](https://github.com/analyticalmonk/awesome-neuroscience) ⭐ 1,749 | 🐛 13 | 📅 2026-06-24 – Neuroscience libraries, software and resources
   * <https://www.akashtandon.in/awesome-neuroscience/>
 * [awesome-lit](https://github.com/web-padawan/awesome-lit) ⭐ 1,740 | 🐛 8 | 📅 2026-10-21 – [lit-html](https://lit-html.polymer-project.org/) HTML templating library
-* [awesome-ui-component-library](https://github.com/anubhavsrivastava/awesome-ui-component-library) ⭐ 1,734 | 🐛 28 | 🌐 JavaScript | 📅 2026-11-07 – Framework component libraries for UI styles/toolkit
+* [awesome-ui-component-library](https://github.com/anubhavsrivastava/awesome-ui-component-library) ⭐ 1,733 | 🐛 28 | 🌐 JavaScript | 📅 2026-11-07 – Framework component libraries for UI styles/toolkit
   * <https://anubhavsrivastava.github.io/awesome-ui-component-library/>
-* [awesome-decentralized-web](https://github.com/gdamdam/awesome-decentralized-web) ⭐ 1,728 | 🐛 0 | 📅 2026-10-22 – Decentralized services and technologies
-* [awesome-python-scientific-audio](https://github.com/faroit/awesome-python-scientific-audio) ⭐ 1,724 | 🐛 41 | 📅 2026-09-11 – Python software and packages related to scientific research in audio
-* [awesome-semantic-web](https://github.com/semantalytics/awesome-semantic-web) ⭐ 1,714 | 🐛 39 | 📅 2026-11-06 – Semantic web and linked data
+* [awesome-decentralized-web](https://github.com/gdamdam/awesome-decentralized-web) ⭐ 1,728 | 🐛 1 | 📅 2026-10-22 – Decentralized services and technologies
+* [awesome-python-scientific-audio](https://github.com/faroit/awesome-python-scientific-audio) ⭐ 1,724 | 🐛 42 | 📅 2026-09-11 – Python software and packages related to scientific research in audio
+* [awesome-semantic-web](https://github.com/semantalytics/awesome-semantic-web) ⭐ 1,714 | 🐛 41 | 📅 2026-11-06 – Semantic web and linked data
 * [awesome-erlang](https://github.com/drobakowski/awesome-erlang) ⭐ 1,709 | 🐛 23 | 📅 2022-11-17 – Resources for the Erlang programming language.
-* [awesome-LaTeX](https://github.com/egeerardyn/awesome-LaTeX) ⭐ 1,686 | 🐛 3 | 📅 2026-11-20
+* [awesome-LaTeX](https://github.com/egeerardyn/awesome-LaTeX) ⭐ 1,687 | 🐛 3 | 📅 2026-11-20
 * [awesome-animation](https://github.com/Animatious/awesome-animation) ⭐ 1,678 | 🐛 1 | 📅 2016-03-13 – Open-source UI animations by Animatious Group.
-* [awesome-RemoteWork](https://github.com/hugo53/awesome-RemoteWork) ⭐ 1,668 | 🐛 83 | 📅 2025-12-27 – Books and links about and for remote work.
-* [awesome-scriptable](https://github.com/dersvenhesse/awesome-scriptable) ⭐ 1,668 | 🐛 2 | 📅 2025-11-15 – [Scriptable](https://scriptable.app/) iOS app for automation with JavaScript.
+* [awesome-scriptable](https://github.com/dersvenhesse/awesome-scriptable) ⭐ 1,669 | 🐛 2 | 📅 2025-11-15 – [Scriptable](https://scriptable.app/) iOS app for automation with JavaScript.
+* [awesome-RemoteWork](https://github.com/hugo53/awesome-RemoteWork) ⭐ 1,668 | 🐛 84 | 📅 2025-12-27 – Books and links about and for remote work.
 * [awesome-service-workers](https://github.com/TalAter/awesome-service-workers) ⭐ 1,663 | 🐛 8 | 📅 2019-06-07 – Service Workers for Progressive Web Applications
 * [awesome-laravel](https://github.com/TimothyDJones/awesome-laravel) ⭐ 1,653 | 🐛 44 | 📅 2024-07-03 by @TimothyDJones
-* [awesome-executable-packing](https://github.com/packing-box/awesome-executable-packing) ⭐ 1,646 | 🐛 1 | 📅 2026-10-10 – Executable packing tools, research, and resources.
+* [awesome-executable-packing](https://github.com/packing-box/awesome-executable-packing) ⭐ 1,648 | 🐛 0 | 📅 2026-11-29 – Executable packing tools, research, and resources.
 * [awesome-gnome](https://github.com/Kazhnuz/awesome-gnome) ⭐ 1,645 | 🐛 27 | 📅 2025-12-27 – Gnome Desktop Environment.
 * [awesome-sdn](https://github.com/sdnds-tw/awesome-sdn) ⚠️ Archived – Software Defined Network (SDN)
 * [awesome-qt](https://github.com/JesseTG/awesome-qt) ⚠️ Archived by @JesseTG – Tools, libraries, and resources for Qt, a C++ application development framework.
 * [awesome-loginless](https://github.com/fiatjaf/awesome-loginless) ⭐ 1,633 | 🐛 8 | 📅 2022-01-08 – Internet services that don't require logins or registrations.
-* [awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) ⭐ 1,631 | 🐛 143 | 🌐 Python | 📅 2026-11-22 – Autonomous Large Language Model agents.
+* [awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) ⭐ 1,630 | 🐛 145 | 🌐 Python | 📅 2026-11-29 – Autonomous Large Language Model agents.
 * [awesome-game-remakes](https://github.com/radek-sprta/awesome-game-remakes) ⭐ 1,629 | 🐛 5 | 📅 2026-11-21 – Actively maintained open-source game remakes.
-* [awesome-playwright](https://github.com/mxschmitt/awesome-playwright) ⭐ 1,624 | 🐛 29 | 📅 2026-11-17 – Node.js library to automate Chromium, Firefox and WebKit with a single API.
+* [awesome-playwright](https://github.com/mxschmitt/awesome-playwright) ⭐ 1,624 | 🐛 30 | 📅 2026-11-17 – Node.js library to automate Chromium, Firefox and WebKit with a single API.
   * <https://mxschmitt.github.io/awesome-playwright/>
-* [awesome-yew](https://github.com/jetli/awesome-yew) ⭐ 1,617 | 🐛 3 | 📅 2026-02-28 – [Yew](https://yew.rs/), a Rust framework for creating frontend web apps with WebAssembly.
+* [awesome-yew](https://github.com/jetli/awesome-yew) ⭐ 1,618 | 🐛 3 | 📅 2026-02-28 – [Yew](https://yew.rs/), a Rust framework for creating frontend web apps with WebAssembly.
 * [awesome-web-animation](https://github.com/sergey-pimenov/awesome-web-animation) ⭐ 1,612 | 🐛 14 | 🌐 JavaScript | 📅 2026-09-20 – Web animation libraries, books, apps etc.
   * <https://awesome-web-animation.netlify.com>
 * [awesome-scientific-computing](https://github.com/nschloe/awesome-scientific-computing) ⭐ 1,607 | 🐛 24 | 🌐 Python | 📅 2026-07-20 – Software for numerical analysis
 * [awesome-progressive-web-apps](https://github.com/TalAter/awesome-progressive-web-apps) ⭐ 1,584 | 🐛 16 | 📅 2026-11-06 – Progressive Web Apps (PWA)
-* [awesome-json](https://github.com/burningtree/awesome-json) ⭐ 1,581 | 🐛 187 | 📅 2026-06-19 – JSON libraries, tools, and resources.
-* [awesome-gemini](https://github.com/kr1sp1n/awesome-gemini) ⭐ 1,576 | 🐛 7 | 📅 2026-11-05 – [Gemini protocol](https://gemini.circumlunar.space/)
+* [awesome-json](https://github.com/burningtree/awesome-json) ⭐ 1,582 | 🐛 188 | 📅 2026-06-19 – JSON libraries, tools, and resources.
+* [awesome-gemini](https://github.com/kr1sp1n/awesome-gemini) ⭐ 1,577 | 🐛 7 | 📅 2026-11-05 – [Gemini protocol](https://gemini.circumlunar.space/)
 * [awesome-coronavirus](https://github.com/soroushchehresa/awesome-coronavirus) ⭐ 1,574 | 🐛 1 | 🌐 TypeScript | 📅 2024-05-02 – Projects and resources related to SARS-CoV-2 and COVID-19.
-* [awesome-bci](https://github.com/NeuroTechX/awesome-bci) ⭐ 1,569 | 🐛 23 | 📅 2026-11-09 – Brain-Computer Interface.
+* [awesome-bci](https://github.com/NeuroTechX/awesome-bci) ⭐ 1,570 | 🐛 23 | 📅 2026-11-09 – Brain-Computer Interface.
 * [awesome-symfony](https://github.com/sitepoint-editors/awesome-symfony) ⭐ 1,562 | 🐛 16 | 📅 2023-02-22 – [Symfony PHP framework](http://symfony.com/) bundles, utilities and resources.
 * [awesome-typography](https://github.com/Jolg42/awesome-typography) ⭐ 1,554 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 – Resources on OpenType & TrueType.
-* [awesome-webgl](https://github.com/sjfricke/awesome-webgl) ⭐ 1,548 | 🐛 2 | 📅 2026-11-28 – WebGL libraries, resources and much more
-* [awesome-document-understanding](https://github.com/tstanislawek/awesome-document-understanding) ⭐ 1,545 | 🐛 16 | 📅 2023-06-02 – Automated data extraction from documents.
-* [Awesome-WebExtensions](https://github.com/fregante/Awesome-WebExtensions) ⭐ 1,523 | 🐛 1 | 📅 2026-09-16 – WebExtensions development.
-* [awesome-deep-rl](https://github.com/tigerneil/awesome-deep-rl) ⭐ 1,522 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-29 – Deep Reinforcement Learning
+* [awesome-webgl](https://github.com/sjfricke/awesome-webgl) ⭐ 1,548 | 🐛 3 | 📅 2026-11-28 – WebGL libraries, resources and much more
+* [awesome-document-understanding](https://github.com/tstanislawek/awesome-document-understanding) ⭐ 1,544 | 🐛 16 | 📅 2023-06-02 – Automated data extraction from documents.
+* [Awesome-WebExtensions](https://github.com/fregante/Awesome-WebExtensions) ⭐ 1,524 | 🐛 1 | 📅 2026-09-16 – WebExtensions development.
+* [awesome-deep-rl](https://github.com/tigerneil/awesome-deep-rl) ⭐ 1,522 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-30 – Deep Reinforcement Learning
 * [awesome-lite-websites](https://github.com/mdibaiee/awesome-lite-websites) ⭐ 1,506 | 🐛 3 | 📅 2024-02-20 – Lightweight versions of websites without all the bloat
 * [awesome-agile](https://github.com/lorabv/awesome-agile) ⭐ 1,501 | 🐛 15 | 📅 2024-08-10 – Agile Software Development.
   * <https://lorabv.github.io/awesome-agile>
@@ -1060,103 +1060,103 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-plotters](https://github.com/beardicus/awesome-plotters) ⭐ 1,492 | 🐛 13 | 📅 2025-12-03 – Computer-controlled drawing machines and other visual art robots.
 * [awesome-move](https://github.com/MystenLabs/awesome-move) ⭐ 1,491 | 🐛 23 | 📅 2024-08-14 – Move programming language projects and learning resources.
 * [awesome-standalones](https://github.com/davatron5000/awesome-standalones) ⭐ 1,487 | 🐛 8 | 📅 2025-03-04 – Framework-agnostic standalone web components.
-* [awesome-smart-tv](https://github.com/vitalets/awesome-smart-tv) ⭐ 1,484 | 🐛 6 | 📅 2026-11-09 – Smart TV app development resources for Tizen, webOS, Android TV, and tvOS.
+* [awesome-smart-tv](https://github.com/vitalets/awesome-smart-tv) ⭐ 1,485 | 🐛 6 | 📅 2026-11-09 – Smart TV app development resources for Tizen, webOS, Android TV, and tvOS.
 * [awesome-reasonml](https://github.com/vramana/awesome-reasonml) ⭐ 1,473 | 🐛 2 | 📅 2024-06-21 – [ReasonML](https://reasonml.github.io/), [BuckleScript](https://bucklescript.github.io/) and [OCaml](https://ocaml.org/) programming languages.
-* [awesome-naming](https://github.com/gruhn/awesome-naming) ⭐ 1,463 | 🐛 0 | 📅 2026-11-22 – When naming things is done right.
-* [awesome-game-engine-dev](https://github.com/stevinz/awesome-game-engine-dev) ⭐ 1,457 | 🐛 8 | 📅 2026-08-17 – Building software to speed up game creation.
+* [awesome-naming](https://github.com/gruhn/awesome-naming) ⭐ 1,464 | 🐛 0 | 📅 2026-11-22 – When naming things is done right.
+* [awesome-game-engine-dev](https://github.com/stevinz/awesome-game-engine-dev) ⭐ 1,457 | 🐛 9 | 📅 2026-08-17 – Building software to speed up game creation.
 * [awesome-captcha](https://github.com/ZYSzys/awesome-captcha) ⭐ 1,445 | 🐛 17 | 🌐 JavaScript | 📅 2026-10-20 *In English and Polish* – Captcha libraries and crack tools.
   * <http://zyszys.github.io/awesome-captcha/>
 * [awesome-fsharp](https://github.com/fsprojects/awesome-fsharp) ⭐ 1,441 | 🐛 7 | 🌐 F# | 📅 2026-11-07 – Resources for the F# programming language.
 * [awesome-bootstrap](https://github.com/awesome-bootstrap-org/awesome-bootstrap) ⭐ 1,437 | 🐛 1 | 🌐 JavaScript | 📅 2023-11-02 – Free Bootstrap themes I think are cool.
 * [awesome-crdt](https://github.com/alangibson/awesome-crdt) ⭐ 1,412 | 🐛 7 | 📅 2026-07-28 – Conflict-free replicated data types
 * [awesome-projects-boilerplates](https://github.com/melvin0008/awesome-projects-boilerplates) ⭐ 1,409 | 🐛 21 | 📅 2024-08-06
-* [awesome-webaudio](https://github.com/notthetup/awesome-webaudio) ⭐ 1,408 | 🐛 47 | 📅 2026-10-26 – WebAudio packages and resources.
+* [awesome-webaudio](https://github.com/notthetup/awesome-webaudio) ⭐ 1,409 | 🐛 50 | 📅 2026-10-26 – WebAudio packages and resources.
 * [awesome-detection-engineering](https://github.com/infosecB/awesome-detection-engineering) ⭐ 1,407 | 🐛 4 | 📅 2026-11-23 – Design, build, and operate detective cybersecurity controls.
 * [awesome-meteor](https://github.com/Urigo/awesome-meteor) ⭐ 1,407 | 🐛 1 | 📅 2022-03-31
-* [awesome-flame](https://github.com/flame-engine/awesome-flame) ⭐ 1,400 | 🐛 0 | 📅 2026-11-28 – Game engine for Flutter.
-* [awesome-tensorflow-lite](https://github.com/margaretmz/awesome-tensorflow-lite) ⭐ 1,397 | 🐛 2 | 📅 2022-03-01 – Framework that optimizes TensorFlow models for on-device machine learning.
+* [awesome-flame](https://github.com/flame-engine/awesome-flame) ⭐ 1,399 | 🐛 0 | 📅 2026-11-28 – Game engine for Flutter.
+* [awesome-tensorflow-lite](https://github.com/margaretmz/awesome-tensorflow-lite) ⭐ 1,397 | 🐛 1 | 📅 2022-03-01 – Framework that optimizes TensorFlow models for on-device machine learning.
 * [awesome-engineering-strategy](https://github.com/aleixmorgadas/awesome-engineering-strategy) ⭐ 1,396 | 🐛 1 | 📅 2026-02-27 – How to design and execute engineering strategies for tech leadership.
-* [Awesome-Billing](https://github.com/kdeldycke/awesome-billing) ⭐ 1,387 | 🐛 1 | 📅 2026-11-28 – Payments, invoicing, pricing, accounting, marketplace, fraud, and business intelligence.
-* [awesome-gpts](https://github.com/taranjeet/awesome-gpts) ⭐ 1,380 | 🐛 5 | 📅 2024-04-21 – Community-created custom GPTs for ChatGPT.
-* [awesome-db](https://github.com/numetriclabz/awesome-db) ⭐ 1,377 | 🐛 40 | 📅 2024-03-04 – Database libraries and resources.
-* [awesome-lidar](https://github.com/szenergy/awesome-lidar) ⭐ 1,376 | 🐛 4 | 📅 2026-11-06 – Sensor for measuring distances by illuminating the target with laser light.
+* [Awesome-Billing](https://github.com/kdeldycke/awesome-billing) ⭐ 1,388 | 🐛 1 | 📅 2026-11-29 – Payments, invoicing, pricing, accounting, marketplace, fraud, and business intelligence.
+* [awesome-gpts](https://github.com/taranjeet/awesome-gpts) ⭐ 1,379 | 🐛 5 | 📅 2024-04-21 – Community-created custom GPTs for ChatGPT.
+* [awesome-lidar](https://github.com/szenergy/awesome-lidar) ⭐ 1,379 | 🐛 6 | 📅 2026-11-06 – Sensor for measuring distances by illuminating the target with laser light.
   * <https://szenergy.github.io/awesome-lidar/>
+* [awesome-db](https://github.com/numetriclabz/awesome-db) ⭐ 1,378 | 🐛 40 | 📅 2024-03-04 – Database libraries and resources.
 * [awesome-seml](https://github.com/SE-ML/awesome-seml) ⭐ 1,376 | 🐛 9 | 📅 2024-03-26 – From experiment to production-level machine learning.
 * [awesome-jamstack](https://github.com/automata/awesome-jamstack) ⭐ 1,375 | 🐛 68 | 📅 2026-08-17 – [JAMstack](https://jamstack.org) (JavaScript, APIs, Markup)
-* [awesome-vlm-architectures](https://github.com/gokayfem/awesome-vlm-architectures) ⭐ 1,369 | 🐛 1 | 🌐 Markdown | 📅 2026-10-27 – Vision Language Model architectures.
+* [awesome-vlm-architectures](https://github.com/gokayfem/awesome-vlm-architectures) ⭐ 1,370 | 🐛 1 | 🌐 Markdown | 📅 2026-10-27 – Vision Language Model architectures.
 * [awesome-zig](https://github.com/nrdmn/awesome-zig) ⭐ 1,364 | 🐛 29 | 📅 2024-08-10 by @nrdmn – [Zig programming language](https://ziglang.org/) resources.
-* [awesome-bitcoin](https://github.com/igorbarinov/awesome-bitcoin) ⭐ 1,357 | 🐛 20 | 📅 2026-11-28 – Bitcoin services and tools for software developers.
-* [awesome-irc](https://github.com/davisonio/awesome-irc) ⭐ 1,349 | 🐛 6 | 📅 2026-11-04 – Internet Relay Chat protocol.
-* [awesome-python-htmx](https://github.com/PyHAT-stack/awesome-python-htmx) ⭐ 1,335 | 🐛 15 | 📅 2024-08-20 – Python-based web development using [htmx](https://htmx.org/) library.
+* [awesome-bitcoin](https://github.com/igorbarinov/awesome-bitcoin) ⭐ 1,358 | 🐛 21 | 📅 2026-11-28 – Bitcoin services and tools for software developers.
+* [awesome-irc](https://github.com/davisonio/awesome-irc) ⭐ 1,350 | 🐛 6 | 📅 2026-11-04 – Internet Relay Chat protocol.
+* [awesome-python-htmx](https://github.com/PyHAT-stack/awesome-python-htmx) ⭐ 1,336 | 🐛 15 | 📅 2024-08-20 – Python-based web development using [htmx](https://htmx.org/) library.
 * [awesome-open-company](https://github.com/opencompany/awesome-open-company) ⭐ 1,328 | 🐛 12 | 📅 2024-03-30 – Open companies: Share as much as possible, charge as little as possible.
-* [awesome-recursion-schemes](https://github.com/passy/awesome-recursion-schemes) ⭐ 1,318 | 🐛 6 | 📅 2024-04-25
+* [awesome-recursion-schemes](https://github.com/passy/awesome-recursion-schemes) ⭐ 1,317 | 🐛 6 | 📅 2024-04-25
 * [awesome-dotnet-tips](https://github.com/meysamhadeli/awesome-dotnet-tips) ⭐ 1,309 | 🐛 0 | 🌐 C# | 📅 2026-11-26 – .NET, software architecture, microservice and cloud-native.
 * [Awesome-CobaltStrike-Defence](https://github.com/MichaelKoczwara/Awesome-CobaltStrike-Defence) ⭐ 1,304 | 🐛 3 | 📅 2022-07-14 – Defences against [Cobalt Strike](https://www.cobaltstrike.com/), Adversary Simulations and Red Team Operations software.
-* [awesome-ai-companion](https://github.com/DasterProkio/awesome-ai-companion) ⭐ 1,299 | 🐛 11 | 🌐 HTML | 📅 2026-11-28 – Long-term AI companion systems: clients, memory, proactive behavior, embodiment, and shared activities.
+* [awesome-ai-companion](https://github.com/DasterProkio/awesome-ai-companion) ⭐ 1,303 | 🐛 12 | 🌐 HTML | 📅 2026-11-29 – Long-term AI companion systems: clients, memory, proactive behavior, embodiment, and shared activities.
   * <https://lutopia.app/companion/>
+* [awesome-pixel-art](https://github.com/Siilwyn/awesome-pixel-art) ⭐ 1,298 | 🐛 13 | 📅 2026-10-01
 * [awesome-mobile-web-development](https://github.com/myshov/awesome-mobile-web-development) ⭐ 1,295 | 🐛 6 | 📅 2023-12-15 – All that you need to create a great mobile web experience
-* [awesome-pixel-art](https://github.com/Siilwyn/awesome-pixel-art) ⭐ 1,295 | 🐛 11 | 📅 2026-10-01
 * [awesome-cloudflare](https://github.com/irazasyed/awesome-cloudflare) ⭐ 1,292 | 🐛 69 | 📅 2026-01-29 – [Cloudflare](https://www.cloudflare.com/) tools and recipes.
 * [awesome-vapor](https://github.com/vapor-community/awesome-vapor) ⭐ 1,287 | 🐛 8 | 🌐 Ruby | 📅 2023-10-14 – [Vapor](https://vapor.codes/) Swift web framework
 * [awesome-low-latency](https://github.com/penberg/awesome-low-latency) ⭐ 1,284 | 🐛 0 | 📅 2025-07-30 – Patterns and resources of low latency programming.
 * [awesome-libgdx](https://github.com/rafaskb/awesome-libgdx) ⭐ 1,276 | 🐛 9 | 📅 2024-12-03 – [libGDX](https://libgdx.com/) cross-platform games development framework
 * [awesome-flexbox](https://github.com/afonsopacifer/awesome-flexbox) ⭐ 1,264 | 🐛 4 | 📅 2023-09-07 – CSS Flexible Box Layout Module.
 * [awesome-ruby](https://github.com/Sdogruyol/awesome-ruby) ⚠️ Archived by @Sdogruyol – Resources for the Ruby programming language.
-* [awesome-random-forest](https://github.com/kjw0612/awesome-random-forest) ⭐ 1,258 | 🐛 3 | 📅 2023-11-16 – Decision forest, tree-based methods, including random forest, bagging, and boosting.
-* [awesome-annual-security-reports](https://github.com/jacobdjwilson/awesome-annual-security-reports) ⭐ 1,253 | 🐛 6 | 📅 2026-11-26 – Annual cybersecurity reports.
+* [awesome-random-forest](https://github.com/kjw0612/awesome-random-forest) ⭐ 1,259 | 🐛 3 | 📅 2023-11-16 – Decision forest, tree-based methods, including random forest, bagging, and boosting.
+* [awesome-annual-security-reports](https://github.com/jacobdjwilson/awesome-annual-security-reports) ⭐ 1,253 | 🐛 7 | 📅 2026-11-29 – Annual cybersecurity reports.
 * [awesome-theoretical-computer-science](https://github.com/mostafatouny/awesome-theoretical-computer-science) ⭐ 1,247 | 🐛 0 | 🌐 Python | 📅 2026-11-16 – The interplay of computer science and pure mathematics, distinguished by its emphasis on mathematical rigour and technique.
 * [awesome-programming-for-kids](https://github.com/HollyAdele/awesome-programming-for-kids) ⭐ 1,229 | 🐛 2 | 📅 2024-11-15 – Teaching kids programming
 * [awesome-react-hooks](https://github.com/glauberfc/awesome-react-hooks) ⭐ 1,228 | 🐛 13 | 📅 2024-03-16
 * [awesome-mad-science](https://github.com/feross/awesome-mad-science) ⭐ 1,227 | 🐛 11 | 📅 2022-05-01 – npm packages that make you say "wow, didn't know that was possible!"
 * [awesome-template-literal-types](https://github.com/ghoullier/awesome-template-literal-types) ⭐ 1,221 | 🐛 1 | 🌐 Dockerfile | 📅 2025-03-05 – TypeScript template literal types.
+* [awesome-cross-platform-nodejs](https://github.com/bcoe/awesome-cross-platform-nodejs) ⭐ 1,214 | 🐛 1 | 📅 2026-09-18 – Tools for writing cross-platform Node.js code.
 * [awesome-information-retrieval](https://github.com/harpribot/awesome-information-retrieval) ⭐ 1,214 | 🐛 10 | 📅 2023-04-20
 * [awesome-microbit](https://github.com/carlosperate/awesome-microbit) ⭐ 1,214 | 🐛 9 | 🌐 Python | 📅 2026-11-13 – BBC micro:bit
 * [awesome-pocketbase](https://github.com/benallfree/awesome-pocketbase) ⭐ 1,214 | 🐛 0 | 📅 2026-11-26 – An open-source, Go-based backend in one file.
-* [awesome-cross-platform-nodejs](https://github.com/bcoe/awesome-cross-platform-nodejs) ⭐ 1,213 | 🐛 1 | 📅 2026-09-18 – Tools for writing cross-platform Node.js code.
 * [awesome-educational-games](https://github.com/yrgo/awesome-educational-games) ⭐ 1,209 | 🐛 25 | 📅 2024-04-08 – Educational video games for learning editors, languages, and programming.
-* [awesome-ffmpeg](https://github.com/transitive-bullshit/awesome-ffmpeg) ⭐ 1,202 | 🐛 35 | 📅 2026-09-18
+* [awesome-ffmpeg](https://github.com/transitive-bullshit/awesome-ffmpeg) ⭐ 1,203 | 🐛 35 | 📅 2026-09-18
 * [awesome-dashboard](https://github.com/obazoud/awesome-dashboard) ⭐ 1,199 | 🐛 12 | 📅 2026-11-28 – Dashboards/visualization resources.
 * [awesome-git-hooks](https://github.com/CompSciLauren/awesome-git-hooks) ⭐ 1,195 | 🐛 22 | 🌐 Shell | 📅 2026-03-25 – Easy-to-use git hooks for automating tasks during git workflows.
 * [awesome-activitypub](https://github.com/BasixKOR/awesome-activitypub) ⭐ 1,193 | 🐛 9 | 📅 2024-12-17 – ActivityPub based projects
 * [awesome-gametalks](https://github.com/hzoo/awesome-gametalks) ⭐ 1,191 | 🐛 6 | 📅 2024-05-09 – Gaming talks (development, design, etc)
 * [awesome-hdl](https://github.com/drom/awesome-hdl) ⭐ 1,181 | 🐛 5 | 📅 2026-10-27 – Hardware Description Languages
-* [awesome-magento2](https://github.com/run-as-root/awesome-magento2) ⭐ 1,178 | 🐛 3 | 🌐 PHP | 📅 2026-11-28 – [Magento 2](https://magento.com/) PHP eCommerce platform
+* [awesome-magento2](https://github.com/run-as-root/awesome-magento2) ⭐ 1,179 | 🐛 3 | 🌐 PHP | 📅 2026-11-30 – [Magento 2](https://magento.com/) PHP eCommerce platform
 * [awesome-maintainers](https://github.com/nayafia/awesome-maintainers) ⭐ 1,176 | 🐛 0 | 📅 2021-08-16 – Talks, blog posts, and interviews about the experience of being an open source maintainer
 * [awesome-password-cracking](https://github.com/n0kovo/awesome-password-cracking) ⭐ 1,170 | 🐛 0 | 📅 2026-11-12 – Password cracking and password security.
 * [awesome-automotive](https://github.com/Marcin214/awesome-automotive) ⭐ 1,165 | 🐛 18 | 📅 2025-01-07
 * [awesome-blockchain-ai](https://github.com/steven2358/awesome-blockchain-ai) ⭐ 1,160 | 🐛 42 | 📅 2026-02-06 – Blockchain projects for Artificial Intelligence and Machine Learning
 * [awesome-power-mode](https://github.com/codeinthedark/awesome-power-mode) ⭐ 1,157 | 🐛 18 | 📅 2021-09-17
 * [awesome-selenium](https://github.com/christian-bromann/awesome-selenium) ⭐ 1,141 | 🐛 21 | 📅 2026-09-19
-* [awesome-open-hardware](https://github.com/delftopenhardware/awesome-open-hardware) ⭐ 1,135 | 🐛 9 | 📅 2026-10-14 – Resources for making open source hardware projects.
-* [awesome-job-boards](https://github.com/emredurukn/awesome-job-boards) ⭐ 1,124 | 🐛 29 | 📅 2026-11-28 by @emredurukn
+* [awesome-open-hardware](https://github.com/delftopenhardware/awesome-open-hardware) ⭐ 1,136 | 🐛 9 | 📅 2026-10-14 – Resources for making open source hardware projects.
+* [awesome-job-boards](https://github.com/emredurukn/awesome-job-boards) ⭐ 1,126 | 🐛 31 | 📅 2026-11-29 by @emredurukn
 * [awesome-hadoop](https://github.com/youngwookim/awesome-hadoop) ⭐ 1,117 | 🐛 2 | 📅 2024-05-07
 * [awesome-rl-for-cybersecurity](https://github.com/Kim-Hammar/awesome-rl-for-cybersecurity) ⭐ 1,114 | 🐛 3 | 📅 2026-07-21 – Reinforcement learning applied to cyber security.
-* [awesome-linters](https://github.com/caramelomartins/awesome-linters) ⭐ 1,113 | 🐛 29 | 📅 2024-08-07 – Resources for a more literate programming.
+* [awesome-linters](https://github.com/caramelomartins/awesome-linters) ⭐ 1,113 | 🐛 30 | 📅 2024-08-07 – Resources for a more literate programming.
 * [awesome-clojurescript](https://github.com/hantuzun/awesome-clojurescript) ⭐ 1,090 | 🐛 5 | 📅 2024-03-10 – Resources for the ClojureScript programming language.
 * [awesome-offline-rl](https://github.com/hanjuku-kaso/awesome-offline-rl) ⭐ 1,083 | 🐛 1 | 📅 2024-05-23 – Algorithms for offline reinforcement learning.
-* [awesome-digital-nomads](https://github.com/cbovis/awesome-digital-nomads) ⭐ 1,081 | 🐛 79 | 📅 2024-06-14 by @cbovis
+* [awesome-digital-nomads](https://github.com/cbovis/awesome-digital-nomads) ⭐ 1,081 | 🐛 80 | 📅 2024-06-14 by @cbovis
 * [awesome-uxn](https://github.com/hundredrabbits/awesome-uxn) ⭐ 1,061 | 🐛 11 | 📅 2026-04-13 – The [Uxn](https://100r.co/site/uxn.html) ecosystem is a personal computing playground, created to host small tools and games, programmable in its own unique assembly language.
 * [awesome-gradient-boosting-papers](https://github.com/benedekrozemberczki/awesome-gradient-boosting-papers) ⭐ 1,053 | 🐛 3 | 🌐 Python | 📅 2026-01-05 – Gradient boosting research papers with implementations.
-* [awesome-sheet-music](https://github.com/ad-si/awesome-sheet-music) ⭐ 1,048 | 🐛 4 | 📅 2026-11-25 – Sheet music software, libraries and resources.
-* [awesome-icons](https://github.com/notlmn/awesome-icons) ⭐ 1,035 | 🐛 23 | 📅 2026-10-12 – Downloadable SVG/PNG/Font icon projects
-* [awesome-openstreetmap](https://github.com/osmlab/awesome-openstreetmap) ⭐ 1,033 | 🐛 51 | 📅 2026-10-05 – An open data mapping project utilized by many apps and devices.
-* [awesome-scientific-writing](https://github.com/writing-resources/awesome-scientific-writing) ⭐ 1,032 | 🐛 0 | 📅 2026-09-15 – Tools, demos and resources to go beyond LaTeX.
+* [awesome-sheet-music](https://github.com/ad-si/awesome-sheet-music) ⭐ 1,049 | 🐛 4 | 📅 2026-11-25 – Sheet music software, libraries and resources.
+* [awesome-icons](https://github.com/notlmn/awesome-icons) ⭐ 1,036 | 🐛 23 | 📅 2026-10-12 – Downloadable SVG/PNG/Font icon projects
+* [awesome-scientific-writing](https://github.com/writing-resources/awesome-scientific-writing) ⭐ 1,033 | 🐛 0 | 📅 2026-09-15 – Tools, demos and resources to go beyond LaTeX.
+* [awesome-openstreetmap](https://github.com/osmlab/awesome-openstreetmap) ⭐ 1,032 | 🐛 51 | 📅 2026-10-05 – An open data mapping project utilized by many apps and devices.
 * [awesome-fuzzing](https://github.com/cpuu/awesome-fuzzing) ⭐ 1,029 | 🐛 2 | 🌐 Python | 📅 2026-09-14 – Fuzzing (or Fuzz Testing) for software security
 * [awesome-lemmy-instances](https://github.com/maltfield/awesome-lemmy-instances) ⭐ 1,018 | 🐛 9 | 🌐 Python | 📅 2024-06-11 – Comparison of different instances of [Lemmy](https://join-lemmy.org/).
 * [awesome-computational-neuroscience](https://github.com/eselkin/awesome-computational-neuroscience) ⭐ 1,015 | 🐛 8 | 📅 2024-08-02 – Schools and researchers in computational neuroscience
 * [awesome-functional-programming](https://github.com/lucasviola/awesome-functional-programming) ⭐ 1,014 | 🐛 1 | 📅 2024-04-22 by @lucasviola
-* [awesome-preact](https://github.com/preactjs/awesome-preact) ⭐ 1,011 | 🐛 0 | 📅 2026-11-26 – [Preact](https://github.com/preactjs/preact) ⭐ 39,030 | 🐛 45 | 🌐 JavaScript | 📅 2026-11-28
+* [awesome-preact](https://github.com/preactjs/awesome-preact) ⭐ 1,011 | 🐛 0 | 📅 2026-11-26 – [Preact](https://github.com/preactjs/preact) ⭐ 39,032 | 🐛 46 | 🌐 JavaScript | 📅 2026-11-29
 * [awesome-ansible](https://github.com/jdauphant/awesome-ansible) ⚠️ Archived by @jdauphant – [Ansible](https://www.ansible.com/) configuration management
 * [Awesome-Unicode](https://github.com/jagracey/Awesome-Unicode) ⭐ 989 | 🐛 15 | 🌐 JavaScript | 📅 2022-07-01
   * <https://git.io/Awesome-Unicode>
 * [awesome-chatops](https://github.com/exAspArk/awesome-chatops) ⭐ 988 | 🐛 6 | 📅 2021-10-30 – ChatOps – managing operations through a chat
 * [awesome-jquery](https://github.com/petk/awesome-jquery) ⭐ 982 | 🐛 0 | 📅 2026-01-01
 * [awesome-sphinxdoc](https://github.com/ygzgxyz/awesome-sphinxdoc) ⭐ 981 | 🐛 9 | 🌐 HTML | 📅 2025-10-07 – Tools for Sphinx Python Documentation Generator.
-* [awesome-github](https://github.com/phillipadsmith/awesome-github) ⭐ 977 | 🐛 13 | 📅 2024-03-04 by @phillipadsmith – GitHub tools and resources.
+* [awesome-github](https://github.com/phillipadsmith/awesome-github) ⭐ 978 | 🐛 13 | 📅 2024-03-04 by @phillipadsmith – GitHub tools and resources.
 * [awesome-elisp](https://github.com/emacs-tw/awesome-elisp) ⭐ 975 | 🐛 5 | 📅 2026-07-17 – Development resources for the Emacs Lisp programming language.
 * [awesome-buttplug](https://github.com/buttplugio/awesome-buttplug) ⭐ 971 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-07 – Projects that use the [Buttplug Sex Toy Control Library](https://buttplug.io/).
 * [awesome-markdown](https://github.com/BubuAnabelas/awesome-markdown) ⭐ 967 | 🐛 86 | 📅 2024-08-21
-* [awesome-critical-tech-reading-list](https://github.com/chobeat/awesome-critical-tech-reading-list) ⭐ 964 | 🐛 0 | 📅 2024-08-19 – Reading list for the modern critical programmer.
+* [awesome-critical-tech-reading-list](https://github.com/chobeat/awesome-critical-tech-reading-list) ⭐ 965 | 🐛 0 | 📅 2024-08-19 – Reading list for the modern critical programmer.
 * [awesome-beacon](https://github.com/rabschi/awesome-beacon) ⭐ 961 | 🐛 1 | 📅 2019-05-03 – Bluetooth beacon (iBeacon, Eddystone)
 * [awesomeCSV](https://github.com/secretGeek/awesomeCSV) ⭐ 961 | 🐛 25 | 🌐 PowerShell | 📅 2026-06-11 – CSV, Comma Separated Values format
 * [awesome-webpack-perf](https://github.com/iamakulov/awesome-webpack-perf) ⭐ 956 | 🐛 1 | 📅 2021-07-23 – Webpack tools for web performance
@@ -1169,33 +1169,33 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-AutoIt](https://github.com/J2TeaM/awesome-AutoIt) ⭐ 928 | 🐛 0 | 📅 2022-08-21 – UDFs, example scripts, tools, and resources for the AutoIt programming language.
   * <https://j2team.github.io/awesome-AutoIt/>
 * [awesome-ld-preload](https://github.com/gaul/awesome-ld-preload) ⭐ 922 | 🐛 13 | 📅 2024-04-23 – LD\_PRELOAD, a mechanism for changing application behavior at run-time.
-* [awesome-algorithms-education](https://github.com/gaerae/awesome-algorithms-education) ⭐ 914 | 🐛 3 | 📅 2026-10-28 – Learning and practicing algorithms
+* [awesome-algorithms-education](https://github.com/gaerae/awesome-algorithms-education) ⭐ 914 | 🐛 4 | 📅 2026-10-28 – Learning and practicing algorithms
   * <https://gaerae.com/awesome-algorithms>
-* [awesome-design-systems](https://github.com/klaufel/awesome-design-systems) ⭐ 911 | 🐛 5 | 📅 2026-11-10 by @klaufel – Collection of reusable components, guided by rules that ensure consistency and speed.
+* [awesome-design-systems](https://github.com/klaufel/awesome-design-systems) ⭐ 912 | 🐛 5 | 📅 2026-11-10 by @klaufel – Collection of reusable components, guided by rules that ensure consistency and speed.
 * [awesome-mastodon](https://github.com/tleb/awesome-mastodon) ⚠️ Archived by @tleb – [Mastodon](https://joinmastodon.org/) decentralized microblogging network
 * [awesome-composer](https://github.com/jakoch/awesome-composer) ⭐ 909 | 🐛 1 | 📅 2026-11-19 – Composer, Packagist, Satis PHP ecosystem
-* [awesome-ethereum](https://github.com/bekatom/awesome-ethereum) ⭐ 909 | 🐛 50 | 📅 2026-11-21 by @bekatom – [Ethereum](https://ethereum.org/) decentralized software platform & Dapps.
+* [awesome-ethereum](https://github.com/bekatom/awesome-ethereum) ⭐ 909 | 🐛 51 | 📅 2026-11-21 by @bekatom – [Ethereum](https://ethereum.org/) decentralized software platform & Dapps.
 * [awesome-python-in-education](https://github.com/quobit/awesome-python-in-education) ⚠️ Archived – Using the Python programming language in education, including courses and interactive environments.
 * [awesome-typescript-projects](https://github.com/brookshi/awesome-typescript-projects) ⭐ 902 | 🐛 10 | 🌐 TypeScript | 📅 2023-06-13 – TypeScript open-source projects
 * [awesome-cheminformatics](https://github.com/hsiaoyi0504/awesome-cheminformatics) ⭐ 900 | 🐛 36 | 📅 2024-03-15 – Chemical informatics
-* [awesome-seo](https://github.com/teles/awesome-seo) ⭐ 896 | 🐛 174 | 🌐 TypeScript | 📅 2026-10-31 – SEO (Search Engine Optimization) links.
+* [awesome-seo](https://github.com/teles/awesome-seo) ⭐ 896 | 🐛 177 | 🌐 TypeScript | 📅 2026-10-31 – SEO (Search Engine Optimization) links.
   * <https://teles.dev.br/awesome-seo/>
+* [awesome-slack](https://github.com/matiassingers/awesome-slack) ⭐ 896 | 🐛 7 | 📅 2026-08-29 by @matiassingers
 * [awesome-blockchain](https://github.com/imbaniac/awesome-blockchain) ⭐ 895 | 🐛 21 | 📅 2024-04-02 by @imbaniac – Blockchain services and exchanges
-* [awesome-slack](https://github.com/matiassingers/awesome-slack) ⭐ 895 | 🐛 7 | 📅 2026-08-29 by @matiassingers
-* [awesome-kde](https://github.com/francoism90/awesome-kde) ⭐ 893 | 🐛 4 | 📅 2026-11-22 – KDE Desktop Environment.
-* [awesome-frontend-gis](https://github.com/joewdavies/awesome-frontend-gis) ⭐ 888 | 🐛 2 | 📅 2026-11-19 – Geographic Information Systems (GIS) for web browsers.
+* [awesome-kde](https://github.com/francoism90/awesome-kde) ⭐ 894 | 🐛 4 | 📅 2026-11-22 – KDE Desktop Environment.
+* [awesome-frontend-gis](https://github.com/joewdavies/awesome-frontend-gis) ⭐ 888 | 🐛 2 | 📅 2026-11-29 – Geographic Information Systems (GIS) for web browsers.
   * <https://joewdavies.github.io/awesome-frontend-gis/>
 * [awesome-ada](https://github.com/ohenley/awesome-ada) ⭐ 879 | 🐛 1 | 📅 2026-11-14 – Ada and SPARK programming language
+* [awesome-tech-blogs](https://github.com/markodenic/awesome-tech-blogs) ⭐ 877 | 🐛 1 | 🌐 HTML | 📅 2026-10-22
+  * <https://tech-blogs.dev/>
 * [awesome-rshiny](https://github.com/grabear/awesome-rshiny) ⭐ 876 | 🐛 7 | 🌐 R | 📅 2022-10-07 – A curated list of resources for the R shiny package.
   * <https://grabear.github.io/awesome-rshiny/>
-* [awesome-tech-blogs](https://github.com/markodenic/awesome-tech-blogs) ⭐ 876 | 🐛 1 | 🌐 HTML | 📅 2026-10-22
-  * <https://tech-blogs.dev/>
 * [awesome-desktop-js](https://github.com/styfle/awesome-desktop-js) ⭐ 874 | 🐛 7 | 📅 2026-11-27 – Implementing desktop apps with JavaScript
 * [awesome-software-design](https://github.com/QDenka/awesome-software-design) ⭐ 867 | 🐛 0 | 📅 2026-04-05 – Software design patterns, architecture, and tools for verifying design rules.
 * [awesome-ionic](https://github.com/Cap-go/awesome-ionic) ⭐ 865 | 🐛 0 | 📅 2026-11-19 – [Ionic](https://ionicframework.com/) mobile development framework
 * [awesome-fiber](https://github.com/gofiber/awesome-fiber) ⭐ 856 | 🐛 0 | 📅 2026-11-24 – Web framework built on top of Fasthttp, the fastest HTTP engine for Go.
 * [awesome-ethereum-virtual-machine](https://github.com/pirapira/awesome-ethereum-virtual-machine) ⭐ 852 | 🐛 7 | 📅 2026-02-26
-* [awesome-notion](https://github.com/spencerpauly/awesome-notion) ⭐ 849 | 🐛 49 | 📅 2026-03-15 – [Notion](https://www.notion.so/)
+* [awesome-notion](https://github.com/spencerpauly/awesome-notion) ⭐ 850 | 🐛 49 | 📅 2026-03-15 – [Notion](https://www.notion.so/)
 * [awesome-tech-videos](https://github.com/lucasviola/awesome-tech-videos) ⭐ 847 | 🐛 1 | 📅 2016-12-10 – Tech conferences from youtube, vimeo, etc for us to get inspired
 * [awesome-devops](https://github.com/joubertredrat/awesome-devops) ⭐ 843 | 🐛 58 | 📅 2024-07-03
 * [awesome-wardley-maps](https://github.com/wardley-maps-community/awesome-wardley-maps) ⭐ 837 | 🐛 0 | 🌐 HTML | 📅 2026-03-06 – Provides high situational awareness to help improve strategic planning and decision making.
@@ -1205,9 +1205,9 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-influxdb](https://github.com/mark-rushakoff/awesome-influxdb) ⭐ 819 | 🐛 7 | 📅 2024-05-08 – Resources for the time series database InfluxDB
 * [awesome-jmeter](https://github.com/aliesbelik/awesome-jmeter) ⭐ 811 | 🐛 3 | 🌐 HTML | 📅 2026-11-10 – Apache JMeter load testing
 * [awesome-salesforce](https://github.com/mailtoharshit/awesome-salesforce) ⭐ 810 | 🐛 13 | 📅 2023-07-20 – Salesforce Platform Resources
-* [awesome-learn-datascience](https://github.com/siboehm/awesome-learn-datascience) ⭐ 803 | 🐛 9 | 📅 2024-06-07
+* [awesome-learn-datascience](https://github.com/siboehm/awesome-learn-datascience) ⭐ 804 | 🐛 9 | 📅 2024-06-07
 * [awesome-firebase](https://github.com/jthegedus/awesome-firebase) ⭐ 796 | 🐛 12 | 📅 2024-04-06 *In English, Russian, and Korean*
-* [awesome-wezterm](https://github.com/michaelbrusegard/awesome-wezterm) ⭐ 796 | 🐛 8 | 📅 2026-10-12
+* [awesome-wezterm](https://github.com/michaelbrusegard/awesome-wezterm) ⭐ 795 | 🐛 8 | 📅 2026-10-12
 * [awesome-conferences](https://github.com/RichardLitt/awesome-conferences) ⭐ 790 | 🐛 2 | 🌐 Ruby | 📅 2022-09-29
 * [awesome-design-principles](https://github.com/robinstickel/awesome-design-principles) ⭐ 790 | 🐛 0 | 📅 2021-01-11
 * [awesome-k6](https://github.com/grafana/awesome-k6) ⭐ 788 | 🐛 6 | 📅 2026-10-30 – Open-source, developer-centric performance monitoring and load testing solution.
@@ -1215,12 +1215,12 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-tiny-js](https://github.com/thoughtspile/awesome-tiny-js) ⭐ 778 | 🐛 5 | 🌐 JavaScript | 📅 2024-09-24 – Frontend libraries that fit into 2 kB with dependencies.
 * [awesome-answers](https://github.com/cyberglot/awesome-answers) ⚠️ Archived – Inspiring and thoughtful answers given at stackoverflow, quora, etc.
 * [awesome-speakers](https://github.com/karlhorky/awesome-speakers) ⭐ 776 | 🐛 4 | 🌐 HTML | 📅 2026-11-04 – Speakers in the programming and design communities
-* [awesome-steam-deck](https://github.com/airscripts/awesome-steam-deck) ⭐ 775 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-28 – A handheld gaming computer developed by Valve.
+* [awesome-steam-deck](https://github.com/airscripts/awesome-steam-deck) ⭐ 776 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-29 – A handheld gaming computer developed by Valve.
   * <https://asd.airscript.it>
 * [awesome-substrate](https://github.com/polkadot-developers/awesome-substrate) ⭐ 775 | 🐛 20 | 📅 2024-04-20 – Framework for writing scalable, upgradeable blockchains in Rust.
   * <https://substrate.io/ecosystem/resources/awesome-substrate>
+* [awesome-gists](https://github.com/vsouza/awesome-gists) ⭐ 772 | 🐛 1 | 📅 2025-06-24
 * [awesome-qa](https://github.com/seriousran/awesome-qa) ⭐ 772 | 🐛 1 | 📅 2022-01-13 – [Question Answering](https://en.wikipedia.org/wiki/Question_answering) systems automatically answer questions asked in a natural language
-* [awesome-gists](https://github.com/vsouza/awesome-gists) ⭐ 771 | 🐛 1 | 📅 2025-06-24
 * [awesome-d](https://github.com/dlang-community/awesome-d) ⭐ 770 | 🐛 3 | 🌐 D | 📅 2026-11-05 – D programming language.
 * [awesome-devrel](https://github.com/devrelcollective/awesome-devrel) ⭐ 763 | 🐛 9 | 📅 2025-05-09 – Developer Relations
 * [awesome-monitoring](https://github.com/crazy-canux/awesome-monitoring) ⭐ 758 | 🐛 28 | 🌐 Go | 📅 2025-02-25 – INFRASTRUCTURE、OPERATION SYSTEM and APPLICATION monitoring tools for Operations.
@@ -1230,29 +1230,29 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-sass](https://github.com/KittyGiraudel/awesome-sass) ⭐ 749 | 🐛 0 | 📅 2021-03-05 by @KittyGiraudel – Sass and SCSS CSS preprocessor
 * [awesome-react-graphql](https://github.com/hasura/awesome-react-graphql) ⭐ 747 | 🐛 3 | 📅 2020-12-22 – GraphQL + React/React Native
 * [awesome-algolia](https://github.com/algolia/awesome-algolia) ⭐ 746 | 🐛 2 | 📅 2024-09-09 – [Algolia](https://www.algolia.com/) web search service
-* [awesome-groovy](https://github.com/kdabir/awesome-groovy) ⭐ 744 | 🐛 2 | 🌐 Groovy | 📅 2024-10-26 – Resources for the Groovy programming language.
+* [awesome-groovy](https://github.com/kdabir/awesome-groovy) ⭐ 745 | 🐛 2 | 🌐 Groovy | 📅 2024-10-26 – Resources for the Groovy programming language.
 * [awesome-npm-scripts](https://github.com/RyanZim/awesome-npm-scripts) ⭐ 743 | 🐛 1 | 📅 2026-07-23 – using npm as a build tool
+* [awesome-omarchy](https://github.com/aorumbayev/awesome-omarchy) ⭐ 743 | 🐛 13 | 🌐 HTML | 📅 2026-11-16 – Opinionated Arch Linux and Hyprland desktop environment.
+  * <https://awesome-omarchy.com/>
 * [awesome-prompt-injection](https://github.com/Joe-B-Security/awesome-prompt-injection) ⭐ 742 | 🐛 42 | 📅 2026-09-11 – A type of vulnerability that specifically targets machine learning models.
 * [awesome-sketch](https://github.com/diessica/awesome-sketch) ⚠️ Archived – Guides, articles, videos about [Sketch 3](http://www.sketchapp.com/).
-* [awesome-omarchy](https://github.com/aorumbayev/awesome-omarchy) ⭐ 740 | 🐛 13 | 🌐 HTML | 📅 2026-11-16 – Opinionated Arch Linux and Hyprland desktop environment.
-  * <https://awesome-omarchy.com/>
 * [awesome-styleguides](https://github.com/RichardLitt/awesome-styleguides) ⭐ 740 | 🐛 2 | 🌐 Shell | 📅 2019-04-18
-* [Awesome-arduino](https://github.com/Lembed/Awesome-arduino) ⭐ 734 | 🐛 12 | 🌐 Shell | 📅 2023-12-05 – Arduino hardwares, libraries and softwares with update script
+* [Awesome-arduino](https://github.com/Lembed/Awesome-arduino) ⭐ 735 | 🐛 12 | 🌐 Shell | 📅 2023-12-05 – Arduino hardwares, libraries and softwares with update script
 * [awesome-roslyn](https://github.com/ironcev/awesome-roslyn) ⭐ 734 | 🐛 14 | 📅 2024-01-16 – Roslyn .NET Compiler Platform
 * [awesome-flying-fpv](https://github.com/Matthias84/awesome-flying-fpv) ⭐ 733 | 🐛 8 | 📅 2026-03-06 – Open hardware and software related to drones / UAVs.
 * [awesome-monte-carlo-tree-search-papers](https://github.com/benedekrozemberczki/awesome-monte-carlo-tree-search-papers) ⭐ 717 | 🐛 0 | 🌐 Python | 📅 2026-01-13 – Monte Carlo tree search, a heuristic search algorithm frequently used in games.
-* [awesome-pentest-cheat-sheets](https://github.com/ByteSnipers/awesome-pentest-cheat-sheets) ⭐ 715 | 🐛 2 | 📅 2024-06-27 by @ByteSnipers – Cheat sheets and checklists for penetration testing.
+* [awesome-pentest-cheat-sheets](https://github.com/ByteSnipers/awesome-pentest-cheat-sheets) ⭐ 716 | 🐛 2 | 📅 2024-06-27 by @ByteSnipers – Cheat sheets and checklists for penetration testing.
 * [awesome-pokemon](https://github.com/tobiasbueschel/awesome-pokemon) ⭐ 715 | 🐛 23 | 📅 2024-11-11 – Pokémon & Pokémon Go
 * [awesome-perl](https://github.com/hachiojipm/awesome-perl) ⭐ 713 | 🐛 5 | 🌐 Perl | 📅 2024-08-07 – Resources for the Perl programming language.
-* [awesome-gif](https://github.com/davisonio/awesome-gif) ⭐ 703 | 🐛 19 | 📅 2026-10-19 – GIF software resources
+* [awesome-gif](https://github.com/davisonio/awesome-gif) ⭐ 704 | 🐛 19 | 📅 2026-10-19 – GIF software resources
   * <https://davison.io/awesome-gif>
 * [awesome-github](https://github.com/Kikobeats/awesome-github) ⭐ 702 | 🐛 3 | 📅 2021-02-13 by @Kikobeats – GitHub secrets and goodies.
-* [awesome-open-source-supporters](https://github.com/zachflower/awesome-open-source-supporters) ⭐ 702 | 🐛 1 | 📅 2026-11-26 – Companies that offer their services for free to Open Source projects
-* [awesome-agent-skills](https://github.com/skillmatic-ai/awesome-agent-skills) ⭐ 701 | 🐛 194 | 📅 2026-05-14 – Resources for learning, using, and building AI agent skills.
+* [awesome-open-source-supporters](https://github.com/zachflower/awesome-open-source-supporters) ⭐ 702 | 🐛 2 | 📅 2026-11-26 – Companies that offer their services for free to Open Source projects
+* [awesome-agent-skills](https://github.com/skillmatic-ai/awesome-agent-skills) ⭐ 701 | 🐛 195 | 📅 2026-05-14 – Resources for learning, using, and building AI agent skills.
 * [awesome-pagespeed-metrics](https://github.com/csabapalfi/awesome-pagespeed-metrics) ⭐ 695 | 🐛 13 | 📅 2024-02-17 – Metrics to help understand page speed and user experience.
-* [awesome-creative-technology](https://github.com/j0hnm4r5/awesome-creative-technology) ⭐ 687 | 🐛 3 | 🌐 TypeScript | 📅 2026-06-28 – Creative technology groups, companies, studios, and collectives.
-* [awesome-OpenSourcePhotography](https://github.com/ibaaj/awesome-OpenSourcePhotography) ⭐ 687 | 🐛 17 | 📅 2026-04-19 – Free open source software & libraries for photography. Also tools for video.
-* [awesome-gemini-cli](https://github.com/Piebald-AI/awesome-gemini-cli) ⭐ 686 | 🐛 45 | 📅 2026-11-26 – Terminal-based AI coding assistant by Google.
+* [awesome-gemini-cli](https://github.com/Piebald-AI/awesome-gemini-cli) ⭐ 693 | 🐛 52 | 📅 2026-11-26 – Terminal-based AI coding assistant by Google.
+* [awesome-creative-technology](https://github.com/j0hnm4r5/awesome-creative-technology) ⭐ 688 | 🐛 4 | 🌐 TypeScript | 📅 2026-06-28 – Creative technology groups, companies, studios, and collectives.
+* [awesome-OpenSourcePhotography](https://github.com/ibaaj/awesome-OpenSourcePhotography) ⭐ 688 | 🐛 17 | 📅 2026-04-19 – Free open source software & libraries for photography. Also tools for video.
 * [awesome-non-financial-blockchain](https://github.com/machinomy/awesome-non-financial-blockchain) ⭐ 675 | 🐛 3 | 📅 2020-10-12
 * [awesome-minecraft](https://github.com/bs-community/awesome-minecraft) ⭐ 670 | 🐛 43 | 📅 2025-08-23
 * [awesome-diversity](https://github.com/folkswhocode/awesome-diversity) ⭐ 669 | 🐛 17 | 📅 2024-04-14 – Diversity in technology.
@@ -1264,8 +1264,8 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-tap](https://github.com/sindresorhus/awesome-tap) ⭐ 659 | 🐛 0 | 📅 2025-11-11 – Test Anything Protocol
 * [awesome-material](https://github.com/sachin1092/awesome-material) ⭐ 657 | 🐛 1 | 📅 2026-08-21 – Google's material design
 * [awesome-torch](https://github.com/carpedm20/awesome-torch) ⭐ 655 | 🐛 0 | 📅 2018-03-22 – Tutorials, projects and communities for [Torch](http://torch.ch/), a scientific computing framework for LuaJIT.
-* [awesome-vba](https://github.com/sancarn/awesome-vba) ⭐ 653 | 🐛 4 | 📅 2026-11-25 – An event-driven version of Visual Basic 6.0 built into most Microsoft Office apps for automation and scripting.
 * [awesome-nim](https://github.com/VPashkov/awesome-nim) ⚠️ Archived – [Nim programming language](https://nim-lang.org/) resources.
+* [awesome-vba](https://github.com/sancarn/awesome-vba) ⭐ 652 | 🐛 4 | 📅 2026-11-25 – An event-driven version of Visual Basic 6.0 built into most Microsoft Office apps for automation and scripting.
 * [awesome-asyncio-cn](https://github.com/chenjiandongx/awesome-asyncio-cn) ⭐ 650 | 🐛 0 | 🌐 Makefile | 📅 2019-09-15 *In Chinese* – [asyncio](https://docs.python.org/3/library/asyncio.html) Python library
 * [awesome-dos](https://github.com/balintkissdev/awesome-dos) ⭐ 649 | 🐛 1 | 📅 2026-09-20 – Operating system for x86-based personal computers that was popular during the 1980s and early 1990s.
 * [awesome-fediverse](https://github.com/emilebosch/awesome-fediverse) ⭐ 648 | 🐛 10 | 📅 2024-02-19 – [Fediverse](https://en.wikipedia.org/wiki/Fediverse) resources.
@@ -1273,7 +1273,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
   * <http://ayr-ton.github.io/awesome-geek-podcasts>
 * [awesome-webcomponents](https://github.com/obetomuniz/awesome-webcomponents) ⭐ 646 | 🐛 4 | 📅 2024-01-15
 * [awesome-github-repo](https://github.com/flyhigher139/awesome-github-repo) ⭐ 645 | 🐛 1 | 📅 2022-09-01 – GitHub repositories; various topics like study materials, Raspberry Pi etc.
-* [awesome-cicd-attacks](https://github.com/TupleType/awesome-cicd-attacks) ⭐ 643 | 🐛 2 | 📅 2026-06-02 – Offensive research of systems and processes related to developing and deploying code.
+* [awesome-cicd-attacks](https://github.com/TupleType/awesome-cicd-attacks) ⭐ 644 | 🐛 2 | 📅 2026-06-02 – Offensive research of systems and processes related to developing and deploying code.
 * [awesome-capacitor](https://github.com/riderx/awesome-capacitor) ⭐ 641 | 🐛 13 | 🌐 HTML | 📅 2026-10-30 – [Capacitor](https://capacitorjs.com/), a cross-platform runtime for building native apps with web technologies.
 * [awesome-it-quotes](https://github.com/victorlaerte/awesome-it-quotes) ⭐ 639 | 🐛 2 | 📅 2021-01-26 – Collect all relevant quotes said over the history of IT
 * [awesome-serverless-security](https://github.com/puresec/awesome-serverless-security) ⭐ 639 | 🐛 6 | 📅 2022-05-05
@@ -1288,33 +1288,33 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
   * <https://ptrun.net>
 * [awesome-framer](https://github.com/podo/awesome-framer) ⭐ 621 | 🐛 4 | 📅 2026-10-06 – Framer prototyping tool
 * [awesome-svelte-resources](https://github.com/ryanatkn/awesome-svelte-resources) ⚠️ Archived – [Svelte](https://svelte.dev/)
-* [awesome-typesafe-jev](https://github.com/AbdelStark/awesome-typesafe-jev) ⭐ 620 | 🐛 22 | 🌐 HTML | 📅 2026-11-01 – Resources for [TypeSafe](https://typesafe.ai/)'s Jev AI model, including SDKs, integrations, demos, and independent projects.
+* [awesome-typesafe-jev](https://github.com/AbdelStark/awesome-typesafe-jev) ⭐ 621 | 🐛 22 | 🌐 HTML | 📅 2026-11-01 – Resources for [TypeSafe](https://typesafe.ai/)'s Jev AI model, including SDKs, integrations, demos, and independent projects.
   * <https://abdelstark.github.io/awesome-typesafe-jev/>
-* [awesome-appimage](https://github.com/AppImageCommunity/awesome-appimage) ⭐ 619 | 🐛 7 | 📅 2026-11-16 – Package apps in a single file that works on various mainstream Linux distributions.
+* [awesome-appimage](https://github.com/AppImageCommunity/awesome-appimage) ⭐ 620 | 🐛 7 | 📅 2026-11-16 – Package apps in a single file that works on various mainstream Linux distributions.
 * [awesome-IoT-hybrid](https://github.com/weblancaster/awesome-IoT-hybrid) ⭐ 618 | 🐛 9 | 📅 2021-09-01 – Internet of Things and Hybrid Applications
 * [awesome-phalcon](https://github.com/phalcon/awesome-phalcon) ⭐ 612 | 🐛 0 | 🌐 Ruby | 📅 2026-10-23 – [Phalcon](https://phalconphp.com/en/) PHP framework libraries and resources.
 * [awesome-esolangs](https://github.com/angrykoala/awesome-esolangs) ⭐ 607 | 🐛 18 | 📅 2026-09-29 – Esoteric languages
 * [awesome-coderabbit](https://github.com/coderabbitai/awesome-coderabbit) ⭐ 605 | 🐛 14 | 📅 2026-09-29 – Tools, examples, and resources for [CodeRabbit](https://www.coderabbit.ai/), an AI-powered code review tool.
-* [awesome-sbom](https://github.com/awesomeSBOM/awesome-sbom) ⭐ 605 | 🐛 67 | 📅 2026-05-27 – Software bill of materials standards, tooling and adoption resources.
+* [awesome-sbom](https://github.com/awesomeSBOM/awesome-sbom) ⭐ 605 | 🐛 68 | 📅 2026-05-27 – Software bill of materials standards, tooling and adoption resources.
+* [awesome-copilot-agents](https://github.com/Code-and-Sorts/awesome-copilot-agents) ⭐ 602 | 🐛 45 | 🌐 TypeScript | 📅 2026-04-29 – AI pair programming assistant by GitHub that provides code suggestions and completions.
 * [Awesome-Arch](https://github.com/PandaFoss/Awesome-Arch) ⭐ 601 | 🐛 4 | 🌐 HTML | 📅 2026-07-11 – Linux distributions and projects based on Arch Linux.
   * <https://awesome-arch.netlify.app>
-* [awesome-copilot-agents](https://github.com/Code-and-Sorts/awesome-copilot-agents) ⭐ 600 | 🐛 44 | 🌐 TypeScript | 📅 2026-04-29 – AI pair programming assistant by GitHub that provides code suggestions and completions.
 * [awesome-cosmos](https://github.com/cosmos/awesome-cosmos) ⭐ 600 | 🐛 11 | 📅 2026-04-13 – Modular framework for building app-specific blockchains in Go.
 * [awesome-cloudflare-workers](https://github.com/lukeed/awesome-cloudflare-workers) ⭐ 592 | 🐛 2 | 📅 2021-12-22 – [Cloudflare Workers](https://workers.cloudflare.com/) serverless / Functions as a Service platform.
 * [awesome-graphql-java](https://github.com/graphql-java/awesome-graphql-java) ⭐ 592 | 🐛 4 | 📅 2026-09-16 – Projects related to [graphql-java](https://www.graphql-java.com/).
 * [awesome-event-driven-architecture](https://github.com/lutzh/awesome-event-driven-architecture) ⭐ 589 | 🐛 1 | 📅 2026-10-11
 * [awesome-microfrontends](https://github.com/ChristianUlbrich/awesome-microfrontends) ⭐ 588 | 🐛 4 | 📅 2021-11-08
 * [awesome-network-js](https://github.com/Kikobeats/awesome-network-js) ⭐ 585 | 🐛 0 | 📅 2026-10-18 – Network layer resources in pure JavaScript
-* [awesome-keepass](https://github.com/lgg/awesome-keepass) ⭐ 582 | 🐛 3 | 📅 2026-11-28 – [KeePass](https://keepass.info/) password manager and related projects.
+* [awesome-keepass](https://github.com/lgg/awesome-keepass) ⭐ 583 | 🐛 3 | 📅 2026-11-28 – [KeePass](https://keepass.info/) password manager and related projects.
 * [awesome-pytest](https://github.com/augustogoulart/awesome-pytest) ⭐ 582 | 🐛 9 | 📅 2026-06-24 – Pytest plugins, tooling and learning resources.
 * [awesome-prolog](https://github.com/klaudiosinani/awesome-prolog) ⭐ 579 | 🐛 14 | 📅 2025-09-24 – Resources for the Prolog programming language.
-* [awesome-steam](https://github.com/scholtzm/awesome-steam) ⭐ 576 | 🐛 10 | 📅 2026-11-22 – Steam video games distribution platform development
+* [awesome-steam](https://github.com/scholtzm/awesome-steam) ⭐ 576 | 🐛 11 | 📅 2026-11-22 – Steam video games distribution platform development
 * [awesome-integration](https://github.com/stn1slv/awesome-integration) ⭐ 573 | 🐛 0 | 🌐 Markdown | 📅 2026-11-26 – Integration software, patterns, and resources.
 * [awesome-acf](https://github.com/navidkashani/awesome-acf) ⭐ 572 | 🐛 19 | 📅 2020-05-30 – Add-ons for the Advanced Custom Field plugin for WordPress.
 * [awesome-pyramid](https://github.com/uralbash/awesome-pyramid) ⭐ 569 | 🐛 0 | 📅 2021-07-08 – Resources for Pyramid Python web framework.
 * [awesome-neo4j](https://github.com/neueda/awesome-neo4j) ⭐ 564 | 🐛 3 | 📅 2020-12-09 by @neueda
 * [awesome-bitcoin-payment-processors](https://github.com/alexk111/awesome-bitcoin-payment-processors) ⭐ 562 | 🐛 11 | 📅 2025-03-21 – Bitcoin payment processors and stories from merchants using them.
-* [awesome-nodered](https://github.com/naimo84/awesome-nodered) ⭐ 554 | 🐛 2 | 📅 2023-02-23 – A programming tool for wiring together hardware devices, APIs, and online services.
+* [awesome-nodered](https://github.com/naimo84/awesome-nodered) ⭐ 555 | 🐛 2 | 📅 2023-02-23 – A programming tool for wiring together hardware devices, APIs, and online services.
 * [awesome-growth-hacking](https://github.com/bekatom/awesome-growth-hacking) ⭐ 549 | 🐛 118 | 📅 2026-08-26
 * [craftcms/awesome](https://github.com/craftcms/awesome) ⭐ 547 | 🐛 0 | 📅 2023-02-01 – [Craft CMS](https://craftcms.com/)
 * [awesome-computer-vision-models](https://github.com/gmalivenko/awesome-computer-vision-models) ⭐ 546 | 🐛 1 | 📅 2021-05-09 – Popular deep learning models related to classification and segmentation task
@@ -1322,7 +1322,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-chess](https://github.com/hkirat/awesome-chess) ⭐ 545 | 🐛 20 | 📅 2020-11-20 by @hkirat – Chess software, libraries, and resources
 * [awesome-github](https://github.com/fffaraz/awesome-github) ⚠️ Archived by @fffaraz – Git and GitHub references.
 * [awesome-saltstack](https://github.com/hbokh/awesome-saltstack) ⚠️ Archived – [SaltStack](https://www.saltstack.com/) configuration management
-* [awesome-discord](https://github.com/jacc/awesome-discord) ⭐ 540 | 🐛 40 | 📅 2026-05-11 by @jacc
+* [awesome-discord](https://github.com/jacc/awesome-discord) ⭐ 540 | 🐛 42 | 📅 2026-05-11 by @jacc
 * [awesome-software-patreons](https://github.com/uraimo/awesome-software-patreons) ⭐ 537 | 🐛 3 | 📅 2025-12-29 – Programmers and software-related Patreon accounts.
 * [awesome-mesos](https://github.com/dharmeshkakadia/awesome-mesos) ⭐ 536 | 🐛 1 | 📅 2021-01-04 by @dharmeshkakadia
 * [awesome-edge-computing](https://github.com/qijianpeng/awesome-edge-computing) ⭐ 534 | 🐛 3 | 📅 2026-11-13 – Edge computing, including Frameworks, Simulators, Tools, etc.
@@ -1338,48 +1338,48 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-github-wiki](https://github.com/MyHoneyBadger/awesome-github-wiki) ⭐ 502 | 🐛 1 | 📅 2026-11-28 – Projects using GitHub Wikis for documentation.
 * [awesome-rtc](https://github.com/rtckit/awesome-rtc) ⭐ 500 | 🐛 6 | 📅 2026-11-18 – Network protocols for near simultaneous exchange of media and data.
 * [awesome-msr](https://github.com/dspinellis/awesome-msr) ⭐ 496 | 🐛 0 | 📅 2026-06-01 – Empirical Software Engineering: evidence-based, data-driven research on software systems
-* [awesome-supabase](https://github.com/lyqht/awesome-supabase) ⭐ 489 | 🐛 0 | 📅 2026-11-25 – An open-source alternative to Firebase.
+* [awesome-supabase](https://github.com/lyqht/awesome-supabase) ⭐ 489 | 🐛 2 | 📅 2026-11-25 – An open-source alternative to Firebase.
 * [awesome-purescript](https://github.com/passy/awesome-purescript) ⭐ 486 | 🐛 9 | 📅 2022-11-30 – Resources for the PureScript programming language.
 * [awesome-crypto-trackers](https://github.com/denisnazarov/awesome-crypto-trackers) ⭐ 485 | 🐛 22 | 📅 2025-03-25 – Crypto project trackers and analytics dashboards.
 * [awesome-nlg](https://github.com/accelerated-text/awesome-nlg) ⭐ 484 | 🐛 0 | 📅 2026-09-22 – Generation of text used in data-to-text, conversational agents, and narrative generation applications.
 * [awesome-remote-companies](https://github.com/fireball787b/awesome-remote-companies) ⭐ 483 | 🐛 5 | 📅 2026-11-17 – Remote companies with values and work-life balance culture.
 * [awesome-roam](https://github.com/roam-unofficial/awesome-roam) ⭐ 480 | 🐛 2 | 📅 2021-11-22 – Roam Research networked note-taking
 * [awesome-oss-investors](https://github.com/jonathimer/awesome-oss-investors) ⭐ 479 | 🐛 4 | 📅 2025-07-25 – VCs investing in commercial open-source startups.
-* [awesome-bioie](https://github.com/caufieldjh/awesome-bioie) ⭐ 476 | 🐛 8 | 📅 2026-05-26 – How to extract information from unstructured biomedical data and text.
+* [awesome-bioie](https://github.com/caufieldjh/awesome-bioie) ⭐ 477 | 🐛 8 | 📅 2026-05-26 – How to extract information from unstructured biomedical data and text.
 * [awesome-structure-editors](https://github.com/yairchu/awesome-structure-editors) ⭐ 471 | 🐛 5 | 🌐 Python | 📅 2025-09-28 – Projectional and structural code editor projects.
 * [awesome-linguistics](https://github.com/theimpossibleastronaut/awesome-linguistics) ⭐ 469 | 🐛 0 | 📅 2026-02-12 – Tools, theory and platforms for linguistics.
+* [awesome-reverse-engineer-anything](https://github.com/maluramichael/awesome-reverse-engineer-anything) ⭐ 468 | 🐛 2 | 🌐 Python | 📅 2026-11-28
 * [awesome-amazon-seller](https://github.com/ScaleLeap/awesome-amazon-seller) ⭐ 467 | 🐛 35 | 🌐 TypeScript | 📅 2026-11-23 – Tools and resources for Amazon sellers.
-* [awesome-reverse-engineer-anything](https://github.com/maluramichael/awesome-reverse-engineer-anything) ⭐ 467 | 🐛 2 | 🌐 Python | 📅 2026-11-28
 * [awesome-appium](https://github.com/SrinivasanTarget/awesome-appium) ⭐ 464 | 🐛 7 | 📅 2026-10-25 – [Appium](http://appium.io/) test automation frmework
-* [awesome-raspberry-pi](https://github.com/blackout314/awesome-raspberry-pi) ⭐ 463 | 🐛 1 | 🌐 Shell | 📅 2026-11-25 by @blackout314
+* [awesome-raspberry-pi](https://github.com/blackout314/awesome-raspberry-pi) ⭐ 463 | 🐛 0 | 🌐 Shell | 📅 2026-11-25 by @blackout314
   * <http://blackout314.github.io/awesome-raspberry-pi/>
 * [awesome-koans](https://github.com/ahmdrefat/awesome-koans) ⭐ 460 | 🐛 4 | 📅 2024-05-11 – Programming kōans in various languages.
 * [awesome-low-code](https://github.com/zenitysec/awesome-low-code) ⭐ 460 | 🐛 17 | 📅 2026-04-05
-* [awesome-j2me](https://github.com/hstsethi/awesome-j2me) ⭐ 444 | 🐛 1 | 🌐 Java | 📅 2026-11-15 – Java specification designed for old keypad phones and PDAs..
+* [awesome-j2me](https://github.com/hstsethi/awesome-j2me) ⭐ 446 | 🐛 1 | 🌐 Java | 📅 2026-11-15 – Java specification designed for old keypad phones and PDAs..
+* [awesome-learning-haskell](https://github.com/tweag/awesome-learning-haskell) ⭐ 443 | 🐛 0 | 📅 2022-07-06
 * [awesome-book-authoring](https://github.com/TalAter/awesome-book-authoring) ⭐ 442 | 🐛 1 | 📅 2019-12-06 – Resources for technical book authors
-* [awesome-learning-haskell](https://github.com/tweag/awesome-learning-haskell) ⭐ 442 | 🐛 0 | 📅 2022-07-06
 * [awesome-fsm](https://github.com/leonardomso/awesome-fsm) ⭐ 440 | 🐛 3 | 🌐 JavaScript | 📅 2025-06-21 by @leonardomso – Finite State Machines and Statecharts
 * [awesome-digital-humanities](https://github.com/dh-tech/awesome-digital-humanities) ⭐ 437 | 🐛 17 | 🌐 SCSS | 📅 2026-11-11 – Software for humanities scholars using quantitative or computational methods.
   * <https://dh-tech.github.io/awesome-digital-humanities/>
 * [awesome-postcss](https://github.com/jdrgoms/awesome-postcss) ⭐ 435 | 🐛 0 | 🌐 Shell | 📅 2021-06-18 – [PostCSS](https://postcss.org/)
 * [awesome-courses](https://github.com/fffaraz/awesome-courses) ⚠️ Archived by @fffaraz – Online programming/CS courses.
-* [awesome-storybook](https://github.com/lauthieb/awesome-storybook) ⭐ 426 | 🐛 1 | 📅 2026-11-26 – [Storybook](https://storybook.js.org/) UI web development
+* [awesome-storybook](https://github.com/lauthieb/awesome-storybook) ⭐ 426 | 🐛 0 | 📅 2026-11-29 – [Storybook](https://storybook.js.org/) UI web development
 * [awesome-haxe-gamedev](https://github.com/dvergar/awesome-haxe-gamedev) ⭐ 419 | 🐛 0 | 🌐 Haxe | 📅 2023-11-17 – Game development in [Haxe](https://haxe.org/) cross-platform programming language
 * [awesome-koa](https://github.com/ellerbrock/awesome-koa) ⭐ 419 | 🐛 0 | 📅 2020-10-27 – [Koa.js](https://koajs.com/) Web Framework
   * <https://ellerbrock.github.io/awesome-koa>
 * [awesome-lua](https://github.com/forhappy/awesome-lua) ⭐ 418 | 🐛 5 | 📅 2024-06-11 by @forhappy – Resources for the Lua programming language.
 * [awesome-fortran](https://github.com/rabbiabram/awesome-fortran) ⭐ 416 | 🐛 3 | 📅 2026-07-02 – Resources for the Fortran programming language.
-* [awesome-ocap](https://github.com/dckc/awesome-ocap) ⭐ 416 | 🐛 43 | 🌐 Python | 📅 2026-11-15 – Capability-based security enables the concise composition of powerful patterns of cooperation without vulnerability.
+* [awesome-ocap](https://github.com/dckc/awesome-ocap) ⭐ 416 | 🐛 44 | 🌐 Python | 📅 2026-11-29 – Capability-based security enables the concise composition of powerful patterns of cooperation without vulnerability.
 * [awesome-idris](https://github.com/joaomilho/awesome-idris) ⭐ 415 | 🐛 1 | 🌐 Idris | 📅 2020-02-20 – 𝛌 [Idris](https://www.idris-lang.org/), functional programming language with dependent types
 * [awesome-developer-marketing](https://github.com/ronakganatra/awesome-developer-marketing) ⭐ 414 | 🐛 11 | 📅 2026-10-06
-* [awesome-sqlite](https://github.com/planetopendata/awesome-sqlite) ⭐ 409 | 🐛 39 | 📅 2026-08-22 by @planetopendata
+* [awesome-sqlite](https://github.com/planetopendata/awesome-sqlite) ⭐ 409 | 🐛 41 | 📅 2026-08-22 by @planetopendata
 * [awesome-backbone](https://github.com/sadcitizen/awesome-backbone) ⭐ 408 | 🐛 3 | 📅 2018-03-20 – [Backbone.js](http://backbonejs.org/)
 * [awesome-standard](https://github.com/standard/awesome-standard) ⭐ 408 | 🐛 1 | 📅 2023-09-16 – Documenting the explosion of packages in the [standard](http://standardjs.com/) (JavaScript code style) ecosystem.
 * [awesome-regex](https://github.com/slevithan/awesome-regex) ⭐ 407 | 🐛 10 | 📅 2026-09-02 by @slevithan
   * <https://regex.cool>
 * [awesome-engineering-team-principles](https://github.com/posquit0/awesome-engineering-team-principles) ⭐ 405 | 🐛 2 | 📅 2024-01-31
 * [awesome-riscv](https://github.com/suryakantamangaraj/awesome-riscv) ⭐ 405 | 🐛 7 | 📅 2026-04-02 – Implementations, tools, hardware, and resources for the RISC-V instruction set architecture.
-* [awesome-adsb](https://github.com/rickstaa/awesome-adsb) ⭐ 404 | 🐛 12 | 🌐 HTML | 📅 2026-11-01 – Technology broadcasting aircraft's identity, position, and data periodically.
+* [awesome-adsb](https://github.com/rickstaa/awesome-adsb) ⭐ 404 | 🐛 13 | 🌐 HTML | 📅 2026-11-01 – Technology broadcasting aircraft's identity, position, and data periodically.
   * <http://adsb.cool>
 * [awesome-MATLAB](https://github.com/mikecroucher/awesome-MATLAB) ⭐ 404 | 🐛 6 | 📅 2025-04-29
 * [awesome-cl-software](https://github.com/azzamsa/awesome-cl-software) ⭐ 401 | 🐛 2 | 📅 2026-06-20 – Applications built with Common Lisp
@@ -1389,12 +1389,12 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-coq](https://github.com/rocq-community/awesome-coq) ⭐ 396 | 🐛 11 | 📅 2026-06-05 – Coq libraries, plugins, tools, verification projects, and learning resources.
   * <https://rocq-community.org/awesome-coq>
 * [awesome-lnurl](https://github.com/lnurl/awesome-lnurl) ⭐ 396 | 🐛 9 | 📅 2026-01-02 – [LNURL](https://github.com/lnurl/luds) ⭐ 670 | 🐛 38 | 🌐 Makefile | 📅 2026-11-16 (Lightning Network protocols)
-* [awesome-h2o](https://github.com/h2oai/awesome-h2o) ⭐ 394 | 🐛 1 | 📅 2023-05-18 – H2O Machine Learning
+* [awesome-h2o](https://github.com/h2oai/awesome-h2o) ⭐ 394 | 🐛 2 | 📅 2023-05-18 – H2O Machine Learning
 * [awesome-foss-apps](https://github.com/DataDaoDe/awesome-foss-apps) ⭐ 393 | 🐛 9 | 📅 2024-08-07 – Production grade free and open source software
 * [awesome-xmpp](https://github.com/bluszcz/awesome-xmpp) ⭐ 393 | 🐛 12 | 📅 2025-08-01 – Curated list of awesome XMPP protocol resources.
 * [awesome-redux](https://github.com/brillout/awesome-redux) ⭐ 391 | 🐛 3 | 📅 2018-12-20 by @brillout
 * [awesome-newsletters](https://github.com/webpro/awesome-newsletters) ⚠️ Archived by @webpro – The best (weekly) newsletters
-* [awesome-testing-tools](https://github.com/ZoranPandovski/awesome-testing-tools) ⭐ 386 | 🐛 101 | 🌐 CSS | 📅 2026-10-21 – Software testing tools for automation, accessibility, performance, APIs, and security.
+* [awesome-testing-tools](https://github.com/ZoranPandovski/awesome-testing-tools) ⭐ 388 | 🐛 103 | 🌐 CSS | 📅 2026-10-21 – Software testing tools for automation, accessibility, performance, APIs, and security.
   * <https://awesometesting.tools/>
 * [awesome-digitalocean](https://github.com/jonleibowitz/awesome-digitalocean) ⭐ 384 | 🐛 3 | 📅 2021-04-30
 * [awesome-pdm](https://github.com/pdm-project/awesome-pdm) ⭐ 384 | 🐛 2 | 📅 2025-05-23 – [PDM](https://pdm.fming.dev/) Python package manager.
@@ -1413,7 +1413,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-web-monetization](https://github.com/thomasbnt/awesome-web-monetization) ⭐ 360 | 🐛 0 | 📅 2026-10-19 – A free open web standard service that allows you to send money directly in your browser.
   * <https://awesomewebmonetization.netlify.app>
 * [awesome-babylonjs](https://github.com/Symbitic/awesome-babylonjs) ⭐ 359 | 🐛 0 | 📅 2026-10-08 – Game engine for cross-platform web and native game development.
-* [awesome-ava](https://github.com/avajs/awesome-ava) ⭐ 358 | 🐛 1 | 📅 2022-09-12 – [AVA](https://github.com/avajs/ava) ⭐ 20,822 | 🐛 63 | 🌐 JavaScript | 📅 2026-11-28 JavaScript test runner.
+* [awesome-ava](https://github.com/avajs/awesome-ava) ⭐ 358 | 🐛 1 | 📅 2022-09-12 – [AVA](https://github.com/avajs/ava) ⭐ 20,821 | 🐛 59 | 🌐 JavaScript | 📅 2026-11-29 JavaScript test runner.
 * [awesome-observables](https://github.com/sindresorhus/awesome-observables) ⭐ 353 | 🐛 0 | 📅 2021-10-13 – Reactive programming with observables, collections that arrive over time.
 * [awesome-spanish-nlp](https://github.com/dav009/awesome-spanish-nlp) ⭐ 352 | 🐛 8 | 📅 2024-01-09 – Linguistic Resources for doing NLP & CL on Spanish
 * [awesome-bulma](https://github.com/aldi/awesome-bulma) ⭐ 350 | 🐛 0 | 📅 2026-10-25 – [Bulma](https://bulma.io/) CSS framework.
@@ -1430,19 +1430,19 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-tech-conferences](https://github.com/trstringer/awesome-tech-conferences) ⭐ 327 | 🐛 15 | 📅 2020-06-08 – Upcoming technical conferences.
 * [awesome-computercraft](https://github.com/tomodachi94/awesome-computercraft) ⭐ 326 | 🐛 4 | 🌐 Just | 📅 2026-11-01 – Minecraft mod that adds programmable computers.
 * [awesome-heroku](https://github.com/ianstormtaylor/awesome-heroku) ⭐ 320 | 🐛 1 | 📅 2021-07-06
-* [awesome-hackathon](https://github.com/dribdat/awesome-hackathon) ⭐ 317 | 🐛 10 | 📅 2026-10-08 – Platforms, tools, and guides for hackathon organizers.
+* [awesome-hackathon](https://github.com/dribdat/awesome-hackathon) ⭐ 318 | 🐛 10 | 📅 2026-10-08 – Platforms, tools, and guides for hackathon organizers.
   * <https://open-awesome.com/awesome/hackathon>
 * [awesome-cosmopolitan](https://github.com/shmup/awesome-cosmopolitan) ⭐ 316 | 🐛 1 | 📅 2025-12-28 – [Cosmopilitan libc](https://justine.lol/cosmopolitan/), makes C a build-once run-anywhere language.
 * [awesome-plan9](https://github.com/henesy/awesome-plan9) ⭐ 316 | 🐛 2 | 📅 2025-10-21
 * [awesome-symfony-education](https://github.com/pehapkari/awesome-symfony-education) ⭐ 316 | 🐛 1 | 📅 2020-10-08
-* [awesome-vlc](https://github.com/mfkl/awesome-vlc) ⭐ 315 | 🐛 0 | 📅 2026-11-12 – [VideoLAN VLC](https://www.videolan.org/) multimedia player and framework.
+* [awesome-vlc](https://github.com/mfkl/awesome-vlc) ⭐ 316 | 🐛 0 | 📅 2026-11-12 – [VideoLAN VLC](https://www.videolan.org/) multimedia player and framework.
 * [awesome-radio](https://github.com/kyleterry/awesome-radio) ⭐ 314 | 🐛 5 | 📅 2019-09-23 – Radio and citizens band (CB) radio resources.
 * [awesome-pharo](https://github.com/pharo-open-documentation/awesome-pharo) ⭐ 312 | 🐛 11 | 📅 2026-03-11 – [Pharo](https://pharo.org/) Smalltalk
 * [awesome-ynab](https://github.com/scottrobertson/awesome-ynab) ⭐ 311 | 🐛 0 | 📅 2026-08-28 – [You Need A Budget](https://www.youneedabudget.com/)
 * [awesome-aurelia](https://github.com/aurelia-contrib/awesome-aurelia) ⭐ 309 | 🐛 0 | 📅 2022-08-18 – [Aurelia](https://aurelia.io/) JavaScript framework
 * [awesome-cordova](https://github.com/busterc/awesome-cordova) ⭐ 309 | 🐛 0 | 🌐 Ruby | 📅 2019-10-25 *Apache Cordova / PhoneGap*
+* [awesome-complexity](https://github.com/sellisd/awesome-complexity) ⭐ 306 | 🐛 1 | 📅 2026-11-08 – The scientific field studying systems with multiple interacting parts and emergent properties.
 * [awesome-rxjava](https://github.com/eleventigers/awesome-rxjava) ⭐ 306 | 🐛 1 | 📅 2019-01-09 – RxJava, reactive programming library
-* [awesome-complexity](https://github.com/sellisd/awesome-complexity) ⭐ 305 | 🐛 1 | 📅 2026-11-08 – The scientific field studying systems with multiple interacting parts and emergent properties.
 * [awesome-vue-graphql](https://github.com/hasura/awesome-vue-graphql) ⭐ 303 | 🐛 1 | 📅 2019-11-11 – GraphQL + Vue.js
 * [awesome-text-editing](https://github.com/dok/awesome-text-editing) ⭐ 302 | 🐛 2 | 📅 2022-06-25 – Text editing resources and libraries for the web
 * [awesome-nosql-guides](https://github.com/erictleung/awesome-nosql-guides) ⭐ 300 | 🐛 10 | 📅 2022-03-29 – NoSQL databases
@@ -1462,15 +1462,15 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-retrospectives](https://github.com/josephearl/awesome-retrospectives) ⭐ 280 | 🐛 4 | 📅 2026-10-19 – Facilitating and learning about retrospectives.
 * [awesome-actionscript3](https://github.com/robinrodricks/awesome-actionscript3) ⭐ 278 | 🐛 2 | 📅 2022-11-12 – Resources for the ActionScript 3 programming language and Adobe AIR.
 * [awesome-audiovisual](https://github.com/stingalleman/awesome-audiovisual) ⭐ 277 | 🐛 10 | 📅 2026-07-21
-* [awesome-calculators](https://github.com/xxczaki/awesome-calculators) ⭐ 277 | 🐛 146 | 📅 2026-03-21
+* [awesome-calculators](https://github.com/xxczaki/awesome-calculators) ⭐ 277 | 🐛 148 | 📅 2026-03-21
 * [awesome-safety-tools](https://github.com/roostorg/awesome-safety-tools) ⭐ 274 | 🐛 9 | 📅 2026-11-18 – Open-source tools for online trust and safety, content moderation, and abuse detection.
 * [awesome-material-ui](https://github.com/nadunindunil/awesome-material-ui) ⭐ 272 | 🐛 1 | 📅 2024-08-28 – [Material-UI](https://material-ui.com/) components, tools, and learning resources.
 * [awesome-doctrine](https://github.com/biberlabs/awesome-doctrine) ⭐ 268 | 🐛 0 | 📅 2020-06-23 – Doctrine ORM libraries and resources.
 * [awesome-gdpr](https://github.com/oppoverbakke/awesome-gdpr) ⭐ 266 | 🐛 22 | 📅 2026-11-13 – Regulation on data protection and privacy for all individuals within EU.
-* [awesome-smithy](https://github.com/smithy-lang/awesome-smithy) ⭐ 264 | 🐛 2 | 📅 2026-09-16 – Build-tools, code-generators, examples, and other resources related to the [Smithy IDL](https://smithy.io/).
+* [awesome-smithy](https://github.com/smithy-lang/awesome-smithy) ⭐ 265 | 🐛 2 | 📅 2026-09-16 – Build-tools, code-generators, examples, and other resources related to the [Smithy IDL](https://smithy.io/).
 * [awesome-helix](https://github.com/npupko/awesome-helix) ⭐ 263 | 🐛 4 | 📅 2026-09-18 – Resources, plugins, themes, and tools for the Helix text editor.
 * [awesome-twitter-tools](https://github.com/hridaydutta123/awesome-twitter-tools) ⭐ 263 | 🐛 5 | 📅 2026-11-26 – Twitter research: tools, libraries, papers, browser extensions, datasets, and public lists.
-* [awesome-chip-8](https://github.com/tobiasvl/awesome-chip-8) ⭐ 258 | 🐛 4 | 📅 2022-12-26 – Virtual computer game machine from the 70s.
+* [awesome-chip-8](https://github.com/tobiasvl/awesome-chip-8) ⭐ 259 | 🐛 4 | 📅 2022-12-26 – Virtual computer game machine from the 70s.
   * <https://chip-8.github.io/links/>
 * [awesome-inertiajs](https://github.com/innocenzi/awesome-inertiajs) ⭐ 255 | 🐛 1 | 📅 2026-06-14 – [Inertia.js](https://inertiajs.com), for building single-page apps without an API.
 * [awesome-food](https://github.com/jzarca01/awesome-food) ⭐ 254 | 🐛 8 | 📅 2026-11-28 – Food related software projects
@@ -1480,7 +1480,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-javascript-grids](https://github.com/statico/awesome-javascript-grids) ⭐ 251 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-20 – JavaScript data grid and spreadsheet libraries.
   * <https://jsgrids.statico.io>
 * [awesome-legacy-code](https://github.com/legacycoderocks/awesome-legacy-code) ⭐ 250 | 🐛 1 | 📅 2025-05-17 – Legacy systems with publicly available source code
-* [awesome-common-lisp-learning](https://github.com/GustavBertram/awesome-common-lisp-learning) ⭐ 248 | 🐛 1 | 📅 2023-10-04
+* [awesome-common-lisp-learning](https://github.com/GustavBertram/awesome-common-lisp-learning) ⭐ 249 | 🐛 1 | 📅 2023-10-04
 * [awesome-standards](https://github.com/donbarbos/awesome-standards) ⭐ 247 | 🐛 4 | 📅 2026-07-18 – Proposals and standards that define and enhance software, languages, and related technologies.
   * <https://donbarbos.github.io/awesome-standards/>
 * [awesome-golem](https://github.com/golemfactory/awesome-golem) ⭐ 246 | 🐛 3 | 📅 2024-01-16 – Open source peer-to-peer marketplace for computing resources.
@@ -1502,27 +1502,27 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-wp-cli](https://github.com/schlessera/awesome-wp-cli) ⭐ 221 | 🐛 2 | 📅 2023-08-07 – [WP-CLI](https://wp-cli.org), the command-line interface for WordPress.
 * [awesome-opentofu](https://github.com/virtualroot/awesome-opentofu) ⭐ 220 | 🐛 3 | 🌐 SCSS | 📅 2026-11-23 – Open-source infrastructure as code tool.
   * <https://awesome-opentofu.com>
-* [awesome-edtech-tools](https://github.com/hkalant/awesome-edtech-tools) ⭐ 219 | 🐛 44 | 📅 2025-09-02 – Tools and resources for educators and virtual teachers.
+* [awesome-edtech-tools](https://github.com/hkalant/awesome-edtech-tools) ⭐ 219 | 🐛 45 | 📅 2025-09-02 – Tools and resources for educators and virtual teachers.
 * [awesome-motion-planning](https://github.com/AGV-IIT-KGP/awesome-motion-planning) ⭐ 219 | 🐛 4 | 📅 2024-05-12 – Papers, books and tools for motion planning.
 * [awesome-blackhat-arsenal](https://github.com/elbraino/awesome-blackhat-arsenal) ⭐ 218 | 🐛 2 | 🌐 Python | 📅 2026-09-21 – Cybersecurity tools showcased at Black Hat Arsenal events.
   * <https://elbraino.github.io/awesome-blackhat-arsenal/>
 * [awesome-creative-tech-events](https://github.com/danvoyce/awesome-creative-tech-events) ⭐ 217 | 🐛 11 | 📅 2023-02-03 – Creative technology events around the world.
 * [awesome-kafka](https://github.com/monksy/awesome-kafka) ⭐ 217 | 🐛 4 | 📅 2026-10-12 – [Apache Kafka](http://kafka.apache.org/)
 * [awesome-celery](https://github.com/svfat/awesome-celery) ⭐ 216 | 🐛 1 | 📅 2026-10-27 – [Celery](https://docs.celeryq.dev/) task queue.
-* [awesome-algorand](https://github.com/awesome-algorand/awesome-algorand) ⭐ 215 | 🐛 6 | 🌐 Python | 📅 2026-10-15 – An open-source, proof of stake Blockchain and smart contract computing platform.
+* [awesome-algorand](https://github.com/awesome-algorand/awesome-algorand) ⭐ 215 | 🐛 7 | 🌐 Python | 📅 2026-10-15 – An open-source, proof of stake Blockchain and smart contract computing platform.
   * <https://awesomealgo.com>
 * [awesome-django-cms](https://github.com/mishbahr/awesome-django-cms) ⚠️ Archived – django CMS add-ons.
 * [Awesome-Vision-Pro](https://github.com/jtmuller5/Awesome-Vision-Pro) ⭐ 215 | 🐛 3 | 📅 2026-09-10
 * [awesome-homematic](https://github.com/homematic-community/awesome-homematic) ⭐ 213 | 🐛 0 | 📅 2026-10-27 – [HomeMatic](https://www.homematic.com/) home automation
 * [awesome-matrix](https://github.com/jryans/awesome-matrix) ⭐ 212 | 🐛 1 | 📅 2026-10-23 by @jryans – [matrix.org](https://matrix.org/) ecosystem.
-* [awesome-ember](https://github.com/ember-community-russia/awesome-ember) ⭐ 208 | 🐛 4 | 📅 2024-07-30 by @ember-community-russia – [Ember.js](https://emberjs.com/) JavaScript framework
+* [awesome-ember](https://github.com/ember-community-russia/awesome-ember) ⭐ 209 | 🐛 4 | 📅 2024-07-30 by @ember-community-russia – [Ember.js](https://emberjs.com/) JavaScript framework
 * [awesome-dev-discord](https://github.com/ljosberinn/awesome-dev-discord) ⭐ 207 | 🐛 1 | 📅 2025-09-15 – Official, development-related Discord servers.
   * <https://dev-discords.now.sh/>
 * [awesome-vanilla-js](https://github.com/davidhund/awesome-vanilla-js) ⭐ 206 | 🐛 5 | 📅 2021-03-23 – Plain—‘Vanilla’—JavaScript
 * [awesome-blockchain](https://github.com/coderplex-org/awesome-blockchain) ⭐ 205 | 🐛 4 | 📅 2020-10-20 by @coderplex-org – Blockchain, Bitcoin and Ethereum related resources
 * [awesome-choo](https://github.com/choojs/awesome-choo) ⭐ 203 | 🐛 3 | 📅 2019-12-19 – [choo](https://choo.io/) web framework
 * [AwesomeTwitterAccounts](https://github.com/yask123/AwesomeTwitterAccounts) ⭐ 203 | 🐛 3 | 📅 2018-04-23 – Twitter accounts, organised by programming communities.
-* [awesome-building-blocks-for-web-apps](https://github.com/componently-com/awesome-building-blocks-for-web-apps) ⭐ 202 | 🐛 3 | 📅 2025-07-29 – Standalone features (services, components, libraries) to be integrated into web applications.
+* [awesome-building-blocks-for-web-apps](https://github.com/componently-com/awesome-building-blocks-for-web-apps) ⭐ 202 | 🐛 4 | 📅 2025-07-29 – Standalone features (services, components, libraries) to be integrated into web applications.
   * <https://www.componently.com/>
 * [awesome-biological-image-analysis](https://github.com/hallvaaw/awesome-biological-image-analysis) ⭐ 201 | 🐛 2 | 📅 2026-09-01 – Image analysis in biology.
 * [awesome-lesscode](https://github.com/dream2023/awesome-lesscode) ⭐ 201 | 🐛 1 | 📅 2026-05-12 *In Chinese* – Low code / no code projects
@@ -1560,7 +1560,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-librehosters](https://github.com/libresh/awesome-librehosters) ⭐ 168 | 🐛 10 | 📅 2026-10-09 – Nice hosting providers
 * [awesome-ads](https://github.com/cenoura/awesome-ads) ⭐ 167 | 🐛 7 | 📅 2023-05-20 – Advertising content, resources, and libraries.
 * [awesome-connectivity-info](https://github.com/stevesong/awesome-connectivity-info) ⭐ 166 | 🐛 1 | 📅 2026-11-05 – Connectivity indexes and reports to help you better under who has access to communication infrastructure and on what terms.
-* [awesome-mac](https://github.com/xyNNN/awesome-mac) ⭐ 166 | 🐛 1 | 📅 2026-11-27 by @xyNNN – macOS tools, applications and games.
+* [awesome-mac](https://github.com/xyNNN/awesome-mac) ⭐ 166 | 🐛 2 | 📅 2026-11-27 by @xyNNN – macOS tools, applications and games.
 * [awesome-dtrace](https://github.com/xen0l/awesome-dtrace) ⭐ 165 | 🐛 0 | 🌐 Makefile | 📅 2017-07-21 – DTrace books, articles, videos, tools and resources.
   * <https://awesome-dtrace.com>
 * [Awesome-Embodied-AI-Safety](https://github.com/x-zheng16/Awesome-Embodied-AI-Safety) ⭐ 165 | 🐛 5 | 🌐 Python | 📅 2026-11-23 – Survey of papers about safety in embodied AI.
@@ -1568,9 +1568,9 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-aoip](https://github.com/Mo-way/awesome-aoip) ⭐ 164 | 🐛 2 | 📅 2026-10-02 – Reliably transmit uncompressed, low-latency audio over an IP (layer 3) network.
 * [awesome-splunk](https://github.com/sduff/awesome-splunk) ⭐ 164 | 🐛 1 | 📅 2020-09-11
 * [awesome-computational-biology](https://github.com/inoue0426/awesome-computational-biology) ⭐ 162 | 🐛 0 | 🌐 Python | 📅 2026-11-23 – Computational biology tools and learning resources.
-* [awesome-drug-discovery](https://github.com/yboulaamane/awesome-drug-discovery) ⭐ 161 | 🐛 5 | 📅 2026-11-24 – Computational tools, datasets, and methods for drug discovery.
+* [awesome-drug-discovery](https://github.com/yboulaamane/awesome-drug-discovery) ⭐ 162 | 🐛 5 | 📅 2026-11-29 – Computational tools, datasets, and methods for drug discovery.
 * [awesome-vim](https://github.com/matteocrippa/awesome-vim) ⚠️ Archived by @matteocrippa
-* [awesome-ccxt](https://github.com/suenot/awesome-ccxt) ⭐ 160 | 🐛 5 | 📅 2026-08-17 – [CryptoCurrency eXchange Trading Library](https://github.com/ccxt/ccxt) ⭐ 45,024 | 🐛 820 | 🌐 Python | 📅 2026-11-27
+* [awesome-ccxt](https://github.com/suenot/awesome-ccxt) ⭐ 160 | 🐛 5 | 📅 2026-08-17 – [CryptoCurrency eXchange Trading Library](https://github.com/ccxt/ccxt) ⭐ 45,035 | 🐛 828 | 🌐 Python | 📅 2026-11-27
 * [awesome-europe](https://github.com/GeiserX/awesome-europe) ⭐ 158 | 🐛 1 | 🌐 Python | 📅 2026-11-24 – Open source software for European institutions, regulations, standards, and cross-border infrastructure.
   * <https://geiserx.github.io/awesome-europe/>
 * [awesome-pest](https://github.com/pest-parser/awesome-pest) ⭐ 158 | 🐛 0 | 📅 2026-08-08 – [pest](https://pest.rs) parser generator for Rust.
@@ -1589,12 +1589,12 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-delphi](https://github.com/Fr0sT-Brutal/awesome-delphi) ⚠️ Archived – Resources for the Delphi programming language.
 * [Awesome-Cross-Platform-Apps](https://github.com/Juude/Awesome-Cross-Platform-Apps) ⭐ 146 | 🐛 1 | 📅 2018-06-13 – Solutions for building cross-platform apps.
 * [Awesome-Harness-Self-Improvement](https://github.com/leezythu/Awesome-Harness-Self-Improvement) ⭐ 146 | 🐛 2 | 📅 2026-10-23 *In English and Chinese* – Recursive self-improvement of LLM agents.
-* [awesome-vibe-coding](https://github.com/taskade/awesome-vibe-coding) ⭐ 146 | 🐛 38 | 📅 2026-11-19 by @taskade
+* [awesome-vibe-coding](https://github.com/taskade/awesome-vibe-coding) ⭐ 146 | 🐛 42 | 📅 2026-11-19 by @taskade
 * [awesome-vorpal](https://github.com/vorpaljs/awesome-vorpal) ⭐ 146 | 🐛 5 | 📅 2020-06-24 – [Vorpal](http://vorpal.js.org/) Node.js interactive CLI framework
 * [awesome-chef](https://github.com/obazoud/awesome-chef) ⭐ 145 | 🐛 1 | 📅 2016-04-13 – Cookbooks, handlers, add-ons and other resources for Chef, a configuration management tool.
 * [awesome-mastodon](https://github.com/hueyy/awesome-mastodon) ⭐ 144 | 🐛 6 | 📅 2024-10-03 by @hueyy – [Mastodon](https://joinmastodon.org/) social media platform.
+* [awesome-tor](https://github.com/Polycarbohydrate/awesome-tor) ⭐ 144 | 🐛 1 | 📅 2026-11-30 – A free overlay network for enabling anonymous communication.
 * [awesome-developer-blogs](https://github.com/endymion1818/awesome-developer-blogs) ⭐ 143 | 🐛 5 | 📅 2026-07-02
-* [awesome-tor](https://github.com/Polycarbohydrate/awesome-tor) ⭐ 143 | 🐛 1 | 📅 2026-11-29 – A free overlay network for enabling anonymous communication.
 * [awesome-computational-geometry](https://github.com/atkirtland/awesome-computational-geometry) ⭐ 140 | 🐛 0 | 📅 2026-09-19 – Computational approaches for problems in geometry.
 * [awesome-reflex](https://github.com/reflex-dev/awesome-reflex) ⭐ 140 | 🐛 3 | 📅 2025-04-21 – [Reflex](https://reflex.dev), a Python web framework for building frontends and backends.
 * [awesome-authentication](https://github.com/gitcommitshow/awesome-authentication) ⭐ 139 | 🐛 0 | 📅 2020-08-10
@@ -1611,13 +1611,13 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
   * <https://gophers-latam.github.io/>
 * [awesome-javascript-books](https://github.com/heatroom/awesome-javascript-books) ⭐ 130 | 🐛 1 | 📅 2018-10-13 – Online and free books about the JavaScript programming language.
 * [awesome-xcode-plugin](https://github.com/aashishtamsya/awesome-xcode-scripts) ⭐ 130 | 🐛 1 | 🌐 Shell | 📅 2017-10-20 – XCode IDE scripts
-* [awesome-ai-eval](https://github.com/Vvkmnn/awesome-ai-eval) ⭐ 128 | 🐛 28 | 📅 2026-11-01 – Evaluation tools and benchmarks for language models, RAG pipelines, and AI agents.
-* [awesome-llm-token-optimization](https://github.com/pleasedodisturb/awesome-llm-token-optimization) ⭐ 127 | 🐛 10 | 🌐 Shell | 📅 2026-11-22 – Tools, papers, and techniques for reducing LLM token costs and improving inference efficiency.
-* [awesome-python-rs](https://github.com/ritwiktiwari/awesome-python-rs) ⭐ 127 | 🐛 3 | 📅 2026-10-12 – Python tools, libraries, and frameworks powered by Rust.
+* [awesome-ai-eval](https://github.com/Vvkmnn/awesome-ai-eval) ⭐ 129 | 🐛 30 | 📅 2026-11-01 – Evaluation tools and benchmarks for language models, RAG pipelines, and AI agents.
+* [awesome-python-rs](https://github.com/ritwiktiwari/awesome-python-rs) ⭐ 128 | 🐛 3 | 📅 2026-10-12 – Python tools, libraries, and frameworks powered by Rust.
+* [awesome-llm-token-optimization](https://github.com/pleasedodisturb/awesome-llm-token-optimization) ⭐ 127 | 🐛 11 | 🌐 Shell | 📅 2026-11-29 – Tools, papers, and techniques for reducing LLM token costs and improving inference efficiency.
 * [awesome-frc](https://github.com/andrewda/awesome-frc) ⭐ 126 | 🐛 1 | 📅 2026-09-22 – First Robotics Competition
 * [awesome-swift-and-tutorial-resources](https://github.com/MaxChen/awesome-swift-and-tutorial-resources) ⚠️ Archived – Resources for the Swift programming language.
+* [awesome-kustomize](https://github.com/DevOpsHiveHQ/awesome-kustomize) ⭐ 125 | 🐛 2 | 📅 2026-04-07 – Kubernetes native declarative configuration management tool.
 * [awesome-n8n-templates](https://github.com/ScraperNode/awesome-n8n-templates) ⭐ 125 | 🐛 10 | 🌐 Astro | 📅 2026-10-24 – [n8n](https://n8n.io/) workflow templates.
-* [awesome-kustomize](https://github.com/DevOpsHiveHQ/awesome-kustomize) ⭐ 124 | 🐛 2 | 📅 2026-04-07 – Kubernetes native declarative configuration management tool.
 * [awesome-stacks-chain](https://github.com/friedger/awesome-stacks-chain) ⭐ 124 | 🐛 4 | 📅 2025-12-19 – A smart contract platform secured by Bitcoin.
 * [awesome-audit-algorithms](https://github.com/erwanlemerrer/awesome-audit-algorithms) ⭐ 123 | 🐛 0 | 📅 2026-06-17 – Algorithmic audits of algorithms.
 * [awesome-coldfusion](https://github.com/seancoyne/awesome-coldfusion) ⭐ 123 | 🐛 4 | 📅 2021-12-29
@@ -1625,14 +1625,14 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-engineering-ladders](https://github.com/posquit0/awesome-engineering-ladders) ⭐ 122 | 🐛 1 | 📅 2022-03-21
 * [awesome-blockchain](https://github.com/hitripod/awesome-blockchain) ⭐ 120 | 🐛 6 | 📅 2023-03-31 by @hitripod
 * [awesome-sharepoint](https://github.com/BSUG/awesome-sharepoint) ⭐ 119 | 🐛 1 | 📅 2016-11-12 by @BSUG
-* [awesome-agentic-engineering](https://github.com/jordimas/awesome-agentic-engineering) ⭐ 118 | 🐛 14 | 📅 2026-06-27 by @jordimas – Practices and tools for software development with AI agents.
-* [awesome-ai-tools](https://github.com/aliammari1/awesome-ai-tools) ⭐ 118 | 🐛 143 | 🌐 TypeScript | 📅 2026-11-08 – AI applications, developer tools, and APIs.
+* [awesome-agentic-engineering](https://github.com/jordimas/awesome-agentic-engineering) ⭐ 118 | 🐛 15 | 📅 2026-06-27 by @jordimas – Practices and tools for software development with AI agents.
+* [awesome-ai-tools](https://github.com/aliammari1/awesome-ai-tools) ⭐ 118 | 🐛 149 | 🌐 TypeScript | 📅 2026-11-08 – AI applications, developer tools, and APIs.
 * [awesome-rethinkdb](https://github.com/joshwiens/awesome-rethinkdb) ⭐ 118 | 🐛 2 | 📅 2016-05-09 – [RethinkDB](https://rethinkdb.com/) realtime database
 * [awesome-zeronet](https://github.com/zolagonano/awesome-zeronet) ⭐ 116 | 🐛 0 | 📅 2025-03-06 – A decentralized web-like network of peer-to-peer users.
 * [awesome-actions-on-google](https://github.com/ravirupareliya/awesome-actions-on-google) ⭐ 115 | 🐛 2 | 📅 2020-10-31 – Developer platform for Google Assistant.
 * [awesome-ethereum](https://github.com/lampGit/awesome-ethereum) ⭐ 115 | 🐛 10 | 📅 2023-01-28 by @lampGit
 * [awesome-wordpress](https://github.com/dropndot/awesome-wordpress) ⭐ 113 | 🐛 3 | 📅 2019-10-09 by @dropndot
-* [awesome-agentos](https://github.com/Egv2/awesome-agentos) ⭐ 111 | 🐛 24 | 📅 2026-09-30 – Open-source frameworks and tools for agent orchestration, automation, and infrastructure.
+* [awesome-agentos](https://github.com/Egv2/awesome-agentos) ⭐ 112 | 🐛 25 | 📅 2026-09-30 – Open-source frameworks and tools for agent orchestration, automation, and infrastructure.
 * [awesome-big-o](https://github.com/okulbilisim/awesome-big-o) ⭐ 110 | 🐛 1 | 📅 2021-07-24
 * [awesome-ibmcloud](https://github.com/victorshinya/awesome-ibmcloud) ⭐ 110 | 🐛 1 | 🌐 HTML | 📅 2021-07-05 – IBM Cloud
 * [awesome-knockout](https://github.com/oleksbard/awesome-knockout) ⭐ 109 | 🐛 8 | 📅 2018-01-09 – Plugins for Knockout MVVM framework.
@@ -1652,7 +1652,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-roblox](https://github.com/awesome-roblox/awesome-roblox) ⭐ 102 | 🐛 0 | 📅 2026-11-27 – Immersive platform for hosting millions of diverse experiences.
 * [AwesomeRubyist/awesome\_reading\_list](https://github.com/AwesomeRubyist/awesome_reading_list) ⭐ 102 | 🐛 0 | 📅 2018-03-29 – Books about Ruby and Rails.
 * [awesome-libra](https://github.com/learndapp/awesome-libra) ⭐ 101 | 🐛 0 | 📅 2020-06-22 by @learndapp – [Libra](https://libra.org/) cryptocurrency by Facebook
-* [awesome-backstage](https://github.com/shano/awesome-backstage) ⭐ 100 | 🐛 0 | 📅 2026-10-27 – [Backstage](https://backstage.io/), an open-source platform for building Internal Developer Portals.
+* [awesome-backstage](https://github.com/shano/awesome-backstage) ⭐ 100 | 🐛 1 | 📅 2026-10-27 – [Backstage](https://backstage.io/), an open-source platform for building Internal Developer Portals.
 * [awesome-browserify](https://github.com/browserify/awesome-browserify) ⭐ 99 | 🐛 0 | 📅 2017-01-04 – [Browserify](http://browserify.org/)
 * [awesome-cytodata](https://github.com/cytodata/awesome-cytodata) ⭐ 99 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-12 – Image-based profiling resources for computational biology.
 * [awesome-dojo](https://github.com/petk/awesome-dojo) ⭐ 99 | 🐛 0 | 📅 2026-10-26 – Dojo JavaScript Toolkit resources and libraries.
@@ -1664,11 +1664,11 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-datasets](https://github.com/viisar/awesome-datasets) ⭐ 97 | 🐛 1 | 📅 2016-10-13 – Datasets for papers/experiments/validation.
 * [awesome-drupal](https://github.com/nirgn975/awesome-drupal) ⭐ 97 | 🐛 1 | 📅 2022-10-09 by @nirgn975
 * [awesome-android-awesomeness](https://github.com/yongjhih/awesome-android-awesomeness) ⭐ 96 | 🐛 0 | 📅 2018-06-06
-* [awesome-free-byok-models](https://github.com/velo4705/awesome-free-byok-models) ⭐ 93 | 🐛 0 | 🌐 Python | 📅 2026-11-29 – Language models and API providers with free inference tiers.
+* [awesome-free-byok-models](https://github.com/velo4705/awesome-free-byok-models) ⭐ 95 | 🐛 0 | 🌐 Python | 📅 2026-11-30 – Language models and API providers with free inference tiers.
+* [awesome-agile-essentials](https://github.com/SaadAAkash/awesome-agile-essentials) ⭐ 93 | 🐛 0 | 📅 2022-02-08 – Agile Software Development
 * [awesome-prometheus](https://github.com/roaldnefs/awesome-prometheus) ⭐ 93 | 🐛 4 | 📅 2024-07-30 – [Prometheus](https://prometheus.io/)
-* [awesome-agile-essentials](https://github.com/SaadAAkash/awesome-agile-essentials) ⭐ 92 | 🐛 0 | 📅 2022-02-08 – Agile Software Development
 * [awesome-engineer-onboarding](https://github.com/posquit0/awesome-engineer-onboarding) ⭐ 92 | 🐛 1 | 📅 2021-07-19
-* [awesome-medical-imaging-agents](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents) ⭐ 92 | 🐛 0 | 🌐 Python | 📅 2026-11-28 – Research, tools, datasets, and benchmarks for AI agents in medical imaging.
+* [awesome-medical-imaging-agents](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents) ⭐ 92 | 🐛 0 | 🌐 Python | 📅 2026-11-29 – Research, tools, datasets, and benchmarks for AI agents in medical imaging.
 * [awesome-node-esm](https://github.com/v1rtl/awesome-node-esm) ⚠️ Archived – ES modules for Node.js
 * [awesome-wicket](https://github.com/PhantomYdn/awesome-wicket) ⭐ 91 | 🐛 0 | 📅 2020-08-16 – [Apache Wicket](http://wicket.apache.org/) Java web framework
 * [awesome-rclone](https://github.com/awesome-rclone/awesome-rclone) ⭐ 88 | 🐛 2 | 🌐 Python | 📅 2026-11-19 – [Rclone](https://rclone.org/), the “Swiss army knife of cloud storage”.
@@ -1682,7 +1682,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
   * <https://blueprints.at/awesome-atproto>
 * [awesome-vhdl](https://github.com/VHDL/awesome-vhdl) ⚠️ Archived – VHDL hardware description language
 * [awesome-sitecore](https://github.com/MartinMiles/awesome-sitecore) ⭐ 84 | 🐛 5 | 📅 2025-09-26 – .NET digital marketing platform that combines CMS with tools for managing multiple websites.
-* [awesome-embedded-security](https://github.com/hexsecs/awesome-embedded-security) ⭐ 83 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-28
+* [awesome-embedded-security](https://github.com/hexsecs/awesome-embedded-security) ⭐ 83 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-29
 * [AwesomeInterpreter](https://github.com/BaseMax/AwesomeInterpreter) ⭐ 83 | 🐛 0 | 📅 2026-05-04 – Open-source code interpreters on GitHub.
 * [awesome-uno-platform](https://github.com/MartinZikmund/awesome-uno-platform) ⭐ 81 | 🐛 1 | 📅 2026-11-20 – [Uno Platform](https://platform.uno/), an open-source .NET UI platform for building cross-platform apps.
 * [awesome-11ty-buildawesome](https://github.com/buildawesome-one/awesome-11ty-buildawesome) ⭐ 80 | 🐛 1 | 📅 2026-09-03 – [Eleventy (11ty)](https://www.11ty.dev/) static site generator.
@@ -1696,7 +1696,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-modern-twitter-api](https://github.com/andypiper/awesome-modern-twitter-api) ⚠️ Archived – Modern (post-v1.1) Twitter API.
 * [awesome-typescript](https://github.com/ellerbrock/awesome-typescript) ⭐ 77 | 🐛 5 | 📅 2024-06-07 by @ellerbrock – Resources for the TypeScript programming language.
   * <https://ellerbrock.github.io/awesome-typescript>
-* [awesome-ai-agent-tools](https://github.com/michielhdoteth/awesome-ai-agent-tools) ⭐ 75 | 🐛 46 | 🌐 JavaScript | 📅 2026-11-29 – Skills, MCP servers, workflows, and CLI tools for AI coding assistants.
+* [awesome-ai-agent-tools](https://github.com/michielhdoteth/awesome-ai-agent-tools) ⭐ 76 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-29 – Skills, MCP servers, workflows, and CLI tools for AI coding assistants.
   * <https://awesome-ai-agent-tools.vercel.app>
 * [awesome-open-source-licensing](https://github.com/CodeScoring/awesome-open-source-licensing) ⭐ 75 | 🐛 0 | 📅 2026-10-30 – Open-source licensing tools, articles, courses, and compliance resources.
 * [awesome-netherlands-events](https://github.com/awkward/awesome-netherlands-events) ⭐ 74 | 🐛 1 | 📅 2024-05-11 – Dutch (tech related) events
@@ -1719,7 +1719,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-kr-foss](https://github.com/darjeeling/awesome-kr-foss) ⭐ 63 | 🐛 3 | 📅 2026-03-02 – Korean open source projects.
 * [awesome-mdbootstrap](https://github.com/mdbootstrap/awesome-mdbootstrap) ⭐ 63 | 🐛 0 | 📅 2024-04-11 – [MDBootstrap](https://mdbootstrap.com/) templates, layouts, components, and widgets for building websites.
 * [awesome-solid](https://github.com/kustomzone/awesome-solid) ⭐ 63 | 🐛 1 | 📅 2026-02-09 – [Solid](https://solidproject.org/) (social linked data) project.
-* [awesome-loop-engineering](https://github.com/ChaoYue0307/awesome-loop-engineering) ⭐ 61 | 🐛 10 | 🌐 Python | 📅 2026-11-26 – Resources for designing and operating recurring AI agent workflows.
+* [awesome-loop-engineering](https://github.com/ChaoYue0307/awesome-loop-engineering) ⭐ 62 | 🐛 10 | 🌐 Python | 📅 2026-11-30 – Resources for designing and operating recurring AI agent workflows.
   * <https://chaoyue0307.github.io/awesome-loop-engineering/>
 * [awesome-rust-migrations](https://github.com/kevincouton/awesome-rust-migrations) ⭐ 61 | 🐛 5 | 📅 2026-11-26 – Case studies, tools, research, and guides for migrating existing codebases to Rust.
 * [awesome-vibecoded-apps](https://github.com/levz0r/awesome-vibecoded-apps) ⭐ 61 | 🐛 1 | 🌐 Python | 📅 2026-11-15 – Applications built with AI-assisted coding tools.
@@ -1744,7 +1744,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-sqlite](https://github.com/mindreframer/awesome-sqlite) ⭐ 48 | 🐛 0 | 📅 2017-03-21 by @mindreframer
 * [awesome-arabic](https://github.com/OthmanAba/awesome-arabic) ⭐ 47 | 🐛 3 | 📅 2019-10-20 – Arabic supporting tools, fonts, and development resources.
 * [awesome-lol](https://github.com/danzek/awesome-lol) ⭐ 47 | 🐛 0 | 📅 2026-05-01 – Living off the Land attack techniques, tools, and defensive resources.
-* [awesome-telegram-bots](https://github.com/erkcet/awesome-telegram-bots) ⭐ 46 | 🐛 55 | 📅 2026-09-18
+* [awesome-telegram-bots](https://github.com/erkcet/awesome-telegram-bots) ⭐ 46 | 🐛 54 | 📅 2026-09-18
 * [awesome-cloud-cost-control](https://github.com/Funkmyster/awesome-cloud-cost-control) ⭐ 45 | 🐛 3 | 📅 2023-10-28
 * [awesome-performance-engineering](https://github.com/be-next/awesome-performance-engineering) ⭐ 45 | 🐛 0 | 📅 2026-11-22 – Observability and performance testing tools and resources.
   * <https://idle-ti.me/awesome-performance-engineering/>
@@ -1755,7 +1755,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-product-engineer](https://github.com/marcelkalveram/awesome-product-engineer) ⭐ 42 | 🐛 0 | 📅 2026-07-25 – Resources combining software development with product design and user engagement.
 * [awesome-computer-vision](https://github.com/AGV-IIT-KGP/awesome-computer-vision) ⭐ 41 | 🐛 3 | 📅 2016-08-14 by @AGV-IIT-KGP
 * [awesome-osc](https://github.com/amir-arad/awesome-osc) ⭐ 41 | 🐛 1 | 📅 2025-12-01 – [Open Sound Control](http://opensoundcontrol.org/)
-* [awesome-webassembly](https://github.com/isamorph/awesome-webassembly) ⭐ 41 | 🐛 2 | 📅 2026-11-16
+* [awesome-webassembly](https://github.com/isamorph/awesome-webassembly) ⭐ 41 | 🐛 3 | 📅 2026-11-16
 * [awesome-wordpress](https://github.com/endel/awesome-wordpress) ⭐ 41 | 🐛 1 | 📅 2014-11-14 by @endel
 * [awesome-byoc](https://github.com/nuonco/awesome-byoc) ⭐ 40 | 🐛 0 | 🌐 Astro | 📅 2026-11-17 – Tools and platforms supporting Bring Your Own Cloud deployments.
   * <https://awesomebyoc.com>
@@ -1777,23 +1777,23 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-hacking-training](https://github.com/Smithech/awesome-hacking-training) ⭐ 36 | 🐛 1 | 📅 2026-09-12 – Platforms and resources for practicing cybersecurity skills in legal environments.
 * [awesome-newsletters](https://github.com/mpron/awesome-newsletters) ⭐ 36 | 🐛 4 | 📅 2024-06-13 by @mpron – Developer newsletters
 * [awesome-ChatGPT-with-AI](https://github.com/xirong/Awesome-ChatGPT-with-AI) ⭐ 35 | 🐛 0 | 🌐 Python | 📅 2024-03-20 *In Chinese* – 个人学习 chatGPT 等 AI 大模型过程中收集的资料
-* [awesome-agentic-engineering](https://github.com/fatihkc/awesome-agentic-engineering) ⭐ 34 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-24 by @fatihkc – Building and shipping software by directing AI coding agents across the development lifecycle.
+* [awesome-agentic-engineering](https://github.com/fatihkc/awesome-agentic-engineering) ⭐ 34 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29 by @fatihkc – Building and shipping software by directing AI coding agents across the development lifecycle.
   * <https://awesomeagenticengineering.com>
 * [awesome-space-robotics](https://github.com/AndrejOrsula/awesome-space-robotics) ⭐ 34 | 🐛 1 | 🌐 Python | 📅 2026-10-12 – Hardware, software, datasets, and research for space robotics.
-* [awesome-taglines](https://github.com/miketheman/awesome-taglines) ⭐ 34 | 🐛 0 | 📅 2025-02-14 – Software taglines
 * [awesome-ai-coding-sandboxes](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) ⭐ 33 | 🐛 15 | 🌐 Python | 📅 2026-11-23 – Sandboxes for running AI coding agents' code, ranked by isolation, egress control, and secrets handling.
   * <https://fhiltscher.github.io/awesome-ai-coding-sandboxes/>
 * [awesome-frege](https://github.com/sfischer13/awesome-frege) ⚠️ Archived – [Frege programming language](https://github.com/Frege/frege) ⭐ 3,712 | 🐛 44 | 🌐 Frege | 📅 2026-07-11 resources.
 * [awesome-pdf](https://github.com/OneOffTech/awesome-pdf) ⭐ 33 | 🐛 130 | 📅 2026-07-26 – Libraries, services, and resources for working with PDF files.
   * <https://oneofftech.xyz/blog/awesome-pdf/>
 * [awesome-neon](https://github.com/tyaga001/awesome-neon) ⭐ 31 | 🐛 0 | 📅 2024-07-29 – [Neon](https://neon.tech) Postgres database starters and resources.
-* [awesome-fast-check](https://github.com/dubzzz/awesome-fast-check) ⭐ 30 | 🐛 2 | 📅 2021-12-13 – [fast-check](https://github.com/dubzzz/fast-check/) ⭐ 5,334 | 🐛 57 | 🌐 TypeScript | 📅 2026-11-28 property based testing framework for JavaScript/TypeScript
+* [awesome-fast-check](https://github.com/dubzzz/awesome-fast-check) ⭐ 30 | 🐛 2 | 📅 2021-12-13 – [fast-check](https://github.com/dubzzz/fast-check/) ⭐ 5,336 | 🐛 57 | 🌐 TypeScript | 📅 2026-11-29 property based testing framework for JavaScript/TypeScript
 * [awesome-nativescript](https://github.com/dyazincahya/awesome-nativescript) ⭐ 30 | 🐛 1 | 🌐 HTML | 📅 2026-08-06 – Plugins, templates, tools, and resources for NativeScript mobile development.
 * [awesome-orgs](https://github.com/beansource/awesome-orgs) ⭐ 30 | 🐛 4 | 🌐 JavaScript | 📅 2024-04-09 – GitHub Organizations.
 * [awesome-volt](https://github.com/heri/awesome-volt) ⭐ 30 | 🐛 0 | 🌐 JavaScript | 📅 2024-12-10 – Volt Ruby web framework.
 * [awesome-ast](https://github.com/chadbrewbaker/awesome-ast) ⭐ 29 | 🐛 1 | 📅 2019-02-15 by @chadbrewbaker – Tools for Abstract Syntax Tree processing.
 * [awesome-IoT](https://github.com/dharmeshkakadia/awesome-IoT) ⭐ 29 | 🐛 1 | 📅 2019-12-24 by @dharmeshkakadia – Internet of Things
 * [awesome-position-based-quantum-cryptography](https://github.com/rellaner/awesome-position-based-quantum-cryptography) ⭐ 29 | 🐛 0 | 📅 2026-11-10 – Theory on quantum cryptography that utilizes special relativistic constraints to achieve quantum-security under certain conditions.
+* [awesome-taglines](https://github.com/miketheman/awesome-taglines) ⭐ 29 | 🐛 0 | 📅 2025-02-14 – Software taglines
 * [awesome-twilio](https://github.com/Twilio-org/awesome-twilio) ⚠️ Archived
 * [awesome-dotnet-core-education](https://github.com/mjebrahimi/awesome-dotnet-core-education) ⭐ 28 | 🐛 0 | 📅 2021-02-07
 * [awesome-recommender-system](https://github.com/Geek4IT/awesome-recommender-system) ⭐ 28 | 🐛 1 | 📅 2016-11-11
@@ -1813,6 +1813,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-logging](https://github.com/roundrobin/awesome-logging) ⭐ 23 | 🐛 0 | 📅 2014-11-21 – Logging libraries, tools, and software diagnostics.
 * [awesome-solidity](https://github.com/solidity-developer/awesome-solidity) ⭐ 23 | 🐛 0 | 📅 2026-11-24 – Resources for the Solidity smart contract programming language.
 * [awesome-webvis](https://github.com/rajsite/awesome-webvis) ⚠️ Archived – [WebVI](http://www.webvi.io/) examples made using [LabVIEW](http://www.ni.com/en-us/support/software-technology-preview.html) systems engineering software.
+* [awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science) ⭐ 21 | 🐛 6 | 🌐 Python | 📅 2026-11-29 – AI projects for automating scientific research, from hypothesis generation to paper writing.
 * [awesome-android-release-notes](https://github.com/pedronveloso/awesome-android-release-notes) ⭐ 21 | 🐛 0 | 📅 2017-01-11 – Keep up-to-date with all the things related with Android software development.
 * [awesome-luvit](https://github.com/luvit/awesome-luvit) ⭐ 21 | 🐛 2 | 📅 2018-09-29 – [Luvit](https://luvit.io/), asynchronous I/O for Lua
 * [awesome-masonite](https://github.com/vaibhavmule/awesome-masonite) ⭐ 21 | 🐛 2 | 🌐 JavaScript | 📅 2020-01-13 – [Masonite](https://docs.masoniteproject.com/) Python web framework
@@ -1820,7 +1821,6 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-kotlin-native](https://github.com/bipinvaylu/awesome-kotlin-native) ⚠️ Archived – Kotlin Multiplatform libraries & resources.
 * [awesome-ntnu](https://github.com/michaelmcmillan/awesome-ntnu) ⭐ 20 | 🐛 1 | 🌐 Python | 📅 2017-08-21 – Projects by NTNU students.
 * [awesome-2048-and-beyond](https://github.com/cstrap/awesome-2048-and-beyond) ⭐ 19 | 🐛 1 | 📅 2014-07-18 – 2048 puzzle video games, variants, and related projects.
-* [awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science) ⭐ 19 | 🐛 6 | 🌐 Python | 📅 2026-11-28 – AI projects for automating scientific research, from hypothesis generation to paper writing.
 * [awesome-ai-hardware](https://github.com/ai-hpc/awesome-ai-hardware) ⭐ 19 | 🐛 1 | 📅 2026-06-16 – AI accelerators, edge devices, compilers, runtimes, and benchmarks.
 * [awesome-conservation-tech](https://github.com/anselmbradford/awesome-conservation-tech) ⭐ 19 | 🐛 2 | 📅 2016-02-09 – Intersection of tech and environmental conservation.
 * [awesome-manifestos](https://github.com/imsky/awesome-manifestos) ⭐ 19 | 🐛 0 | 📅 2024-02-21 – Interesting software manifestos and principles
@@ -1831,7 +1831,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-rust-python](https://github.com/rp-libs/awesome-rust-python) ⭐ 18 | 🐛 1 | 📅 2026-03-04 – Python libraries and tools powered by Rust.
 * [awesome-services](https://github.com/indrasantosa/awesome-services) ⭐ 17 | 🐛 1 | 📅 2019-09-07 – Services that make a painful programmer's life easier.
 * [awesome-blockchain](https://github.com/cyberFund/awesome-blockchain) ⭐ 16 | 🐛 3 | 📅 2017-05-15 *In Russian* by @cyberFund – Digest of knowledge about crypto networks (including cryptocurrencies).
-* [awesome-cesium](https://github.com/reed-soul/awesome-cesium) ⭐ 16 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-22 – CesiumJS resources, libraries, tools, and integrations for 3D geospatial applications.
+* [awesome-cesium](https://github.com/reed-soul/awesome-cesium) ⭐ 16 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-22 – CesiumJS resources, libraries, tools, and integrations for 3D geospatial applications.
 * [awesome-qt](https://github.com/skhaz/awesome-qt) ⭐ 16 | 🐛 0 | 📅 2014-10-07 by @skhaz – Tools, libraries, and resources for Qt, a C++ application development framework.
 * [awesome-angular](https://github.com/tiomoreno/awesome-angular) ⭐ 15 | 🐛 0 | 📅 2014-07-16 by @tiomoreno
 * [awesome-ckeditor](https://github.com/ckeditor/awesome-ckeditor) ⭐ 15 | 🐛 2 | 📅 2026-11-17 – Integrations, plugins, and resources for CKEditor rich text editors.
@@ -1841,7 +1841,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-crypto-mcp-servers](https://github.com/hive-intel/awesome-crypto-mcp-servers) ⭐ 14 | 🐛 45 | 📅 2026-06-04 – Model Context Protocol servers for cryptocurrency, Web3, DeFi, wallets, and blockchain data.
 * [awesome-css](https://github.com/bring2dip/awesome-css) ⭐ 14 | 🐛 0 | 📅 2019-10-04 by @deepakbhattarai
 * [awesome-derby](https://github.com/russll/awesome-derby) ⭐ 14 | 🐛 0 | 📅 2014-08-26 – Components for DerbyJS.
-* [awesome-digital-nomads](https://github.com/cloudfloo/awesome-digital-nomads) ⭐ 13 | 🐛 30 | 📅 2026-11-17 by @cloudfloo – Finance and FIRE, visas, insurance, eSIMs, and communities for digital nomads.
+* [awesome-digital-nomads](https://github.com/cloudfloo/awesome-digital-nomads) ⭐ 13 | 🐛 31 | 📅 2026-11-17 by @cloudfloo – Finance and FIRE, visas, insurance, eSIMs, and communities for digital nomads.
 * [awesome-finger](https://github.com/reiver/awesome-finger) ⭐ 13 | 🐛 2 | 📅 2022-12-10 – Finger protocol ecosystem.
 * [awesome-quarantine](https://github.com/ishamsu/awesome-quarantine) ⚠️ Archived
 * [awesome-software-factories](https://github.com/camplight/awesome-software-factories) ⭐ 13 | 🐛 0 | 📅 2026-11-05 – Software factory systems spanning intent, implementation, deployment, and maintenance.
@@ -1855,14 +1855,14 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-opsec](https://github.com/Dev2023-Op/awesome-opsec) ⭐ 11 | 🐛 0 | 📅 2026-10-06 – Operational security resources and tools.
 * [awesome-SharePoint](https://github.com/siaf/awesome-SharePoint) ⭐ 11 | 🐛 0 | 📅 2014-08-26 by @siaf
 * [awesome-android](https://github.com/Jackgris/awesome-android) ⭐ 10 | 🐛 0 | 📅 2014-10-10 *In Spanish.* by @Jackgris
-* [awesome-arabic-tools](https://github.com/abdessamadbettal/awesome-arabic-tools) ⭐ 10 | 🐛 7 | 📅 2026-07-28 *In English and Arabic* – Tools, libraries, and developer resources for the Arabic-speaking web.
+* [awesome-arabic-tools](https://github.com/abdessamadbettal/awesome-arabic-tools) ⭐ 10 | 🐛 8 | 📅 2026-07-28 *In English and Arabic* – Tools, libraries, and developer resources for the Arabic-speaking web.
 * [awesome-azure-openai-copilot](https://github.com/kimtth/awesome-azure-openai-copilot) ⭐ 10 | 🐛 2 | 📅 2026-11-05 – Resources for Azure OpenAI and Microsoft Copilot.
 * [awesome-faststream](https://github.com/lesnik512/awesome-faststream) ⭐ 10 | 🐛 0 | 📅 2026-10-13 – Libraries, tools, templates, and resources for the FastStream Python framework.
 * [awesome-llm-attacks](https://github.com/martinholovsky/awesome-llm-attacks) ⭐ 10 | 🐛 0 | 📅 2026-10-06 – Attack techniques and security research for large language models and generative AI.
 * [awesome-marketing-repos](https://github.com/kokasexton/awesome-marketing-repos) ⭐ 10 | 🐛 16 | 🌐 Python | 📅 2026-11-02 – Open-source tools for marketing automation, analytics, SEO, email, and growth.
 * [awesome-meteor-developers](https://github.com/harryadel/awesome-meteor-developers) ⭐ 10 | 🐛 0 | 📅 2023-03-15 – Ways to support Meteor developers and packages.
 * [awesome-scientific-ai-tools](https://github.com/Harsh9005/awesome-scientific-ai-tools) ⭐ 10 | 🐛 10 | 📅 2026-05-15 – AI tools, MCP servers, and agent skills for scientific research.
-* [awesome-ai-agents](https://github.com/ianwieds/awesome-ai-agents) ⭐ 9 | 🐛 16 | 📅 2026-11-29 – AI agent frameworks, coding agents, browser agents, tools, platforms and research.
+* [awesome-ai-agents](https://github.com/ianwieds/awesome-ai-agents) ⭐ 9 | 🐛 16 | 📅 2026-11-30 – AI agent frameworks, coding agents, browser agents, tools, platforms and research.
 * [awesome-analysis](https://github.com/sbarkalov/awesome-analysis) ⭐ 9 | 🐛 0 | 🌐 HTML | 📅 2026-10-21 – Tools, standards, and resources for business, systems, and product analysis.
   * <https://sbarkalov.github.io/awesome-analysis/>
 * [awesome-bitclout](https://github.com/davidshq-legacy/awesome-bitclout) ⭐ 9 | 🐛 1 | 📅 2021-05-31 – [BitClout](https://bitclout.com/) blockchain social network.
@@ -1871,7 +1871,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-julia](https://github.com/melvin0008/awesome-julia) ⚠️ Archived
 * [awesome-python](https://github.com/kevmo/awesome-python) ⭐ 9 | 🐛 0 | 📅 2015-06-09 by @kevmo – Resources for the Python programming language.
 * [awesome-study-tools](https://github.com/studyarena-com/awesome-study-tools) ⭐ 9 | 🐛 27 | 🌐 Python | 📅 2026-08-18
-* [awesome-agent-services](https://github.com/farol-team/awesome-agent-services) ⭐ 8 | 🐛 17 | 📅 2026-07-31 – Services, APIs, and infrastructure for AI agents.
+* [awesome-agent-services](https://github.com/farol-team/awesome-agent-services) ⭐ 8 | 🐛 18 | 📅 2026-07-31 – Services, APIs, and infrastructure for AI agents.
 * [awesome-bugs](https://github.com/criswell/awesome-bugs) ⭐ 8 | 🐛 0 | 📅 2020-06-17 – Funny and interesting bugs
 * [awesome-fsm](https://github.com/soixantecircuits/awesome-fsm) ⭐ 8 | 🐛 0 | 📅 2016-01-22 by @soixantecircuits – Finite State Machines
 * [awesome-powershell](https://github.com/Neon-Cyber-Crutches/awesome-powershell) ⭐ 8 | 🐛 1 | 📅 2026-08-30 by @Neon-Cyber-Crutches – PowerShell modules and learning resources.
@@ -1890,7 +1890,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-sarl](https://github.com/sarl/awesome-sarl) ⭐ 5 | 🐛 0 | 📅 2018-10-04 – Resources for [SARL](http://www.sarl.io/) Agent-Oriented Programming Language.
 * [awesome-singapore-cs1010](https://github.com/coding-solutions-sg/awesome-singapore-cs1010) ⭐ 5 | 🐛 0 | 📅 2026-07-02 – Resources for introductory programming courses at the National University of Singapore.
 * [awesome-yamada](https://github.com/supermomonga/awesome-yamada) ⭐ 5 | 🐛 0 | 📅 2014-07-15 – Dancing yamada
-* [Awesome-AI-GitHub](https://github.com/dingminghbut/Awesome-AI-GitHub) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 *In English and Chinese* – Trending commerce AI projects, including shopping assistants, merchant agents, and retail infrastructure.
+* [Awesome-AI-GitHub](https://github.com/dingminghbut/Awesome-AI-GitHub) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 *In English and Chinese* – Trending commerce AI projects, including shopping assistants, merchant agents, and retail infrastructure.
   * <https://dingminghbut.github.io/Awesome-AI-GitHub/>
 * [awesome-video-to-slides](https://github.com/itsyujay/awesome-video-to-slides) ⭐ 4 | 🐛 1 | 🌐 Shell | 📅 2026-10-04 – Tools for recovering slides from recorded talks, and for generating a new deck from video.
 * [awesome-agent-workspaces](https://github.com/jimy-r/awesome-agent-workspaces) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-11-16 – Building AI agent workspaces: durable context, memory, verification and human oversight.
@@ -1902,9 +1902,9 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-subreddits](https://github.com/soarsh/awesome-subreddits) ⭐ 2 | 🐛 0 | 📅 2026-04-29 – Subreddits for marketers.
 * [awesome-tla](https://github.com/tla-ecosystem/awesome-tla) ⭐ 2 | 🐛 0 | 📅 2026-11-03 – Total Learning Architecture implementations, tools, and standards.
 * [awesome-aspm](https://github.com/jpalanco/awesome-aspm) ⭐ 1 | 🐛 0 | 📅 2025-02-11 – Application Security Posture Management (ASPM), application security tools, and software supply chain security resources.
-* [awesome-bitcoin-culture](https://github.com/itstomekk/awesome-bitcoin-culture) ⭐ 1 | 🐛 1 | 🌐 Python | 📅 2026-11-27 – Art, film, books, music and games about Bitcoin.
+* [awesome-bitcoin-culture](https://github.com/itstomekk/awesome-bitcoin-culture) ⭐ 1 | 🐛 1 | 🌐 Python | 📅 2026-11-29 – Art, film, books, music and games about Bitcoin.
   * <https://awesomebitcoinculture.com/>
-* [awesome-bitcoin-events](https://github.com/itstomekk/awesome-bitcoin-events) ⭐ 1 | 🐛 10 | 🌐 JavaScript | 📅 2026-11-28 – Conferences, meetups, festivals and retreats around the world.
+* [awesome-bitcoin-events](https://github.com/itstomekk/awesome-bitcoin-events) ⭐ 1 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-29 – Conferences, meetups, festivals and retreats around the world.
   * <https://itstomekk.github.io/awesome-bitcoin-events/>
 * [awesome-cybersecurity-datasets](https://github.com/jordanricky1604-ship-it/awesome-cybersecurity-datasets) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-11-27 – Datasets for cybersecurity research and threat intelligence.
   * <https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/>
@@ -1923,12 +1923,12 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 
 ## Lists of lists
 
-* [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,481 | 🐛 103 | 📅 2026-09-02 – A curated list of awesome lists.
-* [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) ⭐ 126,856 | 🐛 53 | 📅 2026-10-27 – Lists for hackers, pentesters and security researchers.
-* [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,812 | 🐛 67 | 🌐 Ruby | 📅 2024-06-02 – A curated list of awesome awesomeness
-* [awesome-awesome](https://github.com/emijrp/awesome-awesome) ⭐ 3,256 | 🐛 28 | 📅 2024-07-31 by @emijrp – A curated list of awesome curated lists of many topics.
-* [awesome-awesomeness-zh\_CN](https://github.com/justjavac/awesome-awesomeness-zh_CN) ⭐ 1,397 | 🐛 5 | 🌐 JavaScript | 📅 2016-04-18 *In Chinese* – 中文版awesome list 系列文章
-* [getAwesomeness](https://github.com/panzhangwang/getAwesomeness) ⭐ 1,094 | 🐛 2 | 🌐 JavaScript | 📅 2021-05-31 – Explorer designed for curated awesome list hosted on Github
+* [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,014 | 🐛 103 | 📅 2026-09-02 – A curated list of awesome lists.
+* [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) ⭐ 126,929 | 🐛 53 | 📅 2026-10-27 – Lists for hackers, pentesters and security researchers.
+* [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,816 | 🐛 67 | 🌐 Ruby | 📅 2024-06-02 – A curated list of awesome awesomeness
+* [awesome-awesome](https://github.com/emijrp/awesome-awesome) ⭐ 3,255 | 🐛 28 | 📅 2024-07-31 by @emijrp – A curated list of awesome curated lists of many topics.
+* [awesome-awesomeness-zh\_CN](https://github.com/justjavac/awesome-awesomeness-zh_CN) ⭐ 1,398 | 🐛 5 | 🌐 JavaScript | 📅 2016-04-18 *In Chinese* – 中文版awesome list 系列文章
+* [getAwesomeness](https://github.com/panzhangwang/getAwesomeness) ⭐ 1,093 | 🐛 2 | 🌐 JavaScript | 📅 2021-05-31 – Explorer designed for curated awesome list hosted on Github
 * [academics-on-mastodon](https://github.com/nathanlesage/academics-on-mastodon) ⭐ 983 | 🐛 0 | 📅 2026-03-03 – A list of various lists consisting of academics on Mastodon.
 * [curated-lists](https://github.com/linsa-io/curated-lists) ⭐ 953 | 🐛 2 | 📅 2023-11-13
 * [awesome-awesomes](https://github.com/fleveque/awesome-awesomes) ⭐ 607 | 🐛 3 | 📅 2023-11-13 – Awesome collection of awesome lists of libraries, tools, frameworks and software for any programming language
@@ -1937,7 +1937,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-awesome](https://github.com/erichs/awesome-awesome) ⭐ 299 | 🐛 3 | 📅 2023-11-13 by @erichs – A curated list of awesome curated lists! Inspired by inspiration.
 * [awesome-all](https://github.com/bradoyler/awesome-all) ⭐ 239 | 🐛 1 | 🌐 HTML | 📅 2024-10-16 – A curated list of awesome lists of awesome frameworks, libraries and software
 * [awesome-lists](https://github.com/cuuupid/awesome-lists) ⚠️ Archived by @cuuupid – A curated list for your curated lists, including other curated lists of curated lists that may or may not contain other curated lists.
-* [awesome-awesome-ai](https://github.com/dukeluo/awesome-awesome-ai) ⭐ 140 | 🐛 3 | 📅 2026-11-22 – An awesome list for collecting awesome lists related to prompt engineering.
+* [awesome-awesome-ai](https://github.com/dukeluo/awesome-awesome-ai) ⭐ 140 | 🐛 4 | 📅 2026-11-29 – An awesome list for collecting awesome lists related to prompt engineering.
 * [awesome-collection](https://github.com/flyhigher139/awesome-collection) ⭐ 132 | 🐛 0 | 📅 2017-04-18 – A list of awesome repos.
 * [awesome-awesome](https://github.com/oyvindrobertsen/awesome-awesome) ⭐ 129 | 🐛 1 | 📅 2021-02-27 by @oyvindrobertsen – A curated list of curated lists of libraries, resources and shiny things for various languages.
 * [more-awesome](https://github.com/0ex/more-awesome) ⭐ 121 | 🐛 8 | 🌐 Python | 📅 2026-10-30 – An extensive list of "awesome" lists to help you find resources and starting points on every topic.
@@ -1953,7 +1953,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 
 ### Lists of lists of lists
 
-* [awesome-awesome-awesome](https://github.com/t3chnoboy/awesome-awesome-awesome) ⭐ 2,315 | 🐛 6 | 📅 2023-11-13 by @t3chnoboy – A a curated list of curated lists of awesome lists.
+* [awesome-awesome-awesome](https://github.com/t3chnoboy/awesome-awesome-awesome) ⭐ 2,316 | 🐛 6 | 📅 2023-11-13 by @t3chnoboy – A a curated list of curated lists of awesome lists.
 * [awesome-awesome-awesome](https://github.com/geekan/awesome-awesome-awesome) ⭐ 289 | 🐛 1 | 📅 2016-06-06 by @geekan – An awesome-awesome list.
 * [lologl](https://github.com/yaph/lologl) ⭐ 109 | 🐛 0 | 📅 2014-07-14 – List of Lists of Github Lists.
 * [meta-awesome](https://github.com/PatrickMcDonald/meta-awesome) ⭐ 27 | 🐛 0 | 📅 2014-07-25
@@ -1989,4 +1989,4 @@ Social preview photo by [Eli Francis](https://unsplash.com/@elifrancis?utm_sourc
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
